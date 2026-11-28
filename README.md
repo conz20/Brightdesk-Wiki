@@ -73,9 +73,9 @@ Workflow illustrations are explanatory diagrams, not screenshots of running Brig
 
 ## Product and privacy requirements
 
-Brightdesk is free forever. There are no subscriptions, trials, paid tiers, licence fees, activation codes, customer accounts, sign-ins, passwords, paywalls or advertising.
+Brightdesk is free forever. There are no subscriptions, trials, paid tiers, fees, activation codes, customer accounts, sign-ins, passwords, paywalls or advertising.
 
-The generated website must remain static and read-only. Do not add customer uploads, comments, public editing, analytics, visitor tracking, advertising, cookies, visitor storage, remote AI, third-party scripts, external fonts, external images or customer-data collection. Search must not send visitor search terms anywhere. Keep internal architecture, development, security, release and maintainer material out of public output.
+The generated website must remain static and read-only. Do not add customer uploads, comments, public editing, analytics, visitor tracking, advertising, cookies, visitor storage, remote AI, third-party scripts, external fonts, external images or customer-data collection. Search must not send visitor search terms anywhere. Keep internal architecture, development, release and maintainer material out of public output.
 
 The hosting provider necessarily processes technical request metadata to deliver and protect the site; do not describe that as Brightdesk analytics or visitor tracking.
 
