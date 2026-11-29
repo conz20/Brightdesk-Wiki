@@ -15,9 +15,36 @@ const PRODUCT_ICON_FILES = PRODUCTS.map(product => 'assets/images/product-icons/
 const PRODUCT_WORKFLOW_FILES = PRODUCTS.map(product => 'assets/images/workflows/guide-' + product + '.svg');
 const BRAND_IMAGE_FILES = ['favicon.svg', 'assets/images/brightdesk-help-social.svg'];
 const APPROVED_SVG_FILES = [...PRODUCT_ICON_FILES, ...PRODUCT_WORKFLOW_FILES, ...BRAND_IMAGE_FILES];
-const REQUIRED_FILES = ['index.html','customer-start-here.html','assets/css/site.css','assets/js/search.js','_headers', ...BRAND_IMAGE_FILES]
-  .concat(PRODUCTS.map(product => 'products/' + product + '.html'))
-  .concat(APPROVED_SVG_FILES);
+const EVERYDAY_PAGES = [
+  'everyday/index.html',
+  'everyday/install-update.html',
+  'everyday/languages-and-spelling.html',
+  'everyday/troubleshooting.html'
+];
+const TECHNICAL_PAGES = [
+  'technical/index.html',
+  'technical/system-overview.html',
+  'technical/file-formats.html',
+  'technical/data-and-privacy.html',
+  'technical/guides/install-update.html',
+  'technical/guides/languages-and-spelling.html',
+  'technical/guides/troubleshooting.html',
+  ...PRODUCTS.map(product => 'technical/products/' + product + '.html')
+];
+const CUSTOMER_HTML_PAGES = [
+  'index.html',
+  'customer-start-here.html',
+  ...PRODUCTS.map(product => 'products/' + product + '.html'),
+  ...EVERYDAY_PAGES,
+  ...TECHNICAL_PAGES
+];
+const REQUIRED_FILES = [
+  ...CUSTOMER_HTML_PAGES,
+  'assets/css/site.css',
+  'assets/js/search.js',
+  '_headers',
+  ...APPROVED_SVG_FILES
+];
 const ALLOWED_FILES = new Set(REQUIRED_FILES);
 const SVG_ELEMENTS = new Set(['svg', 'title', 'desc', 'rect', 'path', 'ellipse', 'circle', 'text', 'g', 'defs', 'linearGradient', 'stop']);
 const SVG_ATTRIBUTES = new Set([
