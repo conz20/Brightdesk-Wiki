@@ -172,9 +172,9 @@ test('homepage description is long enough to explain the Help site in search res
 const siteConfig = fs.readFileSync(new URL('../_config.yml', import.meta.url), 'utf8');
 
 test('public output has separate Everyday and Technical page allowlists', () => {
-  const publicPathMatch = layout.match(/public_help_paths = "([^"]+)" \\| split: "\\|"/);
-  assert.ok(publicPathMatch, 'The Everyday Help page allowlist must be explicit');
-  assert.deepEqual(publicPathMatch[1].split('|'), [
+  const publicDefinition = layout.split('assign public_help_paths = "')[1]?.split('"')[0];
+  assert.ok(publicDefinition, 'The Everyday Help page allowlist must be explicit');
+  assert.deepEqual(publicDefinition.split('|'), [
     '/index.html',
     '/everyday/index.html',
     '/everyday/install-update.html',
@@ -192,12 +192,15 @@ test('public output has separate Everyday and Technical page allowlists', () => 
     '/products/to-do.html',
     '/products/workspace.html'
   ]);
-  const technicalPathMatch = technicalLayout.match(/public_technical_paths = "([^"]+)" \\| split: "\\|"/);
-  assert.ok(technicalPathMatch, 'The Technical Documentation page allowlist must be explicit');
-  assert.equal(technicalPathMatch[1].split('|').length, 17);
-  assert.match(layout, /portal_page_paths = "\\/index\\.html\\|\\/everyday\\/index\\.html" \\| split: "\\|"/);
-  assert.match(siteConfig, /exclude:[\\s\\S]*- architecture[\\s\\S]*- development[\\s\\S]*- security[\\s\\S]*- releases[\\s\\S]*- products\\/decks-slide-shows\\.md/);
-  assert.doesNotMatch(siteConfig, /- everyday|- technical/);
-  assert.match(layout, /Everyday Help/);
-  assert.match(layout, /Technical Documentation/);
+  const technicalDefinition = technicalLayout.split('assign public_technical_paths = "')[1]?.split('"')[0];
+  assert.ok(technicalDefinition, 'The Technical Documentation page allowlist must be explicit');
+  assert.equal(technicalDefinition.split('|').length, 17);
+  assert.ok(layout.includes('assign portal_page_paths = "/index.html|/everyday/index.html" | split: "|"'));
+  const exclusions = siteConfig.slice(siteConfig.indexOf('exclude:'));
+  for (const folder of ['architecture','development','security','releases']) {
+    assert.ok(exclusions.includes('- ' + folder));
+  }
+  assert.ok(exclusions.includes('- products/decks-slide-shows.md'));
+  assert.ok(!exclusions.includes('- everyday') && !exclusions.includes('- technical'));
+  assert.ok(layout.includes('Everyday Help') && layout.includes('Technical Documentation'));
 });
