@@ -42,6 +42,7 @@
         </a>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="{{ '/index.html' | relative_url }}"{% if page.url == '/index.html' %} aria-current="page"{% endif %}>Help home</a>
+          <a href="{{ '/everyday/index.html' | relative_url }}"{% if page.url contains '/everyday/' %} aria-current="page"{% endif %}>Everyday Help</a>
           <a href="{{ '/customer-start-here.html' | relative_url }}"{% if page.url == '/customer-start-here.html' %} aria-current="page"{% endif %}>Suite guide</a>
           <details class="product-menu" aria-label="Browse product guides">
             <summary>Product guides</summary>
@@ -61,13 +62,22 @@
               <li><a href="{{ '/products/workspace.html' | relative_url }}"{% if page.url == '/products/workspace.html' %} aria-current="page"{% endif %}>Workspace</a></li>
             </ul>
           </details>
-                  </nav>
+          <details class="product-menu" aria-label="More Everyday Help topics">
+            <summary>More help</summary>
+            <ul>
+              <li><a href="{{ '/everyday/install-update.html' | relative_url }}"{% if page.url == '/everyday/install-update.html' %} aria-current="page"{% endif %}>Install and update</a></li>
+              <li><a href="{{ '/everyday/languages-and-spelling.html' | relative_url }}"{% if page.url == '/everyday/languages-and-spelling.html' %} aria-current="page"{% endif %}>Languages and spelling</a></li>
+              <li><a href="{{ '/everyday/troubleshooting.html' | relative_url }}"{% if page.url == '/everyday/troubleshooting.html' %} aria-current="page"{% endif %}>Troubleshooting</a></li>
+            </ul>
+          </details>
+          <a href="{{ '/technical/index.html' | relative_url }}"{% if page.url contains '/technical/' %} aria-current="page"{% endif %}>Technical Documentation</a>
+        </nav>
       </div>
       <details class="translation-help">
         <summary>Need another language? Check your browser's page-translation control.</summary>
         <p>Translation is provided by your browser or its provider, not Brightdesk; that provider may process page text. Check its translation and privacy settings before using the feature. Brightdesk Help does not run a separate translation service.</p>
       </details>
-      {% unless page.url == '/index.html' %}
+      {% unless page.url == '/index.html' or page.url == '/everyday/index.html' %}
       <div class="help-search" role="search" aria-labelledby="help-search-label">
         <label id="help-search-label" for="help-search">Search Brightdesk Help</label>
         <input id="help-search" type="search" autocomplete="off"
@@ -79,7 +89,7 @@
       </div>
       {% endunless %}
     </header>
-    {% assign public_help_paths = "/index.html|/customer-start-here.html|/products/pages.html|/products/sheets.html|/products/decks.html|/products/notes.html|/products/database.html|/products/forms.html|/products/lists.html|/products/planner.html|/products/to-do.html|/products/workspace.html" | split: "|" %}
+    {% assign public_help_paths = "/index.html|/everyday/index.html|/everyday/install-update.html|/everyday/languages-and-spelling.html|/everyday/troubleshooting.html|/customer-start-here.html|/products/pages.html|/products/sheets.html|/products/decks.html|/products/notes.html|/products/database.html|/products/forms.html|/products/lists.html|/products/planner.html|/products/to-do.html|/products/workspace.html" | split: "|" %}
     <nav class="search-index" aria-label="Searchable help guide content" hidden>
       {% for help_page in site.pages %}
         {% if public_help_paths contains help_page.url %}
@@ -87,7 +97,7 @@
         {% endif %}
       {% endfor %}
     </nav>
-    {% assign portal_page_paths = "/index.html" | split: "|" %}
+    {% assign portal_page_paths = "/index.html|/everyday/index.html" | split: "|" %}
     <main id="main" class="main-content{% if page.url == '/index.html' %} main-content-home{% endif %}">
       {% unless page.url == '/index.html' %}
       <nav class="page-breadcrumb" aria-label="Breadcrumb">
@@ -135,6 +145,7 @@
           </ul>
         </nav>
       </section>
+      <p>Need detailed product and system references? <a href="{{ '/technical/index.html' | relative_url }}">Open Technical Documentation</a>.</p>
       <p>Brightdesk Help is a separate online resource. It is not part of the Brightdesk Suite or installed software.</p>
       <p>Guides describe only what has been checked. Unverified steps are clearly marked.</p>
     </footer>
