@@ -4,7 +4,7 @@
 
 ## Source privacy and account-plan gate
 
-The source of truth is `conz20/Brightdesk-Wiki`. The live repository is currently public, which conflicts with the permanent requirement that all 27 Brightdesk repositories remain private. Do not change repository visibility, permissions or settings in this task. Report the discrepancy; public source is not approval to publish.
+The source of truth is `conz20/Brightdesk-Wiki`. The repository is currently public, and the current Brightdesk portfolio contains 28 repositories (13 public and 15 private). This record does not impose an all-private portfolio requirement. Do not change repository visibility, permissions or settings in this task; publication remains a separate gated action.
 
 If the owner later authorises the source repository to be private, a public GitHub Pages site published from that private repository requires an eligible GitHub Pro or higher plan. The linked account's current plan has not been verified. Do not buy, trial, renew, upgrade or activate a paid plan. Do not make the repository public to bypass this gate.
 
@@ -19,7 +19,7 @@ If the owner later authorises the source repository to be private, a public GitH
 
 ## Customer output
 
-The approved public output, once separately authorised, is limited to one Help homepage, one Suite getting-started guide and exactly ten product guides: Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace. Only local CSS and strictly necessary customer-help navigation may accompany those pages.
+The approved public output, once separately authorised, is limited to 33 HTML pages: one Help homepage, one Suite getting-started guide, exactly ten product guides (Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace), four Everyday Help pages, and seventeen Technical Documentation pages. Everyday Help and Technical Documentation are separate connected reading areas with separate navigation and browser-only search. Only their approved local CSS, JavaScript search, guide illustrations, product icons, favicon and social-preview image may accompany those pages.
 
 Do not publish engineering, architecture, development, security, release, maintainer, owner-operation, repository or administration material. The generated site must remain static and read-only, with no accounts, sign-in, uploads, comments, editing, forms, analytics, tracking, ads, remote AI or customer-data collection.
 
@@ -29,8 +29,8 @@ GitHub Pages processes visitor IP addresses and other technical request metadata
 
 ## Verification before any future publication
 
-1. Confirm the source repository is private without changing its visibility in this task.
-2. Confirm the existing account plan meets GitHub's private-source Pages requirement without buying or upgrading a plan.
+1. Confirm the source repository's current visibility and the intended public-source or private-source publishing route without changing visibility in this task.
+2. Confirm the existing account plan meets the selected GitHub Pages source-privacy requirement without buying or upgrading a plan.
 3. Obtain explicit owner authorisation for the exact GitHub Pages build, permission and deployment implementation.
 4. Review the public-output allowlist and privacy audit.
 5. Require a successful exact-head quality workflow and production deployment from the approved `main` commit.
