@@ -17,7 +17,7 @@ permalink: /index.html
     <input id="help-search" type="search" autocomplete="off"
       placeholder="Search a task or product"
       aria-describedby="help-search-hint help-search-status" aria-controls="help-search-results">
-    <p id="help-search-hint" class="search-hint">Search the Suite guide and all ten product guides. Your search stays in this browser.</p>
+    <p id="help-search-hint" class="search-hint">Search Everyday Help, the Suite guide and all ten product guides. Your search stays in this browser.</p>
     <p id="help-search-status" class="search-status" role="status" aria-live="polite">Type a word or task to find a guide.</p>
     <ul id="help-search-results" class="search-results" aria-label="Matching help guides" hidden></ul>
   </div>
