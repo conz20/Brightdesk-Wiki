@@ -4,15 +4,11 @@ Source repository for the separate Brightdesk customer Help website. GitHub curr
 
 ## Publishing status
 
-**No public customer Help website is currently verified as deployed.** Do not advertise a customer URL or describe the site as live until the approved GitHub Pages configuration, production deployment, public URL and deployed commit have all been verified.
+**No public customer Help website is currently verified as deployed.** Brightdesk Help is intended to use the existing Cloudflare Pages Free project, **brightdesk-help**, and its free `pages.dev` hostname. Previous preview activity is not proof of a production deployment or a current deployed commit.
 
-GitHub is the only approved publishing platform. Do not create, connect, configure or use Cloudflare Pages or any other external hosting provider. No custom domain, paid add-on, external database, account system or publishing service is approved.
+Do not describe the Help site as live until the approved project settings, successful production deployment, public URL and exact deployed commit have all been checked. This PR does not change Cloudflare settings, GitHub App access, DNS, domains, repository visibility or production deployments.
 
-The current repository tree contains the quality workflow but no GitHub Pages deployment workflow. The latest PR quality run verifies a static build and output checks; it is not a deployment result. GitHub Pages settings and the account's current plan have not been verified.
-
-The repository is currently public, as recorded in the 28-repository portfolio inventory (13 public / 15 private). The account's GitHub Pages eligibility and plan have not been verified. If the source repository is private, public GitHub Pages requires an eligible GitHub Pro or higher plan. Do not buy, trial or upgrade a plan, and do not change repository visibility as part of this task.
-
-Until the owner-approved privacy and plan conditions are met, keep the Markdown source in GitHub and leave the public customer site unpublished.
+Cloudflare may process technical request metadata needed to deliver the website. Brightdesk itself must not add analytics, advertising, visitor tracking, cookies, remote search, customer uploads or external scripts.
 
 ## What Brightdesk Help covers
 
@@ -54,11 +50,9 @@ The public static site is limited to these **33 HTML pages** and their explicitl
 
 ## Current release status — 29 November 2026
 
-**Draft — not production.** Brightdesk-Wiki PR #8 remains open, draft and unmerged. The branch is a review change, not a production deployment. No GitHub Pages deployment workflow, production deployment, deployed commit or public customer URL has been verified.
+**Draft — not production.** Brightdesk-Wiki PR #8 remains open, draft and unmerged. Its source now defines 33 customer HTML pages and the 58-file static-output allowlist, including the separate Everyday Help and Technical Documentation areas. The existing exact-head tests and generated-output privacy audit still need to pass on the latest PR commit after the restored Cloudflare build pipeline and Node.js update.
 
-The previous exact-head quality run [#581](https://github.com/conz20/Brightdesk-Wiki/actions/runs/46072849631) passed its then-current 12-page / 37-file static-output gate. This PR update restores the separate Everyday Help and Technical Documentation areas, expands the exact output allowlist to 33 pages, and strengthens the tests so each area has its own navigation and search index. The new 33-page source state still requires its own exact-head tests, Markdown-link check, Jekyll build and generated-output privacy audit.
-
-All ten product guides remain **Needs review** pending walkthroughs in current installed builds. No genuine product screenshots are claimed. A static documentation build does not prove that a product workflow works.
+No production deployment, deployed commit or verified public customer URL is claimed. Do not publish or enable production deployment from this review.
 
 ## Help guide structure
 
@@ -82,11 +76,15 @@ GitHub Pages processes visitor IP addresses and other technical request metadata
 
 ## Hosting
 
-GitHub Pages is the only approved publishing target. No GitHub Pages configuration, production deployment, deployed commit or public customer URL has been verified. The available workflow evidence is a quality/static-build check only.
+Cloudflare Pages Free is the approved publishing target for the separate Brightdesk Help website. The existing project is named **brightdesk-help** and the intended free hostname is **https://brightdesk-help.pages.dev/**. The hostname and project are the selected target; this does not mean the production site has been verified as deployed.
 
-If the source repository is private, public GitHub Pages requires an eligible GitHub Pro or higher plan. The account plan is unverified and no paid upgrade is authorised. Do not change repository visibility to bypass this gate. The Wiki is currently public, as reflected in the portfolio inventory; no repository visibility change is part of this work.
+Keep the source repository and the public static website separate. Do not change repository visibility, Cloudflare GitHub App access, DNS, nameservers, custom domains, account settings or project configuration as part of this PR. The Cloudflare GitHub integration should be limited to this Wiki repository only. No paid domain, upgrade, paid add-on or overage is authorised.
 
-Keep publication separate from Brightdesk software builds and releases. The Wiki must never be installed, bundled, linked into product UI or required for offline product use.
+The configured Pages build must use `npm run build:cloudflare` at the repository root and publish only `_site`. The command runs the exact Node.js check, syntax checks, regression tests, Markdown-link validation, pinned Jekyll install, static build and generated-output privacy audit. Do not claim production readiness until the existing project settings and exact deployed commit have been checked by the owner.
+
+The customer output is restricted to 33 HTML pages, 24 local CSS/JavaScript/SVG assets and one `_headers` file (58 files total). Everyday Help and Technical Documentation remain separate, connected areas with distinct navigation and browser-only search. The public output checker in `scripts/check-public-site.mjs` is authoritative.
+
+Cloudflare processes technical request metadata such as visitor IP addresses for service delivery and security. Brightdesk adds no analytics, advertising, visitor tracking, external scripts, external fonts or external images. Search stays in the visitor's browser.
 
 ## Publication checklist
 
@@ -95,7 +93,7 @@ Keep publication separate from Brightdesk software builds and releases. The Wiki
 - [ ] Review customer instructions against current source, tests and genuinely verified product workflows.
 - [ ] Complete keyboard, visible-focus, contrast and screen-reader review.
 - [ ] Pass exact-head documentation tests, Markdown-link checks, static build and generated-output privacy audit.
-- [ ] Verify the GitHub repository privacy and eligible account-plan requirements without buying or upgrading a plan.
-- [ ] Obtain explicit owner authorisation for GitHub Pages publication.
+- [ ] Verify the existing Cloudflare Pages Free project and repository-only integration scope without changing account or billing settings.
+- [ ] Obtain explicit owner authorisation for production publication.
 - [ ] Verify the successful production deployment, public URL and exact deployed commit before describing the site as live.
 - [ ] Keep PR #8 draft and unmerged until exact-head verification and review are complete.
