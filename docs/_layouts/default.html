@@ -83,7 +83,7 @@
         <input id="help-search" type="search" autocomplete="off"
           placeholder="Search a task, feature or product name"
           aria-describedby="help-search-hint help-search-status" aria-controls="help-search-results">
-        <p id="help-search-hint" class="search-hint">Search the Suite guide and all ten product guides. Your search stays in this browser.</p>
+        <p id="help-search-hint" class="search-hint">Search Everyday Help, the Suite guide and all ten product guides. Your search stays in this browser.</p>
         <p id="help-search-status" class="search-status" role="status" aria-live="polite">Type a word or task to find a guide.</p>
         <ul id="help-search-results" class="search-results" aria-label="Matching help guides" hidden></ul>
       </div>
@@ -106,7 +106,12 @@
           <span aria-hidden="true">/</span>
           <a href="{{ '/index.html#directory-title' | relative_url }}">Products</a>
           <span aria-hidden="true">/</span>
-                <span aria-current="page">{{ page.title | default: "Guide" | escape }}</span>
+          <span aria-current="page">{{ page.title | default: "Guide" | escape }}</span>
+        {% elsif page.url contains '/everyday/' %}
+          <span aria-hidden="true">/</span>
+          <a href="{{ '/everyday/index.html' | relative_url }}">Everyday Help</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{{ page.title | default: "Guide" | escape }}</span>
         {% endif %}
       </nav>
       {% endunless %}
