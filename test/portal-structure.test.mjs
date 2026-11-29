@@ -30,16 +30,18 @@ const customerRoutes = [
 test('the customer site keeps Everyday Help and Technical Documentation separate', () => {
   const layout = read('docs/_layouts/default.html');
   const technicalLayout = read('docs/_layouts/technical.html');
-  const nav = layout.match(/<nav class="site-nav" aria-label="Main navigation">([\\s\\S]*?)<\\/nav>/);
-  assert.ok(nav, 'the shared customer layout must expose its main navigation');
-  assert.match(nav[1], /Everyday Help/);
-  assert.match(nav[1], /Technical Documentation/);
+  const navStart = layout.indexOf('<nav class="site-nav" aria-label="Main navigation">');
+  const navEnd = layout.indexOf('</nav>', navStart);
+  assert.ok(navStart >= 0 && navEnd > navStart, 'the shared customer layout must expose its main navigation');
+  const nav = layout.slice(navStart, navEnd);
+  assert.match(nav, /Everyday Help/);
+  assert.match(nav, /Technical Documentation/);
   for (const route of ['/everyday/index.html','/technical/index.html',...productRoutes]) {
     assert.ok(layout.includes(route), 'customer navigation must include ' + route);
   }
   assert.match(technicalLayout, /Everyday Help/);
   assert.match(technicalLayout, /Technical Documentation/);
-  assert.doesNotMatch(nav[1], /decks-slide-shows/);
+  assert.doesNotMatch(nav, /decks-slide-shows/);
 });
 
 test('the Everyday Help search index contains the homepage, Suite, ten product guides and four shared guides only', () => {
@@ -119,7 +121,7 @@ test('local Help search finds natural-language product tasks without network ser
   assert.deepEqual(searchTopics(topics, 'calculate totals').map(topic => topic.title), ['Brightdesk Sheets']);
   assert.deepEqual(searchTopics(topics, 'unknown remote service'), []);
   const script = read('docs/assets/js/search.js');
-  assert.doesNotMatch(script, /\\b(fetch|XMLHttpRequest|WebSocket|EventSource|sendBeacon|localStorage|sessionStorage|document\\.cookie)\\b/);
+  assert.doesNotMatch(script, /fetch|XMLHttpRequest|WebSocket|EventSource|sendBeacon|localStorage|sessionStorage|document.cookie/);
 });
 
 test('the shared layout explains the browser translation privacy boundary', () => {
