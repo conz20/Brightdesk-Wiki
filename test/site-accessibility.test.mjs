@@ -171,11 +171,15 @@ test('homepage description is long enough to explain the Help site in search res
 
 const siteConfig = fs.readFileSync(new URL('../_config.yml', import.meta.url), 'utf8');
 
-test('public output is limited to the Suite guide and exactly ten product guides', () => {
-  const publicPathMatch = layout.match(/public_help_paths = "([^"]+)" \| split: "\|"/);
-  assert.ok(publicPathMatch, 'The public help-page allowlist must be explicit');
+test('public output has separate Everyday and Technical page allowlists', () => {
+  const publicPathMatch = layout.match(/public_help_paths = "([^"]+)" \\| split: "\\|"/);
+  assert.ok(publicPathMatch, 'The Everyday Help page allowlist must be explicit');
   assert.deepEqual(publicPathMatch[1].split('|'), [
     '/index.html',
+    '/everyday/index.html',
+    '/everyday/install-update.html',
+    '/everyday/languages-and-spelling.html',
+    '/everyday/troubleshooting.html',
     '/customer-start-here.html',
     '/products/pages.html',
     '/products/sheets.html',
@@ -188,7 +192,12 @@ test('public output is limited to the Suite guide and exactly ten product guides
     '/products/to-do.html',
     '/products/workspace.html'
   ]);
-  assert.match(layout, /portal_page_paths = "\/index\.html" \| split: "\|"/);
-  assert.match(siteConfig, /exclude:[\s\S]*- everyday[\s\S]*- technical[\s\S]*- products\/decks-slide-shows\.md/);
-  assert.doesNotMatch(layout, /\/everyday\/|\/technical\//);
+  const technicalPathMatch = technicalLayout.match(/public_technical_paths = "([^"]+)" \\| split: "\\|"/);
+  assert.ok(technicalPathMatch, 'The Technical Documentation page allowlist must be explicit');
+  assert.equal(technicalPathMatch[1].split('|').length, 17);
+  assert.match(layout, /portal_page_paths = "\\/index\\.html\\|\\/everyday\\/index\\.html" \\| split: "\\|"/);
+  assert.match(siteConfig, /exclude:[\\s\\S]*- architecture[\\s\\S]*- development[\\s\\S]*- security[\\s\\S]*- releases[\\s\\S]*- products\\/decks-slide-shows\\.md/);
+  assert.doesNotMatch(siteConfig, /- everyday|- technical/);
+  assert.match(layout, /Everyday Help/);
+  assert.match(layout, /Technical Documentation/);
 });
