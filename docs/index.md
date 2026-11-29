@@ -24,6 +24,28 @@ permalink: /index.html
 
   </header>
 
+<section class="home-help-areas" aria-labelledby="help-areas-title">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-section-kicker">TWO WAYS TO FIND AN ANSWER</p>
+      <h2 id="help-areas-title">Choose the kind of help you need</h2>
+      <p>Start with plain-English instructions, or explore the deeper technical references.</p>
+    </div>
+  </div>
+  <div class="reference-card-grid">
+    <a class="reference-card" href="everyday/index.html">
+      <strong>Everyday Help</strong>
+      <span>Simple, step-by-step instructions for setup, everyday tasks, languages and troubleshooting.</span>
+      <span class="reference-arrow">Open Everyday Help →</span>
+    </a>
+    <a class="reference-card" href="technical/index.html">
+      <strong>Technical Documentation</strong>
+      <span>Detailed product references, system behaviour, file formats and data boundaries.</span>
+      <span class="reference-arrow">Open Technical Documentation →</span>
+    </a>
+  </div>
+</section>
+
 <section class="home-suite-start" aria-labelledby="suite-start-title">
   <div>
     <p class="home-section-kicker">NEW TO BRIGHTDESK?</p>
