@@ -22,9 +22,9 @@ const technicalPages = [
 const technicalRoutes = technicalPages.map(page => '/technical/' + page + '.html');
 const customerRoutes = [
   '/index.html',
+  ...everydayRoutes,
   '/customer-start-here.html',
-  ...productRoutes,
-  ...everydayRoutes
+  ...productRoutes
 ];
 
 test('the customer site keeps Everyday Help and Technical Documentation separate', () => {
