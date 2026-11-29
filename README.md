@@ -1,6 +1,6 @@
 # Brightdesk Wiki
 
-Source repository for the separate Brightdesk customer Help website. GitHub currently reports this repository as **public** (checked 21 November 2026), which conflicts with the requirement that all 27 Brightdesk repositories remain private. No visibility or permission settings were changed.
+Source repository for the separate Brightdesk customer Help website. GitHub currently reports this repository as **public** (checked 29 November 2026). The Brightdesk portfolio contains 28 repositories: 13 public and 15 private. This audit did not change repository visibility or permissions.
 
 ## Publishing status
 
@@ -10,7 +10,7 @@ GitHub is the only approved publishing platform. Do not create, connect, configu
 
 The current repository tree contains the quality workflow but no GitHub Pages deployment workflow. The latest PR quality run verifies a static build and output checks; it is not a deployment result. GitHub Pages settings and the account's current plan have not been verified.
 
-The repository is currently public. Public GitHub Pages may be available on GitHub Free, but that would leave the source public and would not meet the all-private portfolio requirement. If the source repository is private, publishing a public GitHub Pages site from it requires GitHub Pro or a higher eligible plan. The account plan is not verified; do not buy, trial or upgrade a plan. Do not change repository visibility as part of this task.
+The repository is currently public, as recorded in the 28-repository portfolio inventory (13 public / 15 private). The account's GitHub Pages eligibility and plan have not been verified. If the source repository is private, public GitHub Pages requires an eligible GitHub Pro or higher plan. Do not buy, trial or upgrade a plan, and do not change repository visibility as part of this task.
 
 Until the owner-approved privacy and plan conditions are met, keep the Markdown source in GitHub and leave the public customer site unpublished.
 
@@ -41,36 +41,34 @@ The Brightdesk Help website may reflow so its pages remain readable in a narrow 
 
 ## Approved customer-help scope
 
-The customer-facing help centre is limited to:
+The customer-facing Help centre has two separate, connected reading areas:
 
 - One Brightdesk Help homepage.
 - One plain-English Brightdesk Suite getting-started guide.
-- Exactly ten product guides: Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace.
-- Local CSS and only the navigation required to reach those pages.
+- Exactly ten plain-English product guides: Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace.
+- **Everyday Help:** four pages covering the Everyday Help index, installation and updates, languages and spelling, and troubleshooting.
+- **Technical Documentation:** seventeen pages covering the technical library index, system overview, file formats, data and privacy, three shared technical guides, and ten product technical references.
+- Local CSS, locally stored guide images and separate browser-only search indexes for each reading area.
 
-Do not add separate engineering, development, architecture, security, release-management, maintainer, owner-operation or internal administration pages. Do not add other product areas, accounts, comments, uploads, forms or edit controls. Customers may only browse the published static help pages.
+The public static site is limited to these **33 HTML pages** and their explicitly approved local assets. The specialist Decks slide-show draft remains excluded. Do not add separate engineering, development, architecture, security, release-management, maintainer, owner-operation or internal administration pages. Do not add other products, accounts, comments, uploads, forms or edit controls. Customers may only browse static help pages.
 
-## Current release status — 24 November 2026
+## Current release status — 29 November 2026
 
-**Draft — not production.** The former Wiki PR #3 was merged on 13 November 2026. Its current successor [PR #8](https://github.com/conz20/Brightdesk-Wiki/pull/8) remains open, draft and unmerged. This branch is a review change, not a production deployment.
+**Draft — not production.** Brightdesk-Wiki PR #8 remains open, draft and unmerged. The branch is a review change, not a production deployment. No GitHub Pages deployment workflow, production deployment, deployed commit or public customer URL has been verified.
 
-The latest completed exact-head quality run, [#45074395906](https://github.com/conz20/Brightdesk-Wiki/actions/runs/45074395906), passed on predecessor head `28bb9a332dab1c87776d15d326ac53f62274709b`: **104 tests passed, 0 failed, 0 skipped**; the Markdown link checker passed 50 files and 141 local links; Jekyll 4.4.1 built; and the generated-output audit completed. However, that audit reported **34 HTML pages**: the homepage, Suite guide, ten product guides, four Everyday Help pages, seventeen Technical Documentation pages and a separate Decks slide-show guide. The last 22 pages are outside the owner's approved public scope of exactly twelve pages. A green workflow does not make that content scope compliant.
+The previous exact-head quality run [#581](https://github.com/conz20/Brightdesk-Wiki/actions/runs/46072849631) passed its then-current 12-page / 37-file static-output gate. This PR update restores the separate Everyday Help and Technical Documentation areas, expands the exact output allowlist to 33 pages, and strengthens the tests so each area has its own navigation and search index. The new 33-page source state still requires its own exact-head tests, Markdown-link check, Jekyll build and generated-output privacy audit.
 
-The latest exact-head quality run, [#45075200406](https://github.com/conz20/Brightdesk-Wiki/actions/runs/45075200406), for head `129078203ce3c52f241ae0e118a2f39d2e6eba7a`, failed in the documentation/public-output regression tests. Node.js and Ruby setup, runtime checks, dependency installation and syntax validation passed. The GitHub Pages policy test failed because a generic response-header error message still contained the word Cloudflare; the Markdown link check, Jekyll build and generated-output audit were skipped after that failure. The current branch update removes the obsolete provider wording and tightens the generated-output allowlist to exactly twelve pages: one Help homepage, one Suite getting-started guide and the ten approved product guides. Everyday Help, Technical Documentation and the specialist Decks slide-show page are excluded from public output and navigation. New exact-head CI evidence is pending.
-
-No GitHub Pages configuration, production deployment, deployed commit or public customer URL has been verified. The quality workflow is a static build and output check only; it does not deploy. The account plan remains unverified. The repository is currently public, which conflicts with the all-private portfolio requirement. Do not change visibility, buy or upgrade a plan, or publish without explicit owner authorisation. If the repository becomes private, public GitHub Pages requires an eligible GitHub Pro or higher plan; do not assume eligibility.
-
-All ten product guides remain **Needs review** pending walkthroughs in current installed builds. No genuine product screenshots are claimed.
+All ten product guides remain **Needs review** pending walkthroughs in current installed builds. No genuine product screenshots are claimed. A static documentation build does not prove that a product workflow works.
 
 ## Help guide structure
 
-The Suite guide explains how to get started and choose among the ten approved products. Each product guide should use plain English, verified interface labels and short task steps, with expected results and safe troubleshooting where evidence exists.
+The Suite guide explains how to get started and choose among the ten approved products. Everyday Help provides the approachable, task-first route: short steps, expected results and safe troubleshooting. Technical Documentation is a separate reading area for deeper product, file-format, system and privacy references. Each technical product reference links back to its matching plain-English guide. The two areas have separate navigation and browser-only search.
 
 Label every workflow accurately as Verified, Source-confirmed, Planned, Under test, Not available or Needs review. A successful static site build does not prove that a product workflow works. Use genuine screenshots only when captured from a running product build and tied to the exact product version, operating system, source commit and successful verification evidence.
 
 ## Design and content
 
-Brightdesk Help must have an original, professional Brightdesk identity and a consistent visual system across the homepage, Suite guide, ten product guides, search, navigation and article templates. Craft Wiki is an information-architecture reference only. Microsoft Fluent principles may inform clarity and accessibility. Do not copy either brand's logos, code, wording, assets or page designs.
+Brightdesk Help must have an original, professional Brightdesk identity and a consistent visual system across the homepage, Suite guide, ten product guides, Everyday Help, Technical Documentation, separate search areas, navigation and article templates. Craft Wiki is an information-architecture reference only. Microsoft Fluent principles may inform clarity and accessibility. Do not copy either brand's logos, code, wording, assets or page designs.
 
 Workflow illustrations are explanatory diagrams, not screenshots of running Brightdesk software. Genuine screenshots must be captured from current Windows, macOS and Linux desktop builds where those platforms are claimed, with product version, operating system and commit/build evidence recorded. Do not mark an untested workflow as verified.
 
@@ -86,14 +84,14 @@ GitHub Pages processes visitor IP addresses and other technical request metadata
 
 GitHub Pages is the only approved publishing target. No GitHub Pages configuration, production deployment, deployed commit or public customer URL has been verified. The available workflow evidence is a quality/static-build check only.
 
-If the source remains private, public GitHub Pages requires an eligible GitHub Pro or higher plan. The current account plan is unverified and no paid upgrade is authorised. Do not make the repository public to bypass this gate; the current public repository state is already a privacy-policy discrepancy that must be reported, not treated as approval.
+If the source repository is private, public GitHub Pages requires an eligible GitHub Pro or higher plan. The account plan is unverified and no paid upgrade is authorised. Do not change repository visibility to bypass this gate. The Wiki is currently public, as reflected in the portfolio inventory; no repository visibility change is part of this work.
 
 Keep publication separate from Brightdesk software builds and releases. The Wiki must never be installed, bundled, linked into product UI or required for offline product use.
 
 ## Publication checklist
 
-- [ ] Reduce the Wiki to one homepage, one Suite getting-started guide and exactly ten product guides.
-- [ ] Remove internal development, architecture, security, release, maintainer and owner-operation material from the Wiki source and customer navigation.
+- [ ] Keep the public static output to the homepage, Suite guide, ten product guides, four Everyday Help pages and seventeen Technical Documentation pages (33 HTML pages total).
+- [ ] Keep Everyday Help and Technical Documentation as separate, connected reading areas with separate navigation and browser-only search.
 - [ ] Review customer instructions against current source, tests and genuinely verified product workflows.
 - [ ] Complete keyboard, visible-focus, contrast and screen-reader review.
 - [ ] Pass exact-head documentation tests, Markdown-link checks, static build and generated-output privacy audit.
