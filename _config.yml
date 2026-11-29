@@ -18,6 +18,4 @@ exclude:
   - development
   - security
   - releases
-  - everyday
-  - technical
   - products/decks-slide-shows.md
