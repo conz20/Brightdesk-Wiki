@@ -26,7 +26,7 @@ test('GitHub Pages remains a gated future target, not a configured deployment', 
   assert.match(readme, /GitHub is the only approved publishing platform/);
   assert.match(readme, /No public customer Help website is currently verified as deployed/);
   assert.match(readme, /GitHub Pages settings and the account's current plan have not been verified/);
-  assert.match(readme, /If the source repository is private, publishing a public GitHub Pages site from it requires GitHub Pro/);
+  assert.match(readme, /If the source repository is private, public GitHub Pages requires an eligible GitHub Pro or higher plan/);
   assert.match(readme, /do not buy, trial or upgrade a plan/i);
   assert.match(policy, /No GitHub Pages configuration, production deployment, deployed commit or public customer URL is verified/);
   assert.match(policy, /explicit authorisation/);
@@ -40,7 +40,9 @@ test('quality checks remain read-only and the Help site stays separate from cust
   assert.match(workflow, /runs-on:\s*ubuntu-24\.04/);
   assert.match(workflow, /run: npm run check:site/);
   assert.doesNotMatch(workflow, /pages:\s*write|id-token:\s*write|actions\/deploy-pages|actions\/upload-pages-artifact|actions\/configure-pages/);
-  assert.match(policy, /one Help homepage, one Suite getting-started guide and exactly ten product guides/);
+  assert.match(policy, /limited to 33 HTML pages/);
+  assert.match(policy, /four Everyday Help pages/);
+  assert.match(policy, /seventeen Technical Documentation pages/);
   assert.match(policy, /GitHub Pages processes visitor IP addresses/);
   assert.match(policy, /never installed, bundled, linked into product UI or required for offline product use/);
 });
