@@ -46,3 +46,12 @@ test('quality checks remain read-only and the Help site stays separate from cust
   assert.match(policy, /GitHub Pages processes visitor IP addresses/);
   assert.match(policy, /never installed, bundled, linked into product UI or required for offline product use/);
 });
+
+test('Wiki source documentation records the live 29-repository portfolio accurately', () => {
+  assert.match(readme, /29 repositories/);
+  assert.match(readme, /13 public and 16 private/);
+  assert.match(policy, /29 repositories/);
+  assert.match(policy, /13 public and 16 private/);
+  assert.match(readme, /exactly ten customer products/);
+  assert.match(policy, /exactly ten product guides/);
+});
