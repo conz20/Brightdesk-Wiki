@@ -24,7 +24,7 @@ Use these settings unless the repository owner explicitly changes them:
 - Root directory: repository root (/).
 - Build command: npm run build:cloudflare.
 - Build output directory: _site.
-- Node.js: exactly 24.22.2 from .node-version.
+- Node.js: exactly 26.14.0 from .node-version.
 - Ruby: exactly 3.4.4 from .ruby-version.
 - Jekyll source: docs/.
 - Jekyll output: _site/.
