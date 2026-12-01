@@ -1,95 +1,62 @@
 # Brightdesk Wiki
 
-Private source repository for the separate Brightdesk customer Help website.
+The source repository for the separate Brightdesk customer Help website. The Wiki is an online help resource, not a customer product, desktop application, installer component or runtime dependency.
 
-## Website addresses
+## Current portfolio and source visibility
 
-- **Customer Help:** https://brightdesk-help.pages.dev/ — the permanent public address. It uses the free Cloudflare Pages address; no paid domain, subscription or DNS change is required.
-- **PR #6 review preview:** https://reconcile-customer-help-main.brightdesk-help.pages.dev/ — a review-only preview address, not the production website.
+**Checked: 1 December 2026.** The live Brightdesk portfolio contains **29 repositories: 13 public and 16 private**. This Wiki repository is currently public. The approved customer product lineup remains exactly ten customer products: Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace.
 
-When the latest preview build fails, the stable preview address may continue to show an older successful build. It is not proof that the current PR commit has deployed. The source repository remains private. Do not replace the permanent customer address with a temporary preview URL.
+Because this source repository is public, its GitHub files are publicly viewable. Keep credentials, customer information and other sensitive material out of the repository. The static-site allowlist controls what is built for the customer website; it does not make source files private.
 
-## What Brightdesk Help covers
+## Publishing status
 
-Brightdesk Help supports the integrated Brightdesk Suite and exactly ten customer products:
+**GitHub is the only approved publishing platform. No public customer Help website is currently verified as deployed.** GitHub Pages is the only approved future target. No GitHub Pages site, production deployment, deployed commit or public customer Help URL has been verified.
 
-1. Pages
-2. Sheets
-3. Decks
-4. Notes
-5. Database
-6. Forms
-7. Lists
-8. Planner
-9. To Do
-10. Workspace
+This repository is currently public. GitHub Pages is available for public repositories on GitHub Free, so the current public-source arrangement does not require a paid plan. If the source repository were ever made private, public GitHub Pages would require an eligible GitHub Pro or higher plan. Do not buy, trial or upgrade a plan. Do not change repository visibility or settings as part of this work.
 
-Brightdesk-AI and shared engineering repositories are engineering tools, not customer products.
+Do not create, connect, configure or use Cloudflare Pages or another external hosting provider. Do not configure GitHub Pages, grant deployment permissions, create or enable a production deployment workflow, publish or deploy without the owner's explicit authorisation for that specific implementation and action. This PR does not publish the website.
 
-## Desktop-only product support
+## Customer-help scope
 
-**Brightdesk Suite and all ten products are desktop software only.** Supported desktop operating systems are Windows, macOS and Linux.
+The customer-facing site is limited to:
 
-There will be **no mobile application, mobile app version, Android release or iOS release** for the Suite or any of the ten products. Do not create mobile product projects, mobile build targets, mobile installers or mobile product guides.
+- One Brightdesk Help homepage.
+- One plain-English Brightdesk Suite getting-started guide.
+- Exactly ten plain-English product guides: Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace.
+- **Everyday Help:** four customer pages for the index, installation and updates, languages and spelling, and troubleshooting.
+- **Technical Documentation:** seventeen customer pages for the technical library index, system overview, file formats, data and privacy, three shared technical guides, and ten product references.
 
-The Brightdesk Help website may reflow so its pages remain readable in a narrow browser window. That is responsive website presentation only; it does not mean Brightdesk software is available on phones or tablets.
+That is **33 HTML pages**. The generated site also contains only the approved local CSS, JavaScript, SVG and image assets plus the required headers file (58 files total). Everyday Help and Technical Documentation are separate, connected reading areas with separate navigation and browser-only search.
 
-## Help structure
+Do not add other products or customer-facing sections. Keep internal engineering, repository, release-management, maintainer, owner-operation and administration material out of customer navigation. Customers can browse the static site only; there are no edit controls, accounts, comments, uploads, forms or contribution features.
 
-The website provides two connected but separate reading areas:
+## Product support and verification
 
-- **Everyday Help:** simple, plain-English, task-first instructions for customers.
-- **Technical Documentation:** deeper product, file-format, system and privacy references.
+Brightdesk Suite and all ten products are desktop software for Windows, macOS and Linux. A responsive Help website does not mean the desktop products are available on phones or tablets.
 
-Each area has its own navigation and local-only search. Visitors can move between the two areas without needing an account.
+Use the following labels honestly: Verified, Source-confirmed, Planned, Under test, Not available or Needs review. A design illustration is not a product screenshot. Use genuine screenshots only when captured from a current running product build and tied to the product version, operating system, source commit and successful verification evidence.
 
-## Current release status
+The Help site is separate from Brightdesk Suite and all ten products. It is never installed, bundled, linked into product UI or required for installation, updates, spelling, dictionaries, offline use or any customer workflow.
 
-**Draft — not production.** Keep [PR #6](https://github.com/conz20/Brightdesk-Wiki/pull/6) in draft and unmerged until the publication gates below are complete.
+## Build and checks
 
-The earlier completed [quality run #464](https://github.com/conz20/Brightdesk-Wiki/actions/runs/43587357146) passed 96 automated tests, Markdown-link checks, the Jekyll build and the earlier 27-page/52-file generated-output privacy audit. Its Cloudflare preview succeeded and its read-only launch audit scored 99/100 (A). That result does not validate the expanded current site.
+The source uses Node.js **24.22.3** and Ruby **3.4.4**. The read-only quality workflow checks:
 
-The current draft expands the approved customer output to **31 HTML pages, 24 local assets and one `_headers` policy file (56 files total)**. It adds shared Suite install/update, languages-and-spelling and troubleshooting guides, plus a focused Decks slide-show guide. The exact allowlist and regression fixture have been updated. The new guide pages are not verified by a successful current-head test run yet.
+```sh
+npm ci --no-audit --no-fund
+npm run check:node
+npm run check
+npm test
+npm run links
+bundle install --jobs 4 --retry 3
+bundle exec jekyll build
+npm run check:site
+```
 
-[Quality run #492](https://github.com/conz20/Brightdesk-Wiki/actions/runs/43593738729) on the preceding head `db6f1cb2bd9ce07e9b29e9b5d9d6918acd150cdf` failed before any workflow step ran. GitHub reports zero workflow steps, no runner log and no test execution. This is a runner/provisioning failure, not evidence that the source tests failed. The cause is not exposed by the repository check; do not enable paid usage or make the repository public as a workaround. See [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) and [GitHub Billing → Budgets and alerts](https://github.com/settings/billing).
+The workflow validates source and generated output only. It does not configure GitHub Pages or publish the Help site. Exact-head checks must pass before the source change is considered verified.
 
-The Cloudflare Pages deployment for that same preceding head also failed with only a generic check result. Its account-only [Cloudflare build log](https://dash.cloudflare.com/?to=/a7ac2321cd83b2afb1be0dcca520f9d7/pages/view/brightdesk-help/04b58934-07f7-49d5-b033-d3615645d249) is required to identify the provider-side cause. Do not guess further source changes without that diagnostic.
+## Official publishing references
 
-The permanent production website has not been changed. The current PR head still requires exact-head automated tests, Markdown-link checks, a Jekyll build, the 56-file privacy audit and a successful Cloudflare preview before publication.
-
-The repository uses only the read-only Cloudflare documentation MCP server. It does not require a Cloudflare API token or GitHub Agents secret.
-
-## Help guide structure
-
-The draft adds shared Suite install/update, languages-and-spelling and troubleshooting guides, plus a focused Decks slide-show guide. Product homes remain the entry points for overview, getting started, workflows, troubleshooting and technical references. These additions do not imply that every Craft Wiki feature exists in Brightdesk.
-
-The homepage search remains prominent and local. Everyday Help and Technical Documentation retain separate search indexes. New routes remain draft content and must pass the exact-head build and privacy checks before publication.
-
-## Design and content
-
-Brightdesk Help must have an original, professional Brightdesk identity and a consistent visual system across the homepage, Everyday Help, Technical Documentation, search, navigation and article templates. Craft Wiki is an information-architecture reference only. Microsoft Fluent principles may inform clarity and accessibility. Do not copy either brand's logos, code, wording, assets or page designs.
-
-Workflow illustrations are explanatory diagrams, not screenshots of running Brightdesk software. Genuine screenshots must be captured from current Windows, macOS and Linux desktop builds where those platforms are claimed, with product version, operating system and commit/build evidence recorded. Do not mark an untested workflow as verified.
-
-## Product and privacy requirements
-
-Brightdesk is free forever. There are no subscriptions, trials, paid tiers, fees, activation codes, customer accounts, sign-ins, passwords, paywalls or advertising.
-
-The generated website must remain static and read-only. Do not add customer uploads, comments, public editing, analytics, visitor tracking, advertising, cookies, visitor storage, remote AI, third-party scripts, external fonts, external images or customer-data collection. Search must not send visitor search terms anywhere. Keep internal architecture, development, release and maintainer material out of public output.
-
-The hosting provider necessarily processes technical request metadata to deliver and protect the site; do not describe that as Brightdesk analytics or visitor tracking.
-
-## Hosting
-
-Cloudflare Pages Free is the approved hosting route. Use the permanent address above. No paid custom domain, paid upgrade, subscription, DNS change or nameserver change is required. Do not change Cloudflare settings or DNS without explicit approval.
-
-## Publication checklist
-
-- [ ] Complete and approve the professional visual redesign across all public pages and shared components.
-- [ ] Review every public route on wide desktop and standard laptop screens; confirm narrow browser layouts remain readable as a website.
-- [ ] Capture genuine screenshots from current running desktop builds of the Suite and all ten products, with evidence recorded.
-- [ ] Verify every documented workflow on each desktop operating system it claims to support: Windows, macOS and Linux.
-- [ ] Complete keyboard, visible-focus, contrast and screen-reader review.
-- [ ] Pass exact-head automated tests, Markdown-link checks, Jekyll build and public-output privacy audit.
-- [ ] Verify the Cloudflare production deployment, HTTPS and deployed commit at the permanent customer address.
-- [ ] Keep the source repository private and keep PR #6 in draft until every publication gate is complete.
+- [GitHub Pages availability and plans](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
+- [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+- [GitHub Pages privacy and visitor IP handling](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)

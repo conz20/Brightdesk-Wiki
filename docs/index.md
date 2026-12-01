@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Brightdesk Help
-description: Clear, practical help for Brightdesk Suite and ten desktop products. Search everyday guides, browse products and open detailed technical references.
+description: Clear, practical help for Brightdesk Suite and ten desktop products. Start with the Suite guide or browse a product guide.
 permalink: /index.html
 ---
 
@@ -22,21 +22,29 @@ permalink: /index.html
     <ul id="help-search-results" class="search-results" aria-label="Matching help guides" hidden></ul>
   </div>
 
-  <nav class="home-pathways" aria-label="Choose a help area">
-    <a class="home-pathway" href="everyday/index.html">
-      <span class="home-pathway-kicker">PLAIN-ENGLISH GUIDANCE</span>
+  </header>
+
+<section class="home-help-areas" aria-labelledby="help-areas-title">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-section-kicker">TWO WAYS TO FIND AN ANSWER</p>
+      <h2 id="help-areas-title">Choose the kind of help you need</h2>
+      <p>Start with plain-English instructions, or explore the deeper technical references.</p>
+    </div>
+  </div>
+  <div class="reference-card-grid">
+    <a class="reference-card" href="everyday/index.html">
       <strong>Everyday Help</strong>
-      <span>Step-by-step instructions for everyday tasks, setup and common questions.</span>
-      <span class="home-pathway-action">Explore Everyday Help <span aria-hidden="true">→</span></span>
+      <span>Simple, step-by-step instructions for setup, everyday tasks, languages and troubleshooting.</span>
+      <span class="reference-arrow">Open Everyday Help →</span>
     </a>
-    <a class="home-pathway" href="technical/index.html">
-      <span class="home-pathway-kicker">DETAILED REFERENCE</span>
+    <a class="reference-card" href="technical/index.html">
       <strong>Technical Documentation</strong>
-      <span>Product references, file formats, system behaviour and data boundaries.</span>
-      <span class="home-pathway-action">Explore technical references <span aria-hidden="true">→</span></span>
+      <span>Detailed product references, system behaviour, file formats and data boundaries.</span>
+      <span class="reference-arrow">Open Technical Documentation →</span>
     </a>
-  </nav>
-</header>
+  </div>
+</section>
 
 <section class="home-suite-start" aria-labelledby="suite-start-title">
   <div>
@@ -94,19 +102,6 @@ permalink: /index.html
   </div>
 </section>
 
-<section class="home-guides" aria-labelledby="guides-title">
-  <div class="home-guides-intro">
-    <p class="home-section-kicker">COMMON HELP TOPICS</p>
-    <h2 id="guides-title">A good place to start</h2>
-    <p>Open a focused guide for common setup and support questions.</p>
-  </div>
-  <div class="home-guide-list">
-    <a href="everyday/install-update.html"><span>01</span><span><strong>Install and update</strong><small>Installation, product workspaces and updates</small></span><span class="home-arrow" aria-hidden="true">→</span></a>
-    <a href="everyday/languages-and-spelling.html"><span>02</span><span><strong>Languages and spelling</strong><small>Display language, proofing and dictionaries</small></span><span class="home-arrow" aria-hidden="true">→</span></a>
-    <a href="everyday/troubleshooting.html"><span>03</span><span><strong>Troubleshooting</strong><small>Find safe next steps for common issues</small></span><span class="home-arrow" aria-hidden="true">→</span></a>
-    <a href="products/decks-slide-shows.html"><span>04</span><span><strong>Decks slide shows</strong><small>Start a slide show and move through a presentation</small></span><span class="home-arrow" aria-hidden="true">→</span></a>
-  </div>
-</section>
 
 <section class="home-reassurance" aria-labelledby="reassurance-title">
   <div>
@@ -115,6 +110,6 @@ permalink: /index.html
   </div>
   <div>
     <p>Brightdesk Help is free to read, static and read-only. You do not need an account, and you never need to upload your documents here.</p>
-    <p>It supports Brightdesk desktop software for Windows, macOS and Linux. Search stays in your browser, and you can move between everyday instructions and deeper technical references at any time.</p>
+    <p>It supports Brightdesk desktop software for Windows, macOS and Linux. Search stays in your browser, and you can open the Suite guide or any of the ten product guides.</p>
   </div>
 </section>
