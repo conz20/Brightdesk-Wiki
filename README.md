@@ -28,7 +28,7 @@ The customer-facing site is limited to:
 
 That is **33 HTML pages**. The generated site also contains only the approved local CSS, JavaScript, SVG and image assets plus the required headers file (58 files total). Everyday Help and Technical Documentation are separate, connected reading areas with separate navigation and browser-only search.
 
-Do not add other products or customer-facing sections. Do not publish development, architecture, repository, security, release-management, maintainer, owner-operation or administration material. Customers can browse the static site only; there are no edit controls, accounts, comments, uploads, forms or contribution features.
+Do not add other products or customer-facing sections. Keep internal engineering, repository, release-management, maintainer, owner-operation and administration material out of customer navigation. Customers can browse the static site only; there are no edit controls, accounts, comments, uploads, forms or contribution features.
 
 ## Product support and verification
 
@@ -37,12 +37,6 @@ Brightdesk Suite and all ten products are desktop software for Windows, macOS an
 Use the following labels honestly: Verified, Source-confirmed, Planned, Under test, Not available or Needs review. A design illustration is not a product screenshot. Use genuine screenshots only when captured from a current running product build and tied to the product version, operating system, source commit and successful verification evidence.
 
 The Help site is separate from Brightdesk Suite and all ten products. It is never installed, bundled, linked into product UI or required for installation, updates, spelling, dictionaries, offline use or any customer workflow.
-
-## Privacy
-
-Brightdesk is free forever. The Help site must remain static and read-only. Do not add analytics, advertising, tracking, customer accounts, uploads, comments, forms, remote AI, third-party scripts, external fonts, external images or customer-data collection. Search must remain in the visitor's browser and must not send search terms to a service.
-
-GitHub Pages processes visitor IP addresses and other technical request metadata for security and service delivery. Do not claim visitor metadata is never processed. Brightdesk must not add analytics, tracking or unnecessary data collection. See [GitHub's description of GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages).
 
 ## Build and checks
 

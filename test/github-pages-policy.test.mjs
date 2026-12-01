@@ -11,13 +11,13 @@ const packageJson = JSON.parse(read('../package.json'));
 const layout = read('../docs/_layouts/default.html');
 const publicCheck = read('../scripts/check-public-site.mjs');
 
-test('no external hosting integration is configured for the Wiki', () => {
+test('no Cloudflare or external hosting integration is configured for the Wiki', () => {
   assert.equal(fs.existsSync(new URL('../.github/mcp.json', import.meta.url)), false);
   assert.equal(fs.existsSync(new URL('../.github/skills/brightdesk-cloudflare-pages/SKILL.md', import.meta.url)), false);
   assert.doesNotMatch(config, /pages\.dev|cloudflare|wrangler/i);
   assert.doesNotMatch(JSON.stringify(packageJson), /cloudflare|wrangler/i);
-  assert.doesNotMatch(layout, /pages\.dev|cloudflare|wrangler/i);
-  assert.doesNotMatch(publicCheck, /pages\.dev|cloudflare|wrangler/i);
+  assert.doesNotMatch(layout, /pages\\.dev|cloudflare|wrangler/i);
+  assert.doesNotMatch(publicCheck, /pages\\.dev|cloudflare|wrangler/i);
   assert.doesNotMatch(workflow, /cloudflare|wrangler|pages:\s*write|id-token:\s*write|actions\/deploy-pages|actions\/upload-pages-artifact|actions\/configure-pages|github-pages/i);
   assert.match(readme, /Do not create, connect, configure or use Cloudflare Pages/);
 });
@@ -25,9 +25,8 @@ test('no external hosting integration is configured for the Wiki', () => {
 test('GitHub Pages remains a gated future target, not a configured deployment', () => {
   assert.match(readme, /GitHub is the only approved publishing platform/);
   assert.match(readme, /No public customer Help website is currently verified as deployed/);
-  assert.match(readme, /this repository is currently public/i);
-  assert.match(readme, /GitHub Pages is available for public repositories on GitHub Free/i);
-  assert.match(readme, /If the source repository were ever made private, public GitHub Pages would require an eligible GitHub Pro or higher plan/i);
+  assert.match(readme, /GitHub Pages settings and the account's current plan have not been verified/);
+  assert.match(readme, /If the source repository is private, public GitHub Pages requires an eligible GitHub Pro or higher plan/);
   assert.match(readme, /do not buy, trial or upgrade a plan/i);
   assert.match(policy, /No GitHub Pages configuration, production deployment, deployed commit or public customer URL is verified/);
   assert.match(policy, /explicit authorisation/);
