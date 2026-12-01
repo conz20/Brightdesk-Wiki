@@ -204,3 +204,14 @@ test('public output has separate Everyday and Technical page allowlists', () => 
   assert.ok(!exclusions.includes('- everyday') && !exclusions.includes('- technical'));
   assert.ok(layout.includes('Everyday Help') && layout.includes('Technical Documentation'));
 });
+
+const everydayPortal = fs.readFileSync(new URL('../docs/everyday/index.md', import.meta.url), 'utf8');
+
+test('Everyday Help landing page provides its own single read-only local search field', () => {
+  assert.match(everydayPortal, /<div class="home-search" role="search" aria-labelledby="help-search-label">/);
+  assert.match(everydayPortal, /<label id="help-search-label" for="help-search">Search Everyday Help<\/label>/);
+  assert.match(everydayPortal, /<input id="help-search" type="search" autocomplete="off"/);
+  assert.match(everydayPortal, /aria-controls="help-search-results"/);
+  assert.match(everydayPortal, /id="help-search-status" class="search-status" role="status"/);
+});
+
