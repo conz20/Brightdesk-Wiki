@@ -4,7 +4,7 @@ The source repository for the separate Brightdesk customer Help website. The Wik
 
 ## Current portfolio and source visibility
 
-**Checked: 1 December 2026.** The live Brightdesk portfolio contains **29 repositories: 13 public and 16 private**. This Wiki repository is currently public. The approved customer product lineup remains exactly ten products: Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace.
+**Checked: 1 December 2026.** The live Brightdesk portfolio contains **29 repositories: 13 public and 16 private**. This Wiki repository is currently public. The approved customer product lineup remains exactly ten customer products: Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace.
 
 Because this source repository is public, its GitHub files are publicly viewable. Keep credentials, customer information and other sensitive material out of the repository. The static-site allowlist controls what is built for the customer website; it does not make source files private.
 
