@@ -24,7 +24,7 @@ test('Brightdesk Pages skill fixes the private project, free hostname, build, ru
     'Root directory: repository root (/)',
     'npm run build:cloudflare',
     '_site',
-    '24.22.2',
+    '26.14.0',
     '3.4.4',
     '31 HTML pages',
     '24 local assets',
