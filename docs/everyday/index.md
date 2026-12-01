@@ -9,6 +9,15 @@ permalink: /everyday/index.html
   <p class="portal-kicker">EVERYDAY HELP</p>
   <h1 id="everyday-title">Let's find what you need</h1>
   <p class="portal-intro">You do not need technical knowledge. Choose the Brightdesk product you use, or tell us what you are trying to do and follow a simple guide.</p>
+  <div class="home-search" role="search" aria-labelledby="help-search-label">
+    <label id="help-search-label" for="help-search">Search Everyday Help</label>
+    <input id="help-search" type="search" autocomplete="off"
+      placeholder="Search a task, feature or product name"
+      aria-describedby="help-search-hint help-search-status" aria-controls="help-search-results">
+    <p id="help-search-hint" class="search-hint">Search Everyday Help, the Suite guide and all ten product guides. Your search stays in this browser.</p>
+    <p id="help-search-status" class="search-status" role="status" aria-live="polite">Type a word or task to find a guide.</p>
+    <ul id="help-search-results" class="search-results" aria-label="Matching help guides" hidden></ul>
+  </div>
   <p class="technical-switch"><a href="../index.html">← Back to the Help home</a> <span aria-hidden="true">·</span> <a href="../technical/index.html">Want the detailed version? Open Technical Documentation →</a></p>
 </header>
 <section class="product-directory" aria-labelledby="everyday-suite-title">
