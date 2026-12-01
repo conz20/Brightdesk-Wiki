@@ -45,19 +45,17 @@ Each area has its own navigation and local-only search. Visitors can move betwee
 
 ## Current release status
 
-**Draft — not production.** Keep [PR #6](https://github.com/conz20/Brightdesk-Wiki/pull/6) in draft and unmerged until the publication gates below are complete.
+**Reviewed: Wednesday, 2 December 2026.**
 
-The earlier completed [quality run #464](https://github.com/conz20/Brightdesk-Wiki/actions/runs/43587357146) passed 96 automated tests, Markdown-link checks, the Jekyll build and the earlier 27-page/52-file generated-output privacy audit. Its Cloudflare preview succeeded and its read-only launch audit scored 99/100 (A). That result does not validate the expanded current site.
+The customer Help source was reconciled and merged into `main` through [PR #6](https://github.com/conz20/Brightdesk-Wiki/pull/6) on **14 November 2026** (merge commit [`457408c`](https://github.com/conz20/Brightdesk-Wiki/commit/457408c41266b3e48c7487a3daf5e3666438a99c)). PR #6 is complete; it is no longer a draft.
 
-The current draft expands the approved customer output to **31 HTML pages, 24 local assets and one `_headers` policy file (56 files total)**. It adds shared Suite install/update, languages-and-spelling and troubleshooting guides, plus a focused Decks slide-show guide. The exact allowlist and regression fixture have been updated. The new guide pages are not verified by a successful current-head test run yet.
+The earlier main-branch quality run [#43587357146](https://github.com/conz20/Brightdesk-Wiki/actions/runs/43587357146) passed 96 automated tests, Markdown-link checks, the Jekyll build and the then-current public-output privacy audit. This is historical evidence for that merged source revision. It does not prove that a later redesign is merged, deployed or currently live.
 
-[Quality run #492](https://github.com/conz20/Brightdesk-Wiki/actions/runs/43593738729) on the preceding head `db6f1cb2bd9ce07e9b29e9b5d9d6918acd150cdf` failed before any workflow step ran. GitHub reports zero workflow steps, no runner log and no test execution. This is a runner/provisioning failure, not evidence that the source tests failed. The cause is not exposed by the repository check; do not enable paid usage or make the repository public as a workaround. See [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) and [GitHub Billing → Budgets and alerts](https://github.com/settings/billing).
+The active redesign is [draft PR #8](https://github.com/conz20/Brightdesk-Wiki/pull/8), last updated on 1 December 2026. It remains **open, draft and unmerged**. Its exact-head quality run [#46607862173](https://github.com/conz20/Brightdesk-Wiki/actions/runs/46607862173) passed the recorded source checks: pinned runtime setup, documentation tests, Markdown-link checks, Jekyll build and public-output privacy checks. That result applies to PR #8's branch commit, not `main`. It validates source output only; it is not a production deployment or a live-site verification.
 
-The Cloudflare Pages deployment for that same preceding head also failed with only a generic check result. Its account-only [Cloudflare build log](https://dash.cloudflare.com/?to=/a7ac2321cd83b2afb1be0dcca520f9d7/pages/view/brightdesk-help/04b58934-07f7-49d5-b033-d3615645d249) is required to identify the provider-side cause. Do not guess further source changes without that diagnostic.
+PR #8 also proposes changing the publishing platform to GitHub Pages. That change has not been approved or merged. Keep the existing Cloudflare Pages Free hosting arrangement and the permanent customer address **https://brightdesk-help.pages.dev/** unchanged. Do not change hosting, DNS, provider settings or publish a new production version as part of this README update.
 
-The permanent production website has not been changed. The current PR head still requires exact-head automated tests, Markdown-link checks, a Jekyll build, the 56-file privacy audit and a successful Cloudflare preview before publication.
-
-The repository uses only the read-only Cloudflare documentation MCP server. It does not require a Cloudflare API token or GitHub Agents secret.
+The current main website and its actual Cloudflare deployment must be checked separately before claiming that a particular source commit is live. Keep the source repository private and keep PR #8 in draft until its redesign and any proposed publishing changes have been reviewed and explicitly approved.
 
 ## Help guide structure
 
