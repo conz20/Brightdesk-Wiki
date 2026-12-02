@@ -34,7 +34,7 @@ Use these exact settings:
 | Root directory | / (repository root) |
 | Build command | npm run build:cloudflare |
 | Build output directory | _site |
-| Node.js version | .node-version sets 26.14.0 |
+| Node.js version | .node-version sets 26.13.1 |
 | Ruby version | .ruby-version sets 3.4.4 |
 | Preview branch | **None** |
 | Customer-facing public address | `https://brightdesk-help.pages.dev/` (canonical free project hostname) |
@@ -56,7 +56,7 @@ In the Pages project settings, open **Builds & deployments → Branch control**.
 Cloudflare's build command is npm run build:cloudflare. It performs the following sequence and must fail on any failed step:
 
 1. Install the locked Node dependencies with npm ci.
-2. Confirm Node.js 26.14.0.
+2. Confirm Node.js 26.13.1.
 3. Check validation-script syntax.
 4. Run all Node regression tests.
 5. Check every authored Markdown link.
