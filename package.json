@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Markdown-first Brightdesk customer help with private-source validation and static-site output checks.",
   "engines": {
-    "node": "24.22.2"
+    "node": "26.14.0"
   },
   "scripts": {
     "check:node": "node scripts/check-node-version.mjs",

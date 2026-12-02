@@ -91,3 +91,8 @@ Cloudflare Pages Free is the approved hosting route. Use the permanent address a
 - [ ] Pass exact-head automated tests, Markdown-link checks, Jekyll build and public-output privacy audit.
 - [ ] Verify the Cloudflare production deployment, HTTPS and deployed commit at the permanent customer address.
 - [ ] Keep the source repository private and keep PR #6 in draft until every publication gate is complete.
+
+
+## Development runtime
+
+Brightdesk Wiki uses Node.js **26.14.0 LTS** for validation and GitHub-hosted quality checks. The help website remains a separate public documentation site and does not add a customer product to the Brightdesk Suite.
