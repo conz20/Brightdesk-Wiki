@@ -95,4 +95,4 @@ Cloudflare Pages Free is the approved hosting route. Use the permanent address a
 
 ## Development runtime
 
-Brightdesk Wiki uses Node.js **26.14.0 LTS** for validation and GitHub-hosted quality checks. The help website remains a separate public documentation site and does not add a customer product to the Brightdesk Suite.
+Brightdesk Wiki uses Node.js **26.13.1 LTS** for validation and GitHub-hosted quality checks. The help website remains a separate public documentation site and does not add a customer product to the Brightdesk Suite.
