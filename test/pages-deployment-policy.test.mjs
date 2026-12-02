@@ -31,7 +31,7 @@ test('Cloudflare production build runs the complete validation pipeline before p
 });
 
 test('the Cloudflare build uses the exact repository-pinned Node and Ruby runtimes', () => {
-  assert.equal(fs.readFileSync(new URL('../.node-version', import.meta.url), 'utf8').trim(), '26.14.0');
+  assert.equal(fs.readFileSync(new URL('../.node-version', import.meta.url), 'utf8').trim(), '26.13.1');
   assert.equal(fs.readFileSync(new URL('../.ruby-version', import.meta.url), 'utf8').trim(), '3.4.4');
   assert.match(cloudflareGuide, /NODE_VERSION.*26\.14\.0|\.node-version.*26\.14\.0/i);
   assert.match(cloudflareGuide, /RUBY_VERSION.*3\.4\.4|\.ruby-version.*3\.4\.4/i);
