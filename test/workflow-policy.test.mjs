@@ -33,7 +33,7 @@ test('quality workflow pins and verifies the exact supported Node.js and Ruby ru
 
   assert.equal(nodeVersion, '26.14.0');
   assert.equal(packageJson.engines.node, '26.14.0');
-  assert.match(workflow, /node-version:\s*24\.22\.2/);
+  assert.match(workflow, /node-version:\s*26\.14\.0/);
   assert.match(workflow, /ruby-version:\s*['"]3\.4\.4['"]/);
   assert.equal(rubyVersion, '3.4.4');
   assert.ok(workflow.includes('npm run check:node'));
