@@ -22,7 +22,7 @@ test('quality workflow keeps one current run per PR and cancels obsolete revisio
 test('quality workflow uses pinned checkout, Node.js and Ruby actions', () => {
   assert.ok(workflow.includes('uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'));
   assert.ok(workflow.includes('uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1'));
-  assert.ok(workflow.includes('uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199'));
+  assert.ok(workflow.includes('uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7'));
   assert.match(workflow, /timeout-minutes:\s*10/);
 });
 
@@ -34,11 +34,11 @@ test('quality workflow pins and verifies the exact supported Node.js and Ruby ru
   assert.equal(nodeVersion, '26.14.0');
   assert.equal(packageJson.engines.node, '26.14.0');
   assert.match(workflow, /node-version:\s*26\.14\.0/);
-  assert.match(workflow, /ruby-version:\s*['"]3\.4\.4['"]/);
-  assert.equal(rubyVersion, '3.4.4');
+  assert.match(workflow, /ruby-version-file:\s*\.ruby-version/);
+  assert.equal(rubyVersion, '4.0.10');
   assert.ok(workflow.includes('npm run check:node'));
   assert.doesNotMatch(workflow, /node-version:\s*22(?:\.|['"])/);
-  assert.doesNotMatch(workflow, /ruby-version:\s*['"]3\.[0-3]\./);
+  assert.doesNotMatch(workflow, /ruby-version:\s*['"]3\./);
 });
 
 test('quality workflow disables dependency caches that could hide stale runtime state', () => {
