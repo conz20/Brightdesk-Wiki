@@ -35,7 +35,7 @@ Use these exact settings:
 | Build command | npm run build:cloudflare |
 | Build output directory | _site |
 | Node.js version | .node-version sets 26.14.0 |
-| Ruby version | .ruby-version sets 3.4.4 |
+| Ruby version | .ruby-version sets 4.0.10 |
 | Preview branch | **None** |
 | Customer-facing public address | `https://brightdesk-help.pages.dev/` (canonical free project hostname) |
 | Cloudflare Pages project hostname | `https://brightdesk-help.pages.dev/` (public customer Help address) |
