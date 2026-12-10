@@ -32,10 +32,10 @@ jobs:
           node-version: 26.14.0
           package-manager-cache: false
 
-      - name: Set up Ruby 3.4.4
-        uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # pinned ruby/setup-ruby action
+      - name: Set up Ruby 4.0.10
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # ruby/setup-ruby v1.348.0
         with:
-          ruby-version: '3.4.4'
+          ruby-version-file: .ruby-version
           bundler-cache: false
 
       - name: Verify pinned runtimes

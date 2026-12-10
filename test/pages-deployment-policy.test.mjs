@@ -32,9 +32,9 @@ test('Cloudflare production build runs the complete validation pipeline before p
 
 test('the Cloudflare build uses the exact repository-pinned Node and Ruby runtimes', () => {
   assert.equal(fs.readFileSync(new URL('../.node-version', import.meta.url), 'utf8').trim(), '26.14.0');
-  assert.equal(fs.readFileSync(new URL('../.ruby-version', import.meta.url), 'utf8').trim(), '3.4.4');
+  assert.equal(fs.readFileSync(new URL('../.ruby-version', import.meta.url), 'utf8').trim(), '4.0.10');
   assert.match(cloudflareGuide, /NODE_VERSION.*26\.14\.0|\.node-version.*26\.14\.0/i);
-  assert.match(cloudflareGuide, /RUBY_VERSION.*3\.4\.4|\.ruby-version.*3\.4\.4/i);
+  assert.match(cloudflareGuide, /RUBY_VERSION.*4\.0\.10|\.ruby-version.*4\.0\.10/i);
 });
 
 test('Jekyll builds from the customer docs folder at the Pages project root', () => {
