@@ -46,34 +46,64 @@ function initialiseHelpSearch() {
   const topics = Array.from(index.querySelectorAll('a')).map(link => ({
     title: link.textContent.trim(),
     href: link.getAttribute('href'),
+    kind: link.getAttribute('data-kind') || '',
     searchText: link.getAttribute('data-search-text') || ''
   }));
   function updateResults() {
     const query = input.value;
     results.replaceChildren();
-    if (!normaliseSearchText(query)) {
-      results.hidden = true;
-      status.textContent = 'Type a word or task to find a guide.';
-      return;
-    }
+    results.hidden = true;
+    status.textContent = '';
+    if (!normaliseSearchText(query)) return;
     const matches = searchTopics(topics, query);
     if (matches.length === 0) {
-      results.hidden = true;
-      status.textContent = 'No matching guide found. Try a product name or a simpler word.';
+      status.textContent = 'Nothing found. Try a product name or a simpler word.';
       return;
     }
     for (const topic of matches) {
       const item = document.createElement('li');
       const link = document.createElement('a');
+      const kind = document.createElement('small');
       link.href = topic.href;
       link.textContent = topic.title;
+      kind.textContent = topic.kind;
+      link.append(kind);
       item.append(link);
       results.append(item);
     }
     results.hidden = false;
-    status.textContent = matches.length + (matches.length === 1 ? ' guide found.' : ' guides found.');
+    status.textContent = matches.length + (matches.length === 1 ? ' page found.' : ' pages found.');
+  }
+  function moveThroughResults(event) {
+    const links = Array.from(results.querySelectorAll('a'));
+    const position = links.indexOf(document.activeElement);
+    if (event.key === 'Enter' && event.target === input && links.length) {
+      event.preventDefault();
+      links[0].click();
+    } else if (event.key === 'Escape') {
+      input.value = '';
+      updateResults();
+      input.focus();
+    } else if (event.key === 'ArrowDown' && links.length) {
+      event.preventDefault();
+      links[Math.min(position + 1, links.length - 1)].focus();
+    } else if (event.key === 'ArrowUp' && position >= 0) {
+      event.preventDefault();
+      (links[position - 1] || input).focus();
+    }
   }
   input.addEventListener('input', updateResults);
+  input.closest('.help-search').addEventListener('keydown', moveThroughResults);
+  if (input.value) updateResults();
 }
 
-if (typeof document !== 'undefined') initialiseHelpSearch();
+/* Browsers without ::details-content cannot show a closed list, so open it on wide screens. */
+function showSideList() {
+  const side = document.querySelector('.side');
+  if (side && !CSS.supports('selector(::details-content)') && matchMedia('(min-width: 861px)').matches) side.open = true;
+}
+
+if (typeof document !== 'undefined') {
+  initialiseHelpSearch();
+  showSideList();
+}

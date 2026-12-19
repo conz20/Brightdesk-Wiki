@@ -5,10 +5,9 @@ description: Lists record schema, custom column types, search, sorting and statu
 permalink: /technical/products/lists.html
 ---
 
-# Lists technical reference
-
 <img class="technical-product-icon" src="../../assets/images/product-icons/lists.svg" alt="Brightdesk Lists application icon" width="80" height="80" loading="lazy">
 
+# Lists technical reference
 
 Lists is a local structured-list workspace.
 

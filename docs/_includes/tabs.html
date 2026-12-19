@@ -1,0 +1,5 @@
+<nav class="guide-tabs" aria-label="Help for this product">
+  <a href="{{ '/simple/' | append: include.slug | append: '.html' | relative_url }}"{% if include.now == 'simple' %} aria-current="page"{% endif %}>Simple guide</a>
+  <a href="{{ '/products/' | append: include.slug | append: '.html' | relative_url }}"{% if include.now == 'full' %} aria-current="page"{% endif %}>Full guide</a>
+  <a href="{{ '/technical/products/' | append: include.slug | append: '.html' | relative_url }}"{% if include.now == 'technical' %} aria-current="page"{% endif %}>Technical reference</a>
+</nav>

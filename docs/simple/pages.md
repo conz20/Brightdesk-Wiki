@@ -1,0 +1,24 @@
+---
+layout: default
+title: Write a letter
+description: Write a letter in Brightdesk Pages, in a few short steps and everyday words.
+permalink: /simple/pages.html
+---
+
+![Brightdesk Pages product icon](../assets/images/product-icons/pages.svg){: .product-guide-icon }
+
+# Write a letter
+
+Pages is for letters, notes and anything you would write on paper.
+{: .lede }
+
+1. Open Brightdesk Pages. You will see a blank page.
+2. Click on the page.
+3. Start typing.
+4. To keep a copy, click **File**, then **Save as**.
+5. Click **Save** for a copy you can change later, or **PDF document** for a copy to print or send.
+
+**What you should see:** Your words are on the page.
+{: .result }
+
+Ready for more? [Open the full Pages guide](../products/pages.html), or [choose another simple guide](index.html).

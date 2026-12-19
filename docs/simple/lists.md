@@ -1,0 +1,23 @@
+---
+layout: default
+title: Make a list
+description: Make a list in Brightdesk Lists, in a few short steps and everyday words.
+permalink: /simple/lists.html
+---
+
+![Brightdesk Lists product icon](../assets/images/product-icons/lists.svg){: .product-guide-icon }
+
+# Make a list
+
+Lists is for keeping track of things, such as books, tools or repairs.
+{: .lede }
+
+1. Open Brightdesk Lists and click **New list**.
+2. Type a name, such as **Books**, and click **Create**.
+3. Click **Add new item**.
+4. Type a title and click **Save**.
+
+**What you should see:** Your item is in the list. Click **Add new item** to add more.
+{: .result }
+
+Ready for more? [Open the full Lists guide](../products/lists.html), or [choose another simple guide](index.html).

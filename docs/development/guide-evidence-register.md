@@ -43,7 +43,7 @@ The Workspace repository's current README, committed `src/index.html`, `src/work
 
 ## Release boundary
 
-This register is maintainer-only. The current PR #6 draft public-output allowlist is 31 HTML pages, 24 local assets and one `_headers` policy file (56 files total). This includes the Help homepage, Everyday Help, Suite guide, shared topic guides, ten product guides, the Decks slide-show guide and Technical Documentation. Do not publish repository source links, build notes, this register or other maintainer documents.
+This register is maintainer-only. The public-output allowlist is 42 HTML pages, 34 local assets and one `_headers` policy file (77 files total). This includes the Help homepage, Everyday Help, the simple guides, Suite guide, shared topic guides, ten product guides, the Decks slide-show guide and Technical Documentation. Do not publish repository source links, build notes, this register or other maintainer documents.
 
 
 ## Source review update — 13 November 2026
@@ -126,3 +126,26 @@ A source-level structure check was completed across all ten current customer pro
 | Return link to Brightdesk Help | Present in all ten guides |
 
 **Outcome:** the ten product pages have a consistent baseline structure. This does not verify anchor-target correctness in a rendered Jekyll build, visual hierarchy, responsive behaviour, alt-text quality beyond the source markup, or any product workflow. It is not a desktop walkthrough and does not promote a guide to Verified. Keep all ten guides at **Needs review** until the build checks run and their documented workflows are completed in current installed Windows, macOS and Linux builds where claimed.
+
+## Simple guides and product pictures — 20 December 2026
+
+**Simple guides.** The ten guides in `docs/simple/` were written from tasks carried out by clicking and typing in each product. The products ran from `main` source, version 0.1.0, on Linux. Windows, macOS and installed copies were not tested, so this is not the full walkthrough above. All ten full guides stay at **Needs review**.
+
+**Notes.** After naming a new page, the first click on another page did not open it; the second did. The simple guide mentions this.
+
+**Full guides that no longer match the product.** Forms, Lists, Planner, Database, Workspace and Sheets name controls that have since changed. They need rewriting.
+
+**Product pictures.** The ten files in `docs/assets/images/windows/` are exact copies of the light pictures in [Brightdesk-Assets](https://github.com/conz20/Brightdesk-Assets/blob/main/docs/app-screens.md). They show version 0.1.0 running from source on Linux, with made-up content. They are **not** verified screenshots of an installed product. They go beyond the screenshot gate in `assets/screenshots/README.md`, so the owner must approve them before this design is published.
+
+| Product | Source commit | SHA-256 |
+| --- | --- | --- |
+| Pages | `19b4830fa6a43dba0253417755001c13fdaabee2` | `7f79a5f95501731d25dafd42a4e071891cdfdde6c5b6304249a86b72e2785728` |
+| Sheets | `f1dbd3d4ffce40ddb74f9419abdb5d812e6da745` | `f52c0e514a6f667e6770ff6e2dca477bee0bc418a0edb2eb91c83d4db7ec8afe` |
+| Decks | `ba4db1250c3b275e128538ada86ee76df8982719` | `dd9dff362c8c0ade4b3dcbb662bdf3e63ad2ebce2e236f459101aa3102cc4651` |
+| Notes | `788b5a0ca8689224d387f3bfb1346a94d5e9378d` | `78ceda73b23afcac03ca561ee67ff3a7c813ab2354cf3db8089482bb2133d819` |
+| Database | `0fdb1d0adb32771d5f1d2234fba95f282253f0d2` | `98992063a6943f796695cc9cba322fe4de1428820387ca6c9d5fc6faecfc841d` |
+| Forms | `283c9245fb349e87c0b56849ac9683403382e3b3` | `a874130d34a7ee0d7ff900eaf5be6ec4b7ec8ab956aecd0151d12ebe6731b8e6` |
+| Lists | `bf74239cb73f609f298c164c0f6258ebc88570f0` | `3982df1b8c0de7648d655e550b722c6acba1bc23383a67a51e5eb52ba0a280cb` |
+| Planner | `2477a1e61329557d5cb7b560884a54bb75b123db` | `d48905afc82faea27970a6903098d546d9678d2d8baecf1de337f317fe2535b8` |
+| To Do | `0a09a35d20d0f696b65af2b79062928797cb39bb` | `021824d16b56ab8f76c23b0d2480aa510709bfc7c113316252050277d80b9987` |
+| Workspace | `0fd1dae8484be60cca9e50592fcaaa4ef7adbc1d` | `2e662d7f22b70459dc74c47557e9542533de9e4f32cef594011f8ce802a99590` |

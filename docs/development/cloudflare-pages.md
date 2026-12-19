@@ -6,7 +6,7 @@ Brightdesk Suite, the ten approved desktop products and Brightdesk Help remain f
 
 Brightdesk Help is a separate, static, read-only public website. It is not a customer product, desktop application, Suite component, installer payload, App Centre item or runtime dependency. It does not receive customer documents or product data.
 
-The source repository conz20/Brightdesk-Wiki remains private. The current PR #6 customer site build contains 31 approved HTML pages: the Help homepage, Everyday Help homepage, Suite getting-started guide, ten Everyday Help product guides, the Technical Documentation homepage, three system references and ten technical product references. It also contains 24 local assets: one CSS file, one browser-search JavaScript file, ten product icons, ten workflow illustrations, the favicon and the social-preview SVG, plus one `_headers` policy file: 56 files total. The exact output allowlist in `scripts/check-public-site.mjs` is authoritative.
+The source repository conz20/Brightdesk-Wiki remains private. The current PR #6 customer site build contains 42 approved HTML pages: the Help homepage, Everyday Help homepage, eleven simple-guide pages, Suite getting-started guide, ten Everyday Help product guides, the Technical Documentation homepage, three system references and ten technical product references. It also contains 34 local assets: one CSS file, one browser-search JavaScript file, ten product icons, ten product pictures, ten workflow illustrations, the favicon and the social-preview SVG, plus one `_headers` policy file: 77 files total. The exact output allowlist in `scripts/check-public-site.mjs` is authoritative.
 
 ## Owner authorisation and cost boundary
 
@@ -19,7 +19,7 @@ The source repository conz20/Brightdesk-Wiki remains private. The current PR #6 
 - Do not configure a custom domain or change DNS/nameservers. The free `pages.dev` hostname is the approved customer-facing address.
 
 
-Cloudflare Pages Free currently allows 500 builds per month and one concurrent build. The 56-file Help output is well below the Free plan's 20,000-file limit. Check the [official Pages limits](https://developers.cloudflare.com/pages/platform/limits/) before relying on quotas, as provider limits can change.
+Cloudflare Pages Free currently allows 500 builds per month and one concurrent build. The 77-file Help output is well below the Free plan's 20,000-file limit. Check the [official Pages limits](https://developers.cloudflare.com/pages/platform/limits/) before relying on quotas, as provider limits can change.
 
 ## Cloudflare project configuration
 
@@ -64,11 +64,12 @@ Cloudflare's build command is npm run build:cloudflare. It performs the followin
 7. Build the real Jekyll site into _site/.
 8. Run scripts/check-public-site.mjs against the generated output.
 
-The output audit requires exactly 56 files:
+The output audit requires exactly 77 files:
 
-**31 HTML pages**
+**42 HTML pages**
 - `index.html` — Brightdesk Help homepage.
 - `everyday/index.html` — Everyday Help homepage.
+- `simple/index.html` and one `simple/` page for each of the ten products — eleven simple-guide pages.
 - `customer-start-here.html` — Suite getting-started guide.
 - `everyday/install-update.html`, `everyday/languages-and-spelling.html` and `everyday/troubleshooting.html` — shared customer topic guides.
 - `products/decks-slide-shows.html` — focused Decks slide-show guide.
@@ -77,7 +78,8 @@ The output audit requires exactly 56 files:
 - `technical/system-overview.html`, `technical/file-formats.html` and `technical/data-and-privacy.html` — three system references.
 - `technical/products/pages.html`, `technical/products/sheets.html`, `technical/products/decks.html`, `technical/products/notes.html`, `technical/products/database.html`, `technical/products/forms.html`, `technical/products/lists.html`, `technical/products/planner.html`, `technical/products/to-do.html` and `technical/products/workspace.html` — ten technical product references.
 
-**24 local assets**
+**34 local assets**
+- `assets/images/windows/` — exactly ten PNG pictures of the running products.
 - `assets/css/site.css` — local styling.
 - `assets/js/search.js` — local-only browser search.
 - `assets/images/product-icons/` — exactly ten product SVG icons.
@@ -88,7 +90,7 @@ The output audit requires exactly 56 files:
 **One policy file**
 - `_headers` — Cloudflare response-security headers.
 - `assets/css/site.css` — local styling.
-- `assets/js/search.js` — local-only browser search for the active help area. The generated script must remain free of network requests, analytics and visitor storage.
+- `assets/js/search.js` — local-only browser search across every public help page. The generated script must remain free of network requests, analytics and visitor storage.
 - `assets/images/product-icons/` — exactly ten approved Brightdesk product SVG icons.
 - `assets/images/workflows/` — exactly ten approved workflow SVG illustrations. They are labelled illustrations, not screenshots from running products.
 

@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/notes.html
 ---
 
-# Brightdesk Notes
-
 ![Brightdesk Notes product icon](../assets/images/product-icons/notes.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-notes.svg" alt="Three-step workflow: create a note, capture an idea, then keep a copy." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Notes
 
 ## Overview
 
 Use Notes to capture quick thoughts, reminders and short pieces of information.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -36,6 +24,12 @@ Use Notes to capture quick thoughts, reminders and short pieces of information.
 4. Your note text is saved on this device as you work.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-notes.svg" alt="Three-step workflow: create a note, capture an idea, then keep a copy." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Add a date or simple checklist marker
 

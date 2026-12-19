@@ -45,7 +45,7 @@ The website provides two connected but separate reading areas:
 - **Everyday Help:** simple, plain-English, task-first instructions for customers.
 - **Technical Documentation:** deeper product, file-format, system and privacy references.
 
-Each area has its own navigation and local-only search. Visitors can move between the two areas without needing an account.
+One search covers both areas and runs in the browser. Visitors can move between the two areas without needing an account.
 
 ## Current release status
 
@@ -72,7 +72,7 @@ The existing guides, links and topics stay. [PR #8](https://github.com/conz20/Br
 
 Each product guide covers an overview, getting started, workflows, troubleshooting and a link to its technical reference. Shared guides cover installing and updating, languages and spelling, and troubleshooting. Decks also has a focused slide-show guide.
 
-Everyday Help and Technical Documentation have separate searches, and both run in the visitor's browser. New pages must pass the build and privacy checks before publication.
+Search covers every public help page and runs in the visitor's browser. New pages must pass the build and privacy checks before publication.
 
 ## Design and content
 

@@ -5,10 +5,9 @@ description: Task properties, views, search, due-date ordering and completion st
 permalink: /technical/products/to-do.html
 ---
 
-# To Do technical reference
-
 <img class="technical-product-icon" src="../../assets/images/product-icons/to-do.svg" alt="Brightdesk To Do application icon" width="80" height="80" loading="lazy">
 
+# To Do technical reference
 
 To Do is Brightdesk's personal task workspace.
 

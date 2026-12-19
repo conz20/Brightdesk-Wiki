@@ -21,7 +21,7 @@ Individual product references describe important data behaviours, including loca
 
 ## Help website boundary
 
-Brightdesk Help is one static, read-only website with two connected areas: Everyday Help and Technical Documentation. They have separate navigation and separate local search indexes, but share the same website and public address.
+Brightdesk Help is one static, read-only website with simple guides, full guides and technical references. Search covers all of them and runs in your browser.
 
 - Visitors do not create accounts or sign in.
 - The sites do not contain contact forms, comments, uploads or public editing.

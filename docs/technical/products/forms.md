@@ -5,10 +5,9 @@ description: Form question types, required questions, choice limits, preview and
 permalink: /technical/products/forms.html
 ---
 
-# Forms technical reference
-
 <img class="technical-product-icon" src="../../assets/images/product-icons/forms.svg" alt="Brightdesk Forms application icon" width="80" height="80" loading="lazy">
 
+# Forms technical reference
 
 Forms lets customers create local forms and review the responses submitted on the same device.
 

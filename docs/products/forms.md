@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/forms.html
 ---
 
-# Brightdesk Forms
-
 ![Brightdesk Forms product icon](../assets/images/product-icons/forms.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-forms.svg" alt="Three-step workflow: create a form, add questions, then preview the form." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Forms
 
 ## Overview
 
 Use Forms to create local forms, surveys and quizzes, then review the responses saved on your device.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -35,6 +23,12 @@ Use Forms to create local forms, surveys and quizzes, then review the responses 
 3. Select the new form in the left-hand list.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-forms.svg" alt="Three-step workflow: create a form, add questions, then preview the form." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Set the form title and description
 

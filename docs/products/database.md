@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/database.html
 ---
 
-# Brightdesk Database
-
 ![Brightdesk Database product icon](../assets/images/product-icons/database.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-database.svg" alt="Three-step workflow: create a table, choose fields, then add records." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Database
 
 ## Overview
 
 Use Database to keep structured information in tables with named fields.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -36,6 +24,12 @@ Use Database to keep structured information in tables with named fields.
 4. Select a table in the left-hand list to work with it.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-database.svg" alt="Three-step workflow: create a table, choose fields, then add records." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Add fields
 

@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -85,6 +86,15 @@ test('published product icons remain byte-for-byte copies of the canonical asset
     const sourceIcon = fs.readFileSync(path.join(root, 'assets', 'icons', name + '.svg'), 'utf8');
     const publicIcon = fs.readFileSync(path.join(root, 'docs', 'assets', 'images', 'product-icons', name + '.svg'), 'utf8');
     assert.equal(publicIcon, sourceIcon, name + ' public icon must match the canonical library');
+  }
+});
+
+test('product pictures match the recorded originals', () => {
+  const record = fs.readFileSync(path.join(root, 'docs', 'development', 'guide-evidence-register.md'), 'utf8');
+  for (const product of expected.keys()) {
+    const name = product.replace(/\.md$/, '');
+    const picture = fs.readFileSync(path.join(root, 'docs', 'assets', 'images', 'windows', name + '.png'));
+    assert.ok(record.includes(createHash('sha256').update(picture).digest('hex')), name + ' picture must match its evidence record');
   }
 });
 

@@ -5,10 +5,9 @@ description: Page layout, document handling and export capabilities in Brightdes
 permalink: /technical/products/pages.html
 ---
 
-# Pages technical reference
-
 <img class="technical-product-icon" src="../../assets/images/product-icons/pages.svg" alt="Brightdesk Pages application icon" width="80" height="80" loading="lazy">
 
+# Pages technical reference
 
 Pages is Brightdesk's document editor for letters, reports and other formatted documents.
 

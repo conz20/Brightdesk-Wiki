@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/decks.html
 ---
 
-# Brightdesk Decks
-
 ![Brightdesk Decks product icon](../assets/images/product-icons/decks.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-decks.svg" alt="Three-step workflow: add slides, arrange the content, then present your work." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Decks
 
 ## Overview
 
 Use Decks to build and present a slide presentation.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="decks-slide-shows.html">Slide shows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -36,6 +24,12 @@ Use Decks to build and present a slide presentation.
 4. Your edits are saved on this device as you work.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-decks.svg" alt="Three-step workflow: add slides, arrange the content, then present your work." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Add and organise slides
 

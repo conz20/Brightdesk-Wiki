@@ -54,6 +54,8 @@ The customer Help website currently permits exactly twenty product SVGs: ten pro
 
 Until that gate is met, keep product guides marked **Needs review** where the complete running-product workflow has not been verified. This checklist does not approve or publish any screenshot.
 
+**Proposed exception, 20 December 2026:** the new Help design uses ten product pictures taken from source on Linux. They are recorded in `docs/development/guide-evidence-register.md`, captioned as Linux pictures and not called verified. The owner must approve this before the design is published.
+
 ## Evidence metadata
 
 Copy `evidence-template.json` once for each screenshot. Leave the status as `not-captured` until a genuine image exists; never fill missing build or capture details by guessing.

@@ -1,0 +1,23 @@
+---
+layout: default
+title: Add up some numbers
+description: Add up some numbers in Brightdesk Sheets, in a few short steps and everyday words.
+permalink: /simple/sheets.html
+---
+
+![Brightdesk Sheets product icon](../assets/images/product-icons/sheets.svg){: .product-guide-icon }
+
+# Add up some numbers
+
+Sheets is for sums, budgets and lists of numbers. Each box is called a cell.
+{: .lede }
+
+1. Open Brightdesk Sheets.
+2. Click the first box, at the top left. It is called **A1**.
+3. Type **10** and press **Enter**. Then do the same with **20** and **30**.
+4. In the next box down, type **=SUM(A1:A3)** and press **Enter**.
+
+**What you should see:** The box shows 60. Sheets added the three numbers for you.
+{: .result }
+
+Ready for more? [Open the full Sheets guide](../products/sheets.html), or [choose another simple guide](index.html).

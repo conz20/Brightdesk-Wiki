@@ -5,10 +5,9 @@ description: Slide operations, presentation themes and file handling in Brightde
 permalink: /technical/products/decks.html
 ---
 
-# Decks technical reference
-
 <img class="technical-product-icon" src="../../assets/images/product-icons/decks.svg" alt="Brightdesk Decks application icon" width="80" height="80" loading="lazy">
 
+# Decks technical reference
 
 Decks is Brightdesk's slide presentation workspace.
 
