@@ -94,7 +94,7 @@ Sort names from A to Z, or numbers from small to big.
 
 ## Work out an average
 
-The average is the middle amount across all your numbers.
+The average is the total shared out evenly across all your numbers.
 
 <ol>
   <li><p>Type <strong>Average</strong> in A8, then click B8.</p></li>

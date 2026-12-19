@@ -81,7 +81,7 @@ Use this for anything you cannot do without, such as a name.
 Good for asking how someone would like to help.
 
 <ol>
-  <li><p>Choose <strong>Multiple answers</strong> and type your question. Press <strong>Enter</strong>.</p>
+  <li><p>Choose <strong>Multiple answers</strong> and type your question. Type each answer people can pick and press <strong>Enter</strong> after it.</p>
     <a class="step-picture" href="../assets/images/examples/forms-6-1.png"><img src="../assets/images/examples/forms-6-1.png" alt="A question in Forms that allows more than one answer" width="1200" height="780" loading="lazy"></a></li>
 </ol>
 
