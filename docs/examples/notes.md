@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Notes examples
-description: 4 worked examples for Brightdesk Notes, with a picture of each important step.
+description: 8 worked examples for Brightdesk Notes, with a picture of each important step.
 permalink: /examples/notes.html
 ---
 
@@ -65,5 +65,57 @@ Search looks through every notebook at once.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> The pages with that word, in the list beside your note. Click one to open it.</p>
+
+## Draw on a page
+
+Sketch a plan with your mouse, a pen or your finger.
+
+<ol>
+  <li><p>Clear the search box and choose <strong>Add page</strong>. Give it a name.</p></li>
+  <li><p>Open the <strong>Draw</strong> tab and choose <strong>Pen</strong>.</p></li>
+  <li><p>Press the mouse button and draw.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-5-1.png"><img src="../assets/images/examples/notes-5-1.png" alt="A simple garden plan drawn by hand on a page in Notes" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your drawing is saved with the page.</p>
+
+## Make a small chart
+
+Type the names and numbers, and Notes draws the chart.
+
+<ol>
+  <li><p>Choose <strong>Add page</strong> and give it a name. Click in the page.</p></li>
+  <li><p>Open the <strong>Insert</strong> tab and choose <strong>Diagram</strong>.</p></li>
+  <li><p>Type <strong>bar: What we picked</strong> on the first line. Then type each name and number, such as <strong>Tomato: 12</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-6-1.png"><img src="../assets/images/examples/notes-6-1.png" alt="The chart box in Notes with three names and numbers typed in" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>OK</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-6-2.png"><img src="../assets/images/examples/notes-6-2.png" alt="A bar chart on a page in Notes" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A bar chart on your page. Type <strong>pie:</strong> instead of <strong>bar:</strong> for a round one.</p>
+
+## Change the paper
+
+Colour a page so you can spot it quickly, or add dots to help you line things up.
+
+<ol>
+  <li><p>Open the <strong>View</strong> tab.</p></li>
+  <li><p>Under <strong>Page setup</strong>, choose a paper colour and a pattern.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-7-1.png"><img src="../assets/images/examples/notes-7-1.png" alt="A page in Notes on green paper with large dots" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Only this page changes. Your other pages stay as they were.</p>
+
+## Keep an older version
+
+Save a version before a big change, so you can go back.
+
+<ol>
+  <li><p>Open the <strong>History</strong> tab and choose <strong>Save version</strong>.</p></li>
+  <li><p>Choose <strong>Page versions</strong> to see the ones you have kept.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-8-1.png"><img src="../assets/images/examples/notes-8-1.png" alt="The list of saved versions of a page in Notes" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Each version has its date and time.</p>
 
 Need more detail? [Open the full Notes guide](../products/notes.html), or [see examples for another product](index.html).

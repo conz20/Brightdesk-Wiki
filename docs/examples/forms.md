@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Forms examples
-description: 4 worked examples for Brightdesk Forms, with a picture of each important step.
+description: 8 worked examples for Brightdesk Forms, with a picture of each important step.
 permalink: /examples/forms.html
 ---
 
@@ -58,10 +58,55 @@ Stars are quick to answer and easy to compare.
 
 <ol>
   <li><p>Choose <strong>Questions</strong> to go back to your form.</p></li>
-  <li><p>Choose <strong>Rating</strong> and type your question, such as <strong>How was our last open day?</strong></p>
+  <li><p>Choose <strong>Rating</strong> and type your question, such as <strong>How was our last open day?</strong> Press <strong>Enter</strong>.</p>
     <a class="step-picture" href="../assets/images/examples/forms-4-1.png"><img src="../assets/images/examples/forms-4-1.png" alt="A star rating question added to a form in Forms" width="1200" height="780" loading="lazy"></a></li>
 </ol>
 
 <p class="result"><strong>What you should see:</strong> A row of stars under your question.</p>
+
+## Make sure a question is answered
+
+Use this for anything you cannot do without, such as a name.
+
+<ol>
+  <li><p>Click the question, such as <strong>Your name</strong>.</p></li>
+  <li><p>Tick <strong>Required</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-5-1.png"><img src="../assets/images/examples/forms-5-1.png" alt="A question in Forms with Required ticked" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> People must answer it before they can send the form.</p>
+
+## Let people choose more than one answer
+
+Good for asking how someone would like to help.
+
+<ol>
+  <li><p>Choose <strong>Multiple answers</strong> and type your question. Press <strong>Enter</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-6-1.png"><img src="../assets/images/examples/forms-6-1.png" alt="A question in Forms that allows more than one answer" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Square boxes mean people can tick as many as they like.</p>
+
+## Ask for a date
+
+A date question shows a calendar, so dates are never mixed up.
+
+<ol>
+  <li><p>Choose <strong>Date</strong> and type your question. Press <strong>Enter</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-7-1.png"><img src="../assets/images/examples/forms-7-1.png" alt="A date question in Forms" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> People pick a day from a calendar.</p>
+
+## Split a long form into parts
+
+Short parts feel quicker to fill in.
+
+<ol>
+  <li><p>Choose <strong>Section</strong> and type a name for the next part.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-8-1.png"><img src="../assets/images/examples/forms-8-1.png" alt="A new section added to a form in Forms" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Questions you add now go in the new part.</p>
 
 Need more detail? [Open the full Forms guide](../products/forms.html), or [see examples for another product](index.html).

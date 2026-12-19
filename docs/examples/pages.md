@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Pages examples
-description: 4 worked examples for Brightdesk Pages, with a picture of each important step.
+description: 9 worked examples for Brightdesk Pages, with a picture of each important step.
 permalink: /examples/pages.html
 ---
 
@@ -64,5 +64,69 @@ A comment sits beside the words. It does not change them.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Your comment appears beside the page, next to the word you chose.</p>
+
+## Find a word and change it everywhere
+
+Useful when a name or a date changes.
+
+<ol>
+  <li><p>In the <strong>Navigation</strong> list on the left, choose <strong>Results</strong>.</p></li>
+  <li><p>Type the word you want to find, then the word to use instead.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-5-1.png"><img src="../assets/images/examples/pages-5-1.png" alt="The find and replace boxes in Pages, with Saturday to be changed to Sunday" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Replace all</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-5-2.png"><img src="../assets/images/examples/pages-5-2.png" alt="The newsletter in Pages after every Saturday became Sunday" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Every matching word is changed. Choose <strong>Undo</strong> if you change your mind.</p>
+
+## Make the margins wider or narrower
+
+Narrow margins fit more on a page. Wide ones leave room for notes.
+
+<ol>
+  <li><p>Open the <strong>Layout</strong> tab and choose <strong>Margins</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-6-1.png"><img src="../assets/images/examples/pages-6-1.png" alt="The margin choices in Pages: Normal, Narrow, Moderate and Wide" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose one, such as <strong>Narrow</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-6-2.png"><img src="../assets/images/examples/pages-6-2.png" alt="A Pages document with narrow margins" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The whole document moves to fit the new margins.</p>
+
+## Put a name at the top of every page
+
+Good for a club name, a date or a page title.
+
+<ol>
+  <li><p>Open the <strong>Insert</strong> tab and choose <strong>Header</strong>.</p></li>
+  <li><p>Type your words in one of the boxes under <strong>Top of the page</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-7-1.png"><img src="../assets/images/examples/pages-7-1.png" alt="The header box in Pages with a club name typed in" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Save your change.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-7-2.png"><img src="../assets/images/examples/pages-7-2.png" alt="A Pages document with the club name at the top of the page" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The same words appear at the top of every page.</p>
+
+## See how many words you have
+
+Handy when you have a limit to stay under.
+
+<ol>
+  <li><p>Open the <strong>Review</strong> tab and choose <strong>Word count</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-8-1.png"><img src="../assets/images/examples/pages-8-1.png" alt="The word count box in Pages" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The number of pages, words and paragraphs. The word count also shows at the bottom of the window.</p>
+
+## Show what you changed
+
+Track changes lets someone else see each edit and say yes or no to it.
+
+<ol>
+  <li><p>Open the <strong>Review</strong> tab and choose <strong>Track changes</strong>.</p></li>
+  <li><p>Click in your text and type something new.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-9-1.png"><img src="../assets/images/examples/pages-9-1.png" alt="A tracked change in Pages, with the new words marked" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> New words are marked. Choose <strong>Accept</strong> to keep a change or <strong>Reject</strong> to take it out.</p>
 
 Need more detail? [Open the full Pages guide](../products/pages.html), or [see examples for another product](index.html).

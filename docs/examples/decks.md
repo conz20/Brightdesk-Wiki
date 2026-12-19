@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Decks examples
-description: 4 worked examples for Brightdesk Decks, with a picture of each important step.
+description: 9 worked examples for Brightdesk Decks, with a picture of each important step.
 permalink: /examples/decks.html
 ---
 
@@ -65,5 +65,67 @@ Notes remind you what to say. They are for you, not for the slide.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Your notes stay with that slide.</p>
+
+## Put a table on a slide
+
+Good for times, prices or who is doing what.
+
+<ol>
+  <li><p>Add a new slide. Open the <strong>Insert</strong> tab and choose <strong>Table</strong>.</p></li>
+  <li><p>Type how many columns and rows you want.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-5-1.png"><img src="../assets/images/examples/decks-5-1.png" alt="The table box in Decks, set to two columns and four rows" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Insert</strong>, then <strong>Edit cells</strong>. Type in the first box and press <strong>Tab</strong> to move to the next.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-5-2.png"><img src="../assets/images/examples/decks-5-2.png" alt="A table of times on a slide in Decks" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A table in the colours of your theme.</p>
+
+## Add a smooth change between slides
+
+A transition is the movement you see as one slide becomes the next.
+
+<ol>
+  <li><p>Open the <strong>Transitions</strong> tab and choose one, such as <strong>Fade</strong>.</p></li>
+  <li><p>Choose <strong>Apply to every slide</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-6-1.png"><img src="../assets/images/examples/decks-6-1.png" alt="The Transitions tab in Decks with Fade chosen" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Every slide now fades in. Choose <strong>Preview</strong> to see it.</p>
+
+## See all your slides at once
+
+Looking at the whole talk makes it easier to spot a gap.
+
+<ol>
+  <li><p>Choose <strong>Slide sorter</strong> at the bottom of the window.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-7-1.png"><img src="../assets/images/examples/decks-7-1.png" alt="Every slide of a talk side by side in Decks" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Every slide side by side. Choose <strong>Normal view</strong> to go back.</p>
+
+## Number your slides
+
+Numbers help people ask about a slide later.
+
+<ol>
+  <li><p>Open the <strong>Insert</strong> tab and choose <strong>Footer and number</strong>.</p></li>
+  <li><p>Tick <strong>Slide number</strong> and type any words you want at the bottom.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-8-1.png"><img src="../assets/images/examples/decks-8-1.png" alt="The footer choices in Decks with the slide number ticked" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Apply to every slide</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-8-2.png"><img src="../assets/images/examples/decks-8-2.png" alt="A slide in Decks with a footer and a slide number" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A number and your words at the bottom of each slide.</p>
+
+## Draw a shape
+
+Use a shape to point something out or brighten up a slide.
+
+<ol>
+  <li><p>Add a new slide. Open the <strong>Insert</strong> tab and choose a shape, such as <strong>Star</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-9-1.png"><img src="../assets/images/examples/decks-9-1.png" alt="A star on a slide in Decks with its size choices on the right" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Drag the shape to move it. Change its size on the right.</p>
 
 Need more detail? [Open the full Decks guide](../products/decks.html), or [see examples for another product](index.html).
