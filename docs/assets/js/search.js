@@ -37,11 +37,11 @@ export function searchTopics(topics, query, limit = 6) {
     .map(result => result.topic);
 }
 
-function initialiseHelpSearch() {
-  const input = document.querySelector('#help-search');
+function initialiseHelpSearch(box) {
+  const input = box.querySelector('input');
   const index = document.querySelector('.search-index');
-  const results = document.querySelector('.search-results');
-  const status = document.querySelector('#help-search-status');
+  const results = box.querySelector('.search-results');
+  const status = box.querySelector('.search-status');
   if (!input || !index || !results || !status) return;
   const topics = Array.from(index.querySelectorAll('a')).map(link => ({
     title: link.textContent.trim(),
@@ -93,7 +93,11 @@ function initialiseHelpSearch() {
     }
   }
   input.addEventListener('input', updateResults);
-  input.closest('.help-search').addEventListener('keydown', moveThroughResults);
+  box.addEventListener('keydown', moveThroughResults);
+  box.addEventListener('focusout', event => {
+    if (!box.contains(event.relatedTarget)) results.hidden = true;
+  });
+  input.addEventListener('focus', updateResults);
   if (input.value) updateResults();
 }
 
@@ -104,6 +108,6 @@ function showSideList() {
 }
 
 if (typeof document !== 'undefined') {
-  initialiseHelpSearch();
+  document.querySelectorAll('.help-search').forEach(initialiseHelpSearch);
   showSideList();
 }

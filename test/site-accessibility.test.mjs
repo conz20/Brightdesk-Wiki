@@ -45,7 +45,7 @@ test('help layout exposes navigation, skip link and social metadata', () => {
   assert.match(layout, /<main id="main" class="main-content/);
   assert.ok(layout.includes("main-content-home"), 'Homepage layout must apply its dedicated width and content styling');
   assert.ok(layout.includes("Brightdesk Help Centre | Brightdesk Suite Guides"), "Homepage browser and social title must describe the Help centre");
-  assert.match(layout, /<div class="help-search" role="search" aria-labelledby="help-search-label">/);
+  assert.match(layout, /<div class="help-search" role="search" aria-labelledby="\{\{ field \}\}-label">/);
   assert.doesNotMatch(layout, /<section class="help-search"/);
   assert.ok(layout.includes('rel="canonical" href="{{ page.url | absolute_url }}"'));
   assert.ok(layout.includes('property="og:title"'));
@@ -128,11 +128,11 @@ test('technical reference layout provides the same keyboard and screen-reader es
   assert.ok(technicalLayout.includes('<a class="skip-link" href="#main">Skip to content</a>'));
   assert.match(technicalLayout, /<nav class="site-nav" aria-label="Main navigation">/);
   assert.match(technicalLayout, /<main id="main" class="technical-layout">/);
-  assert.match(technicalLayout, /<summary>All products and topics<\/summary>/);
+  assert.match(technicalLayout, /<summary>Products and topics</);
   assert.match(technicalLayout, /<nav aria-label="Products and topics">/);
-  assert.match(technicalLayout, /<div class="help-search" role="search" aria-labelledby="help-search-label">/);
+  assert.match(technicalLayout, /<div class="help-search" role="search" aria-labelledby="\{\{ field \}\}-label">/);
   assert.doesNotMatch(technicalLayout, /<section class="help-search"/);
-  assert.match(technicalLayout, /aria-controls="help-search-results"/);
+  assert.match(technicalLayout, /aria-controls="\{\{ field \}\}-results"/);
   assert.match(technicalLayout, /role="status" aria-live="polite"/);
   assert.match(technicalLayout, /aria-label="Matching help pages"/);
   assert.ok(technicalLayout.includes('rel="canonical" href="{{ page.url | absolute_url }}"'));

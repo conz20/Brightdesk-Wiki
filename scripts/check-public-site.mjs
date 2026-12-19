@@ -461,8 +461,10 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
   for (const file of htmlFiles) {
     const html = decodeHtmlCharacterReferences(fs.readFileSync(path.join(rootDir, file), 'utf8'));
     const searchInputs = [...html.matchAll(/<input\b[^>]*>/gi)].map(match => match[0]);
-    if (searchInputs.length !== 1 ||
-        !/^<input\b(?=[^>]*\bid=["']help-search["'])(?=[^>]*\btype=["']search["'])[^>]*>$/i.test(searchInputs[0])) {
+    const approvedFields = file === 'index.html' ? ['help-search', 'home-search'] : ['help-search'];
+    const isSearchField = (input, id) => new RegExp('^<input\\b(?=[^>]*\\bid=["\']' + id + '["\'])(?=[^>]*\\btype=["\']search["\'])[^>]*>$', 'i').test(input);
+    if (searchInputs.length > approvedFields.length || !isSearchField(searchInputs[0] || '', 'help-search') ||
+        (searchInputs[1] && !isSearchField(searchInputs[1], approvedFields[1]))) {
       fail(file + ' must contain only the approved read-only Help search field');
     }
   }

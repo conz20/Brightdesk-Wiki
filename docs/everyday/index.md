@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Everyday Help
+title: Full guides
 description: Plain-English, step-by-step help for Brightdesk Suite and ten desktop products, with setup instructions, everyday tasks, language guidance and troubleshooting.
 permalink: /everyday/index.html
 ---
 
 <header class="portal-hero" aria-labelledby="everyday-title">
-  <h1 id="everyday-title">All guides</h1>
-  <p class="lede">Full guides for all ten products. Want something shorter? Try the <a href="../simple/index.html">simple guides</a>.</p>
+  <h1 id="everyday-title">Full guides</h1>
+  <p class="lede">Detailed help for all ten products. Want something shorter? Try the <a href="../simple/index.html">simple guides</a>.</p>
 </header>
 
 <section aria-labelledby="products-title">

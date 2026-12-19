@@ -48,7 +48,7 @@ The Brightdesk Help website may reflow so its pages remain readable in a narrow 
 
 ## Help structure
 
-Every page has the same two ways to get around.
+Every page has the same ways to get around.
 
 **The bar across the top:**
 
@@ -59,7 +59,7 @@ Every page has the same two ways to get around.
 - Fix a problem
 - Technical reference
 
-**The list down the side:** all ten products. Each one opens out to show its simple guide, getting started, step-by-step tasks, help with problems and technical reference.
+**The side column:** a search bar, an **All documentation** button that goes back to the home page, then all ten products. Each one opens out to show its simple guide, getting started, step-by-step tasks, help with problems and technical reference.
 
 One search covers every page. It runs in the visitor's browser, and no account is needed.
 

@@ -592,3 +592,21 @@ test('side-list icons may be decorative only inside a link that names the produc
   fs.writeFileSync(page, html.replace('<body>', '<body>' + icon));
   assert.throws(() => checkPublicSite({ siteRoot }), /meaningful alternative text/);
 });
+
+test('only the home page may have a second search field, and no other kind of field', t => {
+  const siteRoot = siteFixture(t);
+  const add = (name, field) => {
+    const file = path.join(siteRoot, name);
+    const html = fs.readFileSync(file, 'utf8');
+    fs.writeFileSync(file, html.replace('</body>', field + '</body>'));
+    return () => fs.writeFileSync(file, html);
+  };
+  const undoHome = add('index.html', '<input id="home-search" type="search">');
+  assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
+  undoHome();
+  const undoText = add('index.html', '<input id="home-search" type="text">');
+  assert.throws(() => checkPublicSite({ siteRoot }), /approved read-only Help search field/);
+  undoText();
+  add('products/pages.html', '<input id="home-search" type="search">');
+  assert.throws(() => checkPublicSite({ siteRoot }), /approved read-only Help search field/);
+});

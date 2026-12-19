@@ -44,8 +44,7 @@
     {% include search-index.html %}
     <div class="frame">
       {% include side.html %}
-      <div>
-        {% unless page.url == '/index.html' %}<div class="search-bar">{% include search.html %}</div>{% endunless %}
+      <div class="page-column">
         <main id="main" class="main-content{% if page.url == '/index.html' %} main-content-home{% endif %}">
           {% if portal_page_paths contains page.url %}
           <div class="content-card{% if page.url == '/index.html' %} content-card-home{% endif %}">

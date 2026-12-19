@@ -39,7 +39,7 @@ test('one side list on every page reaches each product, its help pages and every
     for (const page of ['/products/', '/simple/', '/technical/products/']) assert.ok(links.includes(page + product + '.html'), page + product);
     assert.ok(side.includes("{% if slug == '" + product + "' %} open"), product + ' must open its own section');
   }
-  for (const page of ['/everyday/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html', ...technicalPages]) assert.ok(links.includes(page), page);
+  for (const page of ['/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html', ...technicalPages]) assert.ok(links.includes(page), page);
   for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include side.html %}'), name);
 });
 
@@ -54,6 +54,21 @@ test('every page ends with links to the help topics and references', () => {
   const footer = routes(read('docs/_includes/footer.html'));
   for (const page of ['/simple/index.html', '/everyday/index.html', '/everyday/troubleshooting.html', '/technical/index.html']) assert.ok(footer.includes(page), page);
   for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include footer.html %}'), name);
+});
+
+test('search and the All documentation button come first in the side column of every page', () => {
+  const side = read('docs/_includes/side.html');
+  const search = side.indexOf('{% include search.html %}');
+  const all = side.indexOf('class="all-docs" href="{{ \'/index.html\'');
+  assert.ok(search > 0 && all > search && side.indexOf('<details class="side"') > all);
+  assert.match(side, /<\/svg>All documentation<\/a>/);
+});
+
+test('the homepage gives every product its simple guide, full guide and technical reference', () => {
+  const home = read('docs/index.md');
+  for (const product of products) {
+    for (const page of ['simple/', 'products/', 'technical/products/']) assert.ok(home.includes('<li><a href="' + page + product + '.html">'), page + product);
+  }
 });
 
 test('a wrong address gets a help page whose links work from any folder', () => {
@@ -74,7 +89,7 @@ test('every Help page searches the same approved list of pages in the browser', 
     ].sort(), name);
     assert.deepEqual(allowlist.slice(0, 11), simplePages, 'simple guides come first in the results');
     assert.match(layout, /type="module" src="\{\{ '\/assets\/js\/search\.js'/);
-    assert.match(layout, /aria-controls="help-search-results"/);
+    assert.match(layout, /aria-controls="\{\{ field \}\}-results"/);
     assert.match(layout, /aria-live="polite"/);
   }
 });
