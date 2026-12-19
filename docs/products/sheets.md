@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Sheets
-description: Enter data, calculate values and organise a spreadsheet in Brightdesk Sheets.
+description: Enter information, add up with formulas, and sort and save a spreadsheet in Brightdesk Sheets.
 status: Needs review
+checked: December 2026
 permalink: /products/sheets.html
 ---
 
@@ -12,17 +13,26 @@ permalink: /products/sheets.html
 
 ## Overview
 
-Use Sheets to organise information in a grid and calculate values with supported formulas.
+Use Sheets to keep lists and numbers, work out totals and make charts.
+
+Would you rather see it done? Open the [Sheets examples](../examples/sheets.html). There are 10, each with a picture of the finished result.
 
 ## Getting started
 
 ### Enter information
 
-1. Open Brightdesk Sheets. A new spreadsheet opens with the title **Untitled spreadsheet**.
-2. Click a cell in the grid, such as **A1**.
-3. Type a value into the cell.
-4. Press **Enter** to save the value and move down one row.
-5. Select the title field to give the spreadsheet a useful name.
+1. Click a box in the grid, such as **A1**. Each box is called a cell.
+2. Type a word or a number and press **Enter**.
+3. Click **Untitled spreadsheet** at the top and type a name.
+
+Sheets saves on this computer as you go.
+
+### Add up with a formula
+
+1. Click the cell where you want the answer. The selected cell reference, such as **B5**, shows beside the formula input.
+2. Type **=SUM(B2:B4)** and press **Enter**.
+
+The answer is **1430**. Every formula starts with an equals sign.
 
 ## Workflows
 
@@ -32,83 +42,69 @@ Use Sheets to organise information in a grid and calculate values with supported
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Enter a formula
+### Find the right function
 
-1. Select the cell where you want the answer to appear.
-2. On the **Home** tab, find the selected cell reference (for example, **A1**) beside the formula input.
-3. Enter a formula beginning with an equals sign. For example, `=A1+B1` adds two cells.
-4. Press **Enter** or move focus away from the formula input to apply the change.
-5. Check the calculated value in the grid.
+A function is a ready-made sum, such as an average.
 
-The current calculation engine supports basic arithmetic and these functions: **SUM**, **AVERAGE**, **MIN**, **MAX**, **COUNT** and **COUNTA**. A range formula can look like `=SUM(A1:A5)`.
+1. Open the **Formulas** tab and choose **Insert function**.
+2. Type what you want to do, then choose from the list.
+
+There are 478 to choose from. **Sum**, **Average** and **Count numbers** have their own buttons on the same tab.
 
 ### Add rows and columns
 
-- On **Home**, choose **+ Row** or **+ Column**.
-- You can also open **Insert** and choose **New row** or **New column**.
+1. Click a cell in the row or column that should come after the new one.
+2. For a new row, press **Ctrl+Shift+=**. On a Mac, press **Command+Shift+=**.
+3. For a new column, press **Ctrl+Alt+=**. On a Mac, press **Command+Option+=**.
 
-### Sort information
+The new row goes above, and the new column goes to the left. Your formulas follow along, so totals stay right.
 
-1. Select a cell in the column you want to sort.
-2. Open **Data**.
-3. Choose **Sort A → Z** or **Sort Z → A**.
-4. Check the grid after the sort.
+### Make it look right
 
-The sort acts on the sheet rows using the selected column.
+1. Select the cells.
+2. On the **Home** tab, choose **Bold**, a colour, a border, or the **$** button for money.
 
-### Open, save and export
+Choose **Format as table** to colour a whole list in one go.
 
-- Choose **Open** to open a supported workbook or CSV file.
-- Choose **Save project** to keep Brightdesk project data on this device.
-- Choose **Export** to create an available CSV or XLSX output.
+### Sort and filter
 
-Keep a Brightdesk project copy when you plan to continue editing the workbook.
+1. Click a cell in the column you want to use.
+2. Open the **Data** tab. Choose **A to Z** or **Z to A** to sort.
+3. Choose **Filter** to show only some rows.
 
-### Try this example: add up a small budget
+Each row stays together when you sort. Choose **Show all rows** to bring back rows you filtered out.
 
-1. In cell **A1**, enter **Item**. In **B1**, enter **Cost**.
-2. In row 2, enter **Rent** and **1200**.
-3. In row 3, enter **Power** and **150**.
-4. In row 4, enter **Internet** and **80**.
-5. Select **B5**, enter `=SUM(B2:B4)` and press **Enter**.
+### Use more than one sheet
 
-**What you should have:** a small expense list and a total of **1430** in cell B5.
-### More examples to try
+1. Choose the **+** beside the sheet names at the bottom.
+2. Right-click a sheet name to rename, copy, colour, hide or delete it.
 
-#### Work out an average
+Drag a sheet name to move it.
 
-1. Enter a heading in **A1**, such as **Daily sales**.
-2. Enter a few numbers in **A2**, **A3** and **A4**.
-3. Select **A5**.
-4. Enter `=AVERAGE(A2:A4)` and press **Enter**.
-5. Check the result in **A5**.
+### Open, save and send a copy
 
-**What you should have:** the average of the three numbers. Change one of the values to see the result update.
+1. Choose **File**, then **Open** to open a workbook or a CSV file.
+2. Choose **Save as** to keep a copy as a **Brightdesk project**, an **Excel workbook** or a **PDF document**.
 
-#### Count entries
-
-1. Enter a list of numbers in **B2:B6**.
-2. Select **B7** and enter `=COUNT(B2:B6)`.
-3. In another cell, enter `=COUNTA(B2:B6)`.
-4. Compare the results. **COUNT** counts numeric values; **COUNTA** counts non-empty cells.
-
-**What you should have:** two counts that show the difference between numeric entries and all non-empty entries.
+Keep a **Brightdesk project** copy if you plan to carry on working on it.
 
 ## Troubleshooting and common questions
 
-**Why is my formula showing the wrong result?** Check that it begins with `=`, that the cell references are correct and that the range includes the cells you intended.
+**Why is my formula wrong?** Check that it starts with **=** and that the cells in it are the ones you meant. On the **Formulas** tab, **Cells it uses** shows them with arrows.
 
-**Why is a number not included in a total?** Check that the cell contains a number rather than text, and check the formula range.
+**Why is a number missing from my total?** Check that the cell holds a number and not words, and that the formula reaches that far.
 
-**How do I sort a table?** Select a cell in the column you want to use, open **Data**, then choose **Sort A → Z** or **Sort Z → A**. The sort acts on the sheet rows using that column.
+**Can I open an Excel workbook?** Yes. Sheets tells you if something in it could not be kept.
+
+**Does Protect sheet lock my sheet with a password?** No. It stops changes by accident. It is not a password.
 
 ## Current feature boundaries
 
-Sheets is a basic spreadsheet foundation. VBA and macros, pivot tables, advanced formula coverage, complex workbook features and exact Excel round-trip compatibility are not promised.
+Sheets keeps everything on this computer. It does not run Excel macros. An Excel copy keeps the answers of a PivotTable but not a live one, and leaves out the small charts inside cells. In the version checked for this guide, the **Insert** and **Delete** menus on the **Home** tab did not open. Use the keyboard shortcuts instead.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Sheets interface, calculation engine and product documentation. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Sheets running on Linux in December 2026. The check did not cover the file windows in “Open, save and send a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

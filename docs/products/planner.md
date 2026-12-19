@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Planner
-description: Organise plans, buckets and tasks in Brightdesk Planner.
+description: Plan a project with tasks, buckets, dates and charts in Brightdesk Planner.
 status: Needs review
+checked: December 2026
 permalink: /products/planner.html
 ---
 
@@ -12,17 +13,35 @@ permalink: /products/planner.html
 
 ## Overview
 
-Use Planner to organise a project into a plan, buckets and tasks.
+Use Planner to turn a project into tasks, then see who is doing what and by when.
+
+Would you rather see it done? Open the [Planner examples](../examples/planner.html). There are 9, each with a picture of the finished result.
 
 ## Getting started
 
 ### Create a plan
 
-1. Under **Your plans**, enter a name in **New plan name**.
-2. Choose **Create plan**.
-3. Select the plan in the left-hand panel.
+1. Choose **New plan**.
+2. Type a name. Keep **Blank plan**, or pick a ready-made one such as **Event** or **Moving house**.
+3. Choose **Create**.
 
-A new plan starts with a **To do** bucket. Choose **Rename plan** to change the plan name.
+A blank plan starts with one bucket called **To do**. A bucket is a column of tasks.
+
+### Add a bucket
+
+1. Choose **Add bucket**.
+2. Type a name and choose **Add**.
+
+Use buckets for stages, people or places.
+
+### Add a task
+
+1. Choose **Add task**.
+2. Type what needs doing.
+3. Choose the bucket, the priority, the progress and the dates. Type who it is for.
+4. Choose **Add task** at the bottom.
+
+The task is a card in its bucket.
 
 ## Workflows
 
@@ -32,83 +51,54 @@ A new plan starts with a **To do** bucket. Choose **Rename plan** to change the 
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Add a bucket
+### Change a task
 
-1. Under **New bucket**, enter a name in **Bucket name**.
-2. Choose **Add bucket**.
-3. Repeat for any other task groups you need.
+1. Click the task to open its details.
+2. Change anything you like. You can also add a checklist, labels, files and comments.
+3. Close the details when you have finished.
 
-Use the delete control on a bucket only when you intend to remove it. Any tasks in that bucket are moved to another remaining bucket. A plan must keep at least one bucket, so you cannot delete its final bucket.
+Drag a card to move it to another bucket. Click its circle when it is done.
 
-### Add a task
+### Look at your plan in other ways
 
-1. Under **New task**, enter a **Task name**.
-2. Add a **Description** when you need to explain the task.
-3. Choose the **Bucket** for the task.
-4. Choose a **Priority**: Low, Normal or High.
-5. Choose **Progress**: Not started, In progress or Completed.
-6. Add a **Due date** or **Assigned to** value when useful.
-7. Choose **Add task**.
+1. Choose **Grid** for a table of tasks.
+2. Choose **Schedule** for a calendar.
+3. Choose **Timeline** to see how long things take.
+4. Choose **Charts** to see how the plan is going.
+5. Choose **Board** to go back.
 
-### Update and find tasks
+It is the same plan each time, shown in a different way.
 
-- Use the progress selector on a task card to change its progress.
-- Choose **Edit** on a task card to change its title.
-- Choose **Delete** only when you intend to remove a task.
-- Use **Search tasks** to find a task. Choose a value under **Progress** or **Priority** to narrow the board.
+### Find a task
 
-### Save your work
+1. Type a word in **Search tasks** at the top.
+2. To narrow the board, choose a value under **All progress** or **All priorities**.
 
-Plans, buckets and tasks are saved on this device as you work. Check the local-save status in the workspace.
+Choose **All progress** or **All priorities** again to see everything.
 
-### Try this example: plan a small project
+### Remove a bucket
 
-1. Create a plan called **Garden tidy-up**.
-2. Add buckets called **Doing** and **Done** alongside the starting **To do** bucket.
-3. Add a task called **Clear the garden path**.
-4. Set its priority and progress.
-5. Add a due date if one is useful.
-6. Use **Search tasks** or **Filter progress** to find it again.
+1. Choose the **×** on the bucket and agree.
 
-**What you should have:** a simple project board with a task grouped in a bucket. The plan is saved on this device.
-### More examples to try
-
-#### Plan a small event
-
-1. Create a plan called **Community event**.
-2. Keep the starting **To do** bucket, then add **In progress** and **Completed** buckets.
-3. Add tasks such as **Choose a date**, **Prepare the room** and **Create a running order**.
-4. Set a priority and progress for each task.
-5. Add a due date where useful.
-6. Use **Search tasks** or the progress and priority filters to find work.
-
-**What you should have:** an event plan grouped into buckets, with task priorities and progress.
-
-#### Break a large job into stages
-
-1. Create a plan called **Office move**.
-2. Add buckets for stages such as **Before the move**, **Moving day** and **After the move**.
-3. Add one task for each action.
-4. Choose a bucket, priority and progress for each task.
-5. Search for a task when you need to find it again.
-
-**What you should have:** a project board that groups tasks by stage. Tasks remain local to this device.
+Its tasks are kept and moved to another remaining bucket. A plan needs one bucket, so you cannot delete its final bucket.
 
 ## Troubleshooting and common questions
 
-**Can I delete the final bucket?** No. A plan must keep at least one bucket.
+**What happens to the tasks when I remove a bucket?** They are moved to another remaining bucket. Nothing is lost.
 
-**What happens to tasks when I delete a bucket?** Its tasks are moved to another remaining bucket. Check where they have moved before continuing.
+**Can a task repeat?** Yes. Open the task and choose how often it repeats. Finishing one makes the next.
 
-**Why can't I edit every task detail on its card?** The current task card editor exposes title editing and a progress selector. Other task details are set when creating the task.
+**Can one task wait for another?** Yes. Open the task and choose the one it waits for. The timeline draws a line between them.
+
+**Can other people see my plan?** Not online. Choose **Export** for a CSV copy, or print the plan as a PDF to send.
 
 ## Current feature boundaries
 
-Planner currently provides local plans and task boards. Connected user directories, automatic assignment, operating-system notifications, recurring reminders, cloud sync and shared plans are not included in the current stated scope. The current task card editor only exposes title editing and a progress selector.
+Planner keeps everything on this computer. It does not share plans online or send messages to people you name on a task. Attached files can be up to 25 MB each.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Planner interface and source. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Planner running on Linux in December 2026. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

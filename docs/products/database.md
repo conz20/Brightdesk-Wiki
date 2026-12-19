@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Database
-description: Create tables, define fields and manage local records in Brightdesk Database.
+description: Make tables, add records, and find, sort and print them in Brightdesk Database.
 status: Needs review
+checked: December 2026
 permalink: /products/database.html
 ---
 
@@ -12,16 +13,39 @@ permalink: /products/database.html
 
 ## Overview
 
-Use Database to keep structured information in tables with named fields.
+Use Database to keep a lot of facts in order, find them quickly, and print them neatly.
+
+Would you rather see it done? Open the [Database examples](../examples/database.html). There are 8, each with a picture of the finished result.
 
 ## Getting started
 
-### Create a table
+### Make a table
 
-1. Open Brightdesk Database. A new database starts with **Table1**.
-2. Under **Tables**, enter a name in **New table name**.
-3. Choose **Create table**.
-4. Select a table in the left-hand list to work with it.
+1. Open the **Create** tab and choose **Table**.
+2. Type a name, such as **Plants**, and choose **Create**.
+
+Your table is in the list on the left. A new database also starts with an empty one called **Table1**.
+
+### Add fields
+
+A field is one fact about each thing, such as its name or price.
+
+1. Open the **Table Fields** tab and choose **New field**.
+2. Type a name and choose what it holds, such as **Text**, **Number**, **Date** or **Choice list**.
+3. Tick **Required field** if it must never be empty.
+4. Choose **Add field**.
+
+Each field is a column. To change its name, kind or order later, choose **Design view** on the **Home** tab.
+
+### Add and change records
+
+A record is one row, such as one plant or one person.
+
+1. On the **Home** tab, choose **New record**.
+2. Fill in the boxes and choose **Add record**.
+3. To change something later, click it in the table and type.
+
+Your changes are saved as you type.
 
 ## Workflows
 
@@ -31,96 +55,69 @@ Use Database to keep structured information in tables with named fields.
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Add fields
-
-1. Expand **Manage fields**.
-2. Under **Add a field**, enter a **Field name**.
-3. Choose a **Field type**: Text, Number, Date, Email, Web address, Checkbox or Choice list.
-4. For a Choice list field, enter the available choices separated by commas.
-5. Select **Required field** when every record must have a value.
-6. Choose **Add field**.
-
-Your new field appears as a column in the table. The system ID field is managed by Database.
-
-### Remove a field
-
-1. Expand **Manage fields**.
-2. Find the field you want to remove.
-3. Choose **Remove** next to that field.
-4. Read the confirmation, which says the field and its values will be removed from every record.
-5. Export a CSV copy first when you need to keep those values.
-
-The system ID field is protected and cannot be removed.
-
-### Add and update records
-
-1. Open the **Add a record** section.
-2. Complete the fields shown for the selected table.
-3. Choose **Add record**.
-4. To update a value later, edit it directly in the table. The change is saved on this device.
-5. Choose **Delete** on a record only when you intend to remove it.
-
 ### Find and sort records
 
-- Enter words in **Search records** to find matching values.
-- Choose a field in **Sort by** to choose the column. Choose **Ascending** or **Descending** under **Order** to set the direction.
+1. Type a word in **Search records** at the top.
+2. To change the order, choose a field under **Sort by** on the **Home** tab.
+3. Choose **Totals** to add things up at the bottom.
 
-### Rename, delete or export a table
+Clear the search box to see every record again.
 
-- Choose **Rename table** to change the selected table's name.
-- Choose **Delete table** only when you intend to remove that table and its records. Database must keep at least one table.
-- Choose **Export CSV** to export the current table.
+### Ask a question with a query
 
-### Try this example: create a contacts table
+1. Open the **Create** tab and choose **Query**.
+2. Choose the fields you want, then **Add a rule** to say what to look for.
+3. Choose **Run**.
 
-1. Create a table called **Contacts**.
-2. Add a field named **Name** and choose **Text**.
-3. Add a field named **Email** and choose **Email**.
-4. Add a field named **Follow-up needed** and choose **Checkbox**.
-5. Add one practice record using made-up contact details.
-6. Enter the name in **Search records** to find the record.
+Queries are for reading. Change records in the table or a form.
 
-**What you should have:** a local Contacts table with three useful fields and a searchable sample record. Use fictional details while practising.
-### More examples to try
+### Make a form or a report
 
-#### Track household equipment
+1. Click your table in the list on the left.
+2. Open the **Create** tab. Choose **Form** to fill in one record at a time, or **Report** for a page to print.
 
-1. Create a table called **Household equipment**.
-2. Add a **Name** field with type **Text**.
-3. Add a **Category** field with type **Choice**, then enter choices separated by commas.
-4. Add a **Purchase date** field with type **Date**.
-5. Add a **Needs repair** field with type **Checkbox**.
-6. Add a few sample records and use **Search records** to find one.
+Both are kept in the list on the left and always show your latest records.
 
-**What you should have:** a table with named fields that describe each item.
+### Link two tables
 
-#### Keep an event contact list
+1. Open the **Database Tools** tab and choose **New link**.
+2. Choose the two tables that belong together, such as orders and customers.
 
-1. Create a table called **Event contacts**.
-2. Add **Name** as a **Text** field and **Email address** as an **Email** field.
-3. Add a **Contacted** field as a **Checkbox**.
-4. Add sample records using fictional contact details.
-5. Search for a name, then choose **Export CSV** when you need a copy of the current table.
+Choose **Relationships** to see every table and link on a map.
 
-**What you should have:** a searchable local contact table and a CSV export. Use fictional details while practising.
+### Bring in or save a copy
+
+1. Open the **External Data** tab.
+2. Choose **CSV, Excel or Access file** to bring in records as a new table.
+3. Choose **CSV file** to save a copy of the table you have open.
+
+Database shows you the first records before it brings anything in.
+
+### Remove a field or a table
+
+1. Open the **Table Fields** tab.
+2. For a field, choose **All fields**, then **Remove** beside it.
+3. For a whole table, choose **Delete table**.
+
+Database asks you first. **Delete table** will remove that table and its records, and Database must keep at least one table.
 
 ## Troubleshooting and common questions
 
-**Why can't I add another table after deleting one?** Database must keep at least one table.
+**Why can I not delete my last table?** Database must keep at least one table. Make another one first.
 
-**What happens if I delete a table?** The table and its records are removed. Export a CSV copy first when you need to keep the records elsewhere.
+**What happens if I remove a field?** That field and what it held are removed from every record. Save a CSV copy first if you may need it.
 
-**How do I create a drop-down choice field?** Add a field with type **Choice list** and enter the options separated by commas.
+**Can I open an Access file?** Yes. Its tables are brought in. Its forms, reports, links, pictures and files are not, and the Access file itself is not changed.
 
-**What happens if I remove a field?** The field and its values are removed from every record in the table. Export a CSV copy first if you need to keep those values. The system ID field cannot be removed.
+**Can a field work something out for me?** Yes. On the **Table Fields** tab, choose **Calculated field** and type a sum, such as `[Price]*[Amount]`.
 
 ## Current feature boundaries
 
-Database is a local table-and-record tool. SQL query execution, table relationships, a query designer, form and report designers, database import, online hosting and collaboration are not included in the current stated scope.
+Database keeps everything on this computer. It does not go online or let several people work at once. You can also write SQL and simple macros from the **Create** tab. Attached files can be up to 25 MB each.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Database interface and source. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Database running on Linux in December 2026. The check did not cover the link choices in “Link two tables” or the file windows in “Bring in or save a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

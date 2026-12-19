@@ -290,3 +290,20 @@ The products ran from source, version 0.1.0, on Linux. Windows, macOS and instal
 | `workspace-6-1.png` | `6a3638bc0ea0a2f70c7982e4db877a3c3c87a1815db5f7e6b610c65a5bae1644` |
 | `workspace-7-1.png` | `347c14cb49e16366b311a9a4a64ffd4ad4716a9a22af008b2cf018c722088ceb` |
 | `workspace-8-1.png` | `728313f3776aeadfb52a3af4f577e786a35872ce2d05717df963884211146774` |
+
+## Full guides rewritten — 20 December 2026
+
+Six full guides were out of date. They were rewritten from steps run by script in each product, started from `main` source, version 0.1.0, on Linux. A step either did the action and checked the result, or confirmed that the named control was on screen. Windows, macOS and installed copies were not tested, so all ten full guides stay at **Needs review**. This replaces the earlier source notes for these six guides.
+
+| Guide | Commit | Tasks | Steps | Not carried out |
+| --- | --- | --- | --- | --- |
+| Planner | `99b5180` | 7 | 20 | None |
+| Workspace | `16655a7` | 8 | 17 | None |
+| Database | `0cdf5b7` | 9 | 25 | Link two tables: the link choices; Bring in or save a copy: the file windows |
+| Forms | `d2f79fd` | 7 | 19 | None |
+| Lists | `30268c7` | 8 | 24 | Bring in a list you already have: the file window |
+| Sheets | `870aae7` | 8 | 19 | Open, save and send a copy: the file windows |
+
+**Sheets.** On the **Home** tab, the **Insert** and **Delete** menus in the **Cells** group did not open (`ReferenceError: frame is not defined`). The guide gives the keyboard shortcuts, and says so under its feature boundaries. Remove that note once the product is fixed.
+
+The common questions and feature boundaries come from each product's README and source, not from the scripted run.
