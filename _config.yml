@@ -18,3 +18,4 @@ exclude:
   - development
   - security
   - releases
+  - ARTCRAFT_EVALUATION_INDEX.md
