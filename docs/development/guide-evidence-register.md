@@ -249,9 +249,9 @@ The products ran from source, version 0.1.0, on Linux. Windows, macOS and instal
 | `forms-3-1.png` | `d71b0ffbf49eebe03932233c2a5781ab8e3a5d6a05a87c1dfc6ceb6a34373989` |
 | `forms-4-1.png` | `d68925dfc564a8bb70d4282ee96956027a4889178491efc0fb24b190ea341aa4` |
 | `forms-5-1.png` | `c6c2be843ed15530309524526757e755748c1db301cfe9909c7ed404e38b9e2f` |
-| `forms-6-1.png` | `27bb23766cdba8816c0a38eaf3ffa3e31f8c2d97841ddc1a62d8b3a729546528` |
-| `forms-7-1.png` | `286cb80e0ce941a505c1823e919278cf3563de3e5418e9ef4f978e0d57d1f372` |
-| `forms-8-1.png` | `295a9982f87dd409588c2d0b2f2d447ffe490d51ea0daf91a6640406a20f7f9d` |
+| `forms-6-1.png` | `6cc116bae875da857793c4dabfe99509b5e6b04badfe225dca5ed251260c6fda` |
+| `forms-7-1.png` | `bc4c372fccb0087279d8734b94f4ae6dd942d5ed73c21e6a547c7770e87b5f9e` |
+| `forms-8-1.png` | `a42e21dfcaec19df1776e94ffa78985180b0bb26453bde30a1e479cfd5ba363c` |
 | `lists-1-1.png` | `19f13a177d3b0d844f97a0d5d9423f8d4f4123879e3449dbd3ac5498530c13c3` |
 | `lists-2-1.png` | `cbc4e848aceeae5ff417f6eeed10db6b710da2384728dcd71b0a15ea2d5767c7` |
 | `lists-2-2.png` | `48f61aceefe24b7313426f7adc09e32b18b1e0d7def9964d676f4e2d92d9abab` |
