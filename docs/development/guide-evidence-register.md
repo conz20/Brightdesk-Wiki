@@ -43,7 +43,7 @@ The Workspace repository's current README, committed `src/index.html`, `src/work
 
 ## Release boundary
 
-This register is maintainer-only. The public-output allowlist is 42 HTML pages, 34 local assets and one `_headers` policy file (77 files total). This includes the Help homepage, Everyday Help, the simple guides, Suite guide, shared topic guides, ten product guides, the Decks slide-show guide and Technical Documentation. Do not publish repository source links, build notes, this register or other maintainer documents.
+This register is maintainer-only. The public-output allowlist is 43 HTML pages, 34 local assets and one `_headers` policy file (78 files total). This includes the Help homepage, Everyday Help, the simple guides, Suite guide, shared topic guides, ten product guides, the Decks slide-show guide and Technical Documentation. Do not publish repository source links, build notes, this register or other maintainer documents.
 
 
 ## Source review update — 13 November 2026

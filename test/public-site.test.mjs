@@ -58,6 +58,7 @@ function siteFixture(t) {
   fs.writeFileSync(path.join(rootDir, 'index.html'), html);
   fs.writeFileSync(path.join(rootDir, 'everyday/index.html'), html);
   fs.writeFileSync(path.join(rootDir, 'customer-start-here.html'), html);
+  fs.writeFileSync(path.join(rootDir, '404.html'), html);
   for (const page of ['everyday/install-update.html','everyday/languages-and-spelling.html','everyday/troubleshooting.html','products/decks-slide-shows.html']) fs.writeFileSync(path.join(rootDir, page), html);
   for (const page of SIMPLE_PAGES) fs.writeFileSync(path.join(rootDir, page), html);
   for (const page of TECHNICAL_PAGES) fs.writeFileSync(path.join(rootDir, page), html);
@@ -99,8 +100,8 @@ test('structured data is restricted to the approved first-party Brightdesk Help 
 test('a complete static customer site passes the public-output gate', t => {
   const siteRoot = siteFixture(t);
   const result = checkPublicSite({ siteRoot });
-  assert.equal(result.files, 77);
-  assert.equal(result.htmlPages, 42);
+  assert.equal(result.files, 78);
+  assert.equal(result.htmlPages, 43);
 });
 
 test('all ten product guides use their matching local icon and workflow diagram with descriptive alternative text', t => {

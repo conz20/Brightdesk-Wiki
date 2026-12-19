@@ -18,15 +18,15 @@ const routes = text => [...text.matchAll(/'(\/[a-z/-]+\.html)' \| relative_url/g
 test('the homepage and the list of all guides link to exactly the ten products', () => {
   for (const page of ['docs/index.md', 'docs/everyday/index.md']) {
     const found = [...read(page).matchAll(/href="(?:\.\.\/)?products\/([a-z-]+)\.html"/g)].map(match => match[1]);
-    assert.deepEqual(found.filter(slug => slug !== 'decks-slide-shows').sort(), [...products].sort(), page);
+    assert.deepEqual([...new Set(found)].filter(slug => slug !== 'decks-slide-shows').sort(), [...products].sort(), page);
   }
 });
 
-test('the bar across the top has the five help sections on every page', () => {
+test('the bar across the top has Home and the five help sections on every page', () => {
   for (const name of layouts) {
     const nav = block(readWithIncludes(name), /<nav class="site-nav" aria-label="Main navigation">([\s\S]*?)<\/nav>/);
     assert.deepEqual([...new Set(routes(nav))], [
-      '/simple/index.html', '/everyday/install-update.html', '/everyday/languages-and-spelling.html',
+      '/index.html', '/simple/index.html', '/everyday/install-update.html', '/everyday/languages-and-spelling.html',
       '/everyday/troubleshooting.html', '/technical/index.html'
     ], name);
   }
@@ -38,6 +38,20 @@ test('the side lists reach every product, and the technical list reaches every r
   for (const page of ['/everyday/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html']) assert.ok(side.includes(page), page);
   const technical = routes(read('docs/_includes/technical-side.html')).filter(route => !route.startsWith('/assets/'));
   assert.deepEqual([...new Set(technical)], technicalPages);
+});
+
+test('every page ends with links to the products, help topics and references', () => {
+  const footer = routes(read('docs/_includes/footer.html'));
+  for (const product of products) assert.ok(footer.includes('/products/' + product + '.html'), product);
+  for (const page of ['/simple/index.html', '/everyday/index.html', '/everyday/troubleshooting.html', '/technical/index.html']) assert.ok(footer.includes(page), page);
+  for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include footer.html %}'), name);
+});
+
+test('a wrong address gets a help page whose links work from any folder', () => {
+  const missing = read('docs/404.md');
+  assert.match(missing, /^permalink: \/404\.html$/m);
+  assert.deepEqual(routes(missing), ['/index.html', '/simple/index.html', '/everyday/index.html']);
+  assert.equal(missing.match(/href="/g).length, 3);
 });
 
 test('every Help page searches the same approved list of pages in the browser', () => {

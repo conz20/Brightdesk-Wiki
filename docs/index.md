@@ -11,7 +11,7 @@ permalink: /index.html
     <p>Practical answers and clear instructions for every Brightdesk product.</p>
     {% include search.html %}
   </div>
-  <div class="home-hero-picture"><img class="window-picture" src="assets/images/windows/pages.png" alt="Brightdesk Pages with a sample newsletter open" width="1440" height="920"></div>
+  <a class="home-hero-picture" href="products/pages.html"><img class="window-picture" src="assets/images/windows/pages.png" alt="Open the Pages guide. Brightdesk Pages with a sample newsletter open" width="1440" height="920"></a>
 </header>
 
 <section class="home-directory" aria-labelledby="directory-title">
@@ -46,7 +46,29 @@ permalink: /index.html
 </section>
 
 <section class="home-guides" aria-labelledby="guides-title">
-  <h2 id="guides-title">New to computers, or just want the basics?</h2>
-  <p>The simple guides use everyday words and take a few short steps.</p>
-  <p><a class="home-button" href="simple/index.html">Open the simple guides</a></p>
+<div class="home-panel">
+  <h2 id="guides-title">New here? Start with something simple</h2>
+  <p class="lede">A few short steps in everyday words.</p>
+  <ul class="link-list">
+    <li><a class="home-product-link" href="simple/pages.html"><img class="home-product-icon" src="assets/images/product-icons/pages.svg" alt="" width="44" height="44"><span><strong>Write a letter</strong><small>In Pages</small></span></a></li>
+    <li><a class="home-product-link" href="simple/sheets.html"><img class="home-product-icon" src="assets/images/product-icons/sheets.svg" alt="" width="44" height="44"><span><strong>Add up some numbers</strong><small>In Sheets</small></span></a></li>
+    <li><a class="home-product-link" href="simple/decks.html"><img class="home-product-icon" src="assets/images/product-icons/decks.svg" alt="" width="44" height="44"><span><strong>Make a slide show</strong><small>In Decks</small></span></a></li>
+    <li><a class="home-product-link" href="simple/notes.html"><img class="home-product-icon" src="assets/images/product-icons/notes.svg" alt="" width="44" height="44"><span><strong>Write a quick note</strong><small>In Notes</small></span></a></li>
+    <li><a class="home-product-link" href="simple/planner.html"><img class="home-product-icon" src="assets/images/product-icons/planner.svg" alt="" width="44" height="44"><span><strong>Plan a job</strong><small>In Planner</small></span></a></li>
+    <li><a class="home-product-link" href="simple/to-do.html"><img class="home-product-icon" src="assets/images/product-icons/to-do.svg" alt="" width="44" height="44"><span><strong>Make a to-do list</strong><small>In To Do</small></span></a></li>
+  </ul>
+  <p><a class="home-button" href="simple/index.html">See all simple guides</a></p>
+</div>
+</section>
+
+<section class="home-topics" aria-labelledby="topics-title">
+  <h2 id="topics-title">More help</h2>
+  <ul class="link-list">
+    <li><a class="home-product-link" href="customer-start-here.html"><span><strong>Start with Brightdesk Suite</strong><small>See how the products fit together</small></span></a></li>
+    <li><a class="home-product-link" href="everyday/install-update.html"><span><strong>Install and update</strong><small>Get Brightdesk and keep it current</small></span></a></li>
+    <li><a class="home-product-link" href="everyday/languages-and-spelling.html"><span><strong>Languages and spelling</strong><small>Change the menus or check spelling</small></span></a></li>
+    <li><a class="home-product-link" href="everyday/troubleshooting.html"><span><strong>Fix a problem</strong><small>Safe first steps to try</small></span></a></li>
+    <li><a class="home-product-link" href="technical/file-formats.html"><span><strong>File formats</strong><small>What each product can open</small></span></a></li>
+    <li><a class="home-product-link" href="technical/data-and-privacy.html"><span><strong>Data and privacy</strong><small>What stays on your computer</small></span></a></li>
+  </ul>
 </section>

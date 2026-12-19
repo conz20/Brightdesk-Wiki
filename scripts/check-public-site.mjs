@@ -30,7 +30,7 @@ const PRODUCT_WORKFLOW_FILES = PRODUCTS.map(product => 'assets/images/workflows/
 const PRODUCT_WINDOW_FILES = PRODUCTS.map(product => 'assets/images/windows/' + product + '.png');
 const BRAND_IMAGE_FILES = ['favicon.svg', 'assets/images/brightdesk-help-social.svg'];
 const APPROVED_SVG_FILES = [...PRODUCT_ICON_FILES, ...PRODUCT_WORKFLOW_FILES, ...BRAND_IMAGE_FILES];
-const REQUIRED_FILES = ['index.html','everyday/index.html','customer-start-here.html','assets/css/site.css','assets/js/search.js','_headers', ...BRAND_IMAGE_FILES, ...SHARED_HELP_PAGES]
+const REQUIRED_FILES = ['index.html','404.html','everyday/index.html','customer-start-here.html','assets/css/site.css','assets/js/search.js','_headers', ...BRAND_IMAGE_FILES, ...SHARED_HELP_PAGES]
   .concat(PRODUCTS.map(product => 'products/' + product + '.html'))
   .concat(SIMPLE_PAGES)
   .concat(TECHNICAL_PAGES)
