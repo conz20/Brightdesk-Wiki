@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/planner.html
 ---
 
-# Brightdesk Planner
-
 ![Brightdesk Planner product icon](../assets/images/product-icons/planner.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-planner.svg" alt="Three-step workflow: create a plan, add buckets and tasks, then track progress." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Planner
 
 ## Overview
 
 Use Planner to organise a project into a plan, buckets and tasks.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -37,6 +25,12 @@ Use Planner to organise a project into a plan, buckets and tasks.
 A new plan starts with a **To do** bucket. Choose **Rename plan** to change the plan name.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-planner.svg" alt="Three-step workflow: create a plan, add buckets and tasks, then track progress." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Add a bucket
 

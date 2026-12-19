@@ -7,114 +7,177 @@ permalink: /index.html
 
 <header class="home-hero" aria-labelledby="home-title">
   <div class="home-hero-intro">
-    <p class="home-eyebrow">BRIGHTDESK HELP CENTRE</p>
-    <h1 id="home-title">Find your way through Brightdesk.</h1>
-    <p class="home-lede">Practical answers, clear instructions and useful product guides — all in one place.</p>
+    <h1 id="home-title">How can we help?</h1>
+    <p>Search all the Brightdesk documentation, or pick a product.</p>
+    {% include search.html id="home-search" hint="Try: letter, budget, PDF" %}
   </div>
-
-  <div class="home-search" role="search" aria-labelledby="help-search-label">
-    <label id="help-search-label" for="help-search">What do you need help with?</label>
-    <input id="help-search" type="search" autocomplete="off"
-      placeholder="Search a task or product"
-      aria-describedby="help-search-hint help-search-status" aria-controls="help-search-results">
-    <p id="help-search-hint" class="search-hint">Search Everyday Help, the Suite guide and all ten product guides. Your search stays in this browser.</p>
-    <p id="help-search-status" class="search-status" role="status" aria-live="polite">Type a word or task to find a guide.</p>
-    <ul id="help-search-results" class="search-results" aria-label="Matching help guides" hidden></ul>
-  </div>
-
-  <nav class="home-pathways" aria-label="Choose a help area">
-    <a class="home-pathway" href="everyday/index.html">
-      <span class="home-pathway-kicker">PLAIN-ENGLISH GUIDANCE</span>
-      <strong>Everyday Help</strong>
-      <span>Step-by-step instructions for everyday tasks, setup and common questions.</span>
-      <span class="home-pathway-action">Explore Everyday Help <span aria-hidden="true">→</span></span>
-    </a>
-    <a class="home-pathway" href="technical/index.html">
-      <span class="home-pathway-kicker">DETAILED REFERENCE</span>
-      <strong>Technical Documentation</strong>
-      <span>Product references, file formats, system behaviour and data boundaries.</span>
-      <span class="home-pathway-action">Explore technical references <span aria-hidden="true">→</span></span>
-    </a>
+  <nav class="home-launcher" aria-label="Pick a product">
+    <ul>
+      <li><a class="home-product-link" href="products/pages.html"><img class="home-product-icon" src="assets/images/product-icons/pages.svg" alt="" width="72" height="72"><span>Pages</span></a></li>
+      <li><a class="home-product-link" href="products/sheets.html"><img class="home-product-icon" src="assets/images/product-icons/sheets.svg" alt="" width="72" height="72"><span>Sheets</span></a></li>
+      <li><a class="home-product-link" href="products/decks.html"><img class="home-product-icon" src="assets/images/product-icons/decks.svg" alt="" width="72" height="72"><span>Decks</span></a></li>
+      <li><a class="home-product-link" href="products/notes.html"><img class="home-product-icon" src="assets/images/product-icons/notes.svg" alt="" width="72" height="72"><span>Notes</span></a></li>
+      <li><a class="home-product-link" href="products/database.html"><img class="home-product-icon" src="assets/images/product-icons/database.svg" alt="" width="72" height="72"><span>Database</span></a></li>
+      <li><a class="home-product-link" href="products/forms.html"><img class="home-product-icon" src="assets/images/product-icons/forms.svg" alt="" width="72" height="72"><span>Forms</span></a></li>
+      <li><a class="home-product-link" href="products/lists.html"><img class="home-product-icon" src="assets/images/product-icons/lists.svg" alt="" width="72" height="72"><span>Lists</span></a></li>
+      <li><a class="home-product-link" href="products/planner.html"><img class="home-product-icon" src="assets/images/product-icons/planner.svg" alt="" width="72" height="72"><span>Planner</span></a></li>
+      <li><a class="home-product-link" href="products/to-do.html"><img class="home-product-icon" src="assets/images/product-icons/to-do.svg" alt="" width="72" height="72"><span>To Do</span></a></li>
+      <li><a class="home-product-link" href="products/workspace.html"><img class="home-product-icon" src="assets/images/product-icons/workspace.svg" alt="" width="72" height="72"><span>Workspace</span></a></li>
+    </ul>
   </nav>
 </header>
 
-<section class="home-suite-start" aria-labelledby="suite-start-title">
-  <div>
-    <p class="home-section-kicker">NEW TO BRIGHTDESK?</p>
-    <h2 id="suite-start-title">Start with Brightdesk Suite</h2>
-    <p>See how the Suite fits together and find the right place to begin.</p>
-  </div>
-  <a href="customer-start-here.html">Open the Suite guide <span aria-hidden="true">→</span></a>
+<section class="home-guides" aria-labelledby="guides-title">
+  <h2 id="guides-title">Start here</h2>
+  <ul class="help-cards">
+    <li><a href="simple/index.html"><strong>Simple guides</strong><small>New to computers? Short steps in everyday words.</small></a></li>
+    <li><a href="examples/index.html"><strong>Examples with pictures</strong><small>Follow real jobs, one step at a time.</small></a></li>
+    <li><a href="everyday/install-update.html"><strong>Install and update</strong><small>Get Brightdesk and keep it current.</small></a></li>
+    <li><a href="everyday/troubleshooting.html"><strong>Fix a problem</strong><small>Safe first steps to try.</small></a></li>
+  </ul>
 </section>
 
 <section class="home-directory" aria-labelledby="directory-title">
-  <div class="home-section-heading">
-    <div>
-      <p class="home-section-kicker">THE BRIGHTDESK PRODUCTS</p>
-      <h2 id="directory-title">Find help by what you are working on</h2>
-      <p>Ten products, organised around three familiar kinds of work.</p>
+<h2 id="directory-title">All documentation</h2>
+<ul class="doc-cards">
+  <li class="doc-card c-pages">
+    <a class="tile-picture" href="products/pages.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/pages-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/pages.png" alt="Brightdesk Pages with sample content" width="1440" height="920"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/pages.html"><img class="home-product-icon" src="assets/images/product-icons/pages.svg" alt="" width="36" height="36">Pages</a></h3>
+      <p>Write letters, reports and newsletters.</p>
+      <ul>
+        <li><a href="simple/pages.html">Simple guide</a></li>
+        <li><a href="examples/pages.html">Examples</a></li>
+        <li><a href="products/pages.html">Full guide</a></li>
+        <li><a href="technical/products/pages.html">Technical reference</a></li>
+      </ul>
     </div>
-    <span class="home-count">10 CUSTOMER PRODUCTS</span>
-  </div>
-
-  <div class="home-groups">
-    <section class="home-group home-group-create" aria-labelledby="group-create-title">
-      <p class="home-group-kicker">01 <span>CREATE</span></p>
-      <h3 id="group-create-title">Create and communicate</h3>
-      <p>Write, present and capture ideas.</p>
+  </li>
+  <li class="doc-card c-sheets">
+    <a class="tile-picture" href="products/sheets.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/sheets-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/sheets.png" alt="Brightdesk Sheets with sample content" width="1440" height="920"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/sheets.html"><img class="home-product-icon" src="assets/images/product-icons/sheets.svg" alt="" width="36" height="36">Sheets</a></h3>
+      <p>Add up numbers and keep a budget.</p>
       <ul>
-        <li><a class="home-product-link" href="products/pages.html"><img class="home-product-icon" src="assets/images/product-icons/pages.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Pages</strong><small>Documents and writing</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
-        <li><a class="home-product-link" href="products/decks.html"><img class="home-product-icon" src="assets/images/product-icons/decks.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Decks</strong><small>Slide presentations</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
-        <li><a class="home-product-link" href="products/notes.html"><img class="home-product-icon" src="assets/images/product-icons/notes.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Notes</strong><small>Notes and ideas</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="simple/sheets.html">Simple guide</a></li>
+        <li><a href="examples/sheets.html">Examples</a></li>
+        <li><a href="products/sheets.html">Full guide</a></li>
+        <li><a href="technical/products/sheets.html">Technical reference</a></li>
       </ul>
-    </section>
-
-    <section class="home-group home-group-information" aria-labelledby="group-information-title">
-      <p class="home-group-kicker">02 <span>INFORMATION</span></p>
-      <h3 id="group-information-title">Work with information</h3>
-      <p>Calculate, collect and organise records.</p>
+    </div>
+  </li>
+  <li class="doc-card c-decks">
+    <a class="tile-picture" href="products/decks.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/decks-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/decks.png" alt="Brightdesk Decks with sample content" width="1440" height="920"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/decks.html"><img class="home-product-icon" src="assets/images/product-icons/decks.svg" alt="" width="36" height="36">Decks</a></h3>
+      <p>Make slides and show them on a screen.</p>
       <ul>
-        <li><a class="home-product-link" href="products/sheets.html"><img class="home-product-icon" src="assets/images/product-icons/sheets.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Sheets</strong><small>Spreadsheets and calculations</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
-        <li><a class="home-product-link" href="products/database.html"><img class="home-product-icon" src="assets/images/product-icons/database.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Database</strong><small>Structured records and tables</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
-        <li><a class="home-product-link" href="products/forms.html"><img class="home-product-icon" src="assets/images/product-icons/forms.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Forms</strong><small>Forms and responses</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
-        <li><a class="home-product-link" href="products/lists.html"><img class="home-product-icon" src="assets/images/product-icons/lists.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Lists</strong><small>Custom lists and records</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="simple/decks.html">Simple guide</a></li>
+        <li><a href="examples/decks.html">Examples</a></li>
+        <li><a href="products/decks.html">Full guide</a></li>
+        <li><a href="technical/products/decks.html">Technical reference</a></li>
       </ul>
-    </section>
-
-    <section class="home-group home-group-plan" aria-labelledby="group-plan-title">
-      <p class="home-group-kicker">03 <span>ORGANISE</span></p>
-      <h3 id="group-plan-title">Plan and organise</h3>
-      <p>Keep projects and tasks in order.</p>
+    </div>
+  </li>
+  <li class="doc-card c-notes">
+    <a class="tile-picture" href="products/notes.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/notes-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/notes.png" alt="Brightdesk Notes with sample content" width="1440" height="920"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/notes.html"><img class="home-product-icon" src="assets/images/product-icons/notes.svg" alt="" width="36" height="36">Notes</a></h3>
+      <p>Write down ideas and find them later.</p>
       <ul>
-        <li><a class="home-product-link" href="products/planner.html"><img class="home-product-icon" src="assets/images/product-icons/planner.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Planner</strong><small>Projects and planning boards</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
-        <li><a class="home-product-link" href="products/to-do.html"><img class="home-product-icon" src="assets/images/product-icons/to-do.svg" alt="" width="48" height="48" loading="lazy"><span><strong>To Do</strong><small>Personal tasks and due dates</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
-        <li><a class="home-product-link" href="products/workspace.html"><img class="home-product-icon" src="assets/images/product-icons/workspace.svg" alt="" width="48" height="48" loading="lazy"><span><strong>Workspace</strong><small>Project information together</small></span><span class="home-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="simple/notes.html">Simple guide</a></li>
+        <li><a href="examples/notes.html">Examples</a></li>
+        <li><a href="products/notes.html">Full guide</a></li>
+        <li><a href="technical/products/notes.html">Technical reference</a></li>
       </ul>
-    </section>
-  </div>
+    </div>
+  </li>
+  <li class="doc-card c-database">
+    <a class="tile-picture" href="products/database.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/database-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/database.png" alt="Brightdesk Database with sample content" width="1440" height="920" loading="lazy"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/database.html"><img class="home-product-icon" src="assets/images/product-icons/database.svg" alt="" width="36" height="36">Database</a></h3>
+      <p>Keep records in tidy tables.</p>
+      <ul>
+        <li><a href="simple/database.html">Simple guide</a></li>
+        <li><a href="examples/database.html">Examples</a></li>
+        <li><a href="products/database.html">Full guide</a></li>
+        <li><a href="technical/products/database.html">Technical reference</a></li>
+      </ul>
+    </div>
+  </li>
+  <li class="doc-card c-forms">
+    <a class="tile-picture" href="products/forms.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/forms-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/forms.png" alt="Brightdesk Forms with sample content" width="1440" height="920" loading="lazy"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/forms.html"><img class="home-product-icon" src="assets/images/product-icons/forms.svg" alt="" width="36" height="36">Forms</a></h3>
+      <p>Ask questions and collect the answers.</p>
+      <ul>
+        <li><a href="simple/forms.html">Simple guide</a></li>
+        <li><a href="examples/forms.html">Examples</a></li>
+        <li><a href="products/forms.html">Full guide</a></li>
+        <li><a href="technical/products/forms.html">Technical reference</a></li>
+      </ul>
+    </div>
+  </li>
+  <li class="doc-card c-lists">
+    <a class="tile-picture" href="products/lists.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/lists-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/lists.png" alt="Brightdesk Lists with sample content" width="1440" height="920" loading="lazy"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/lists.html"><img class="home-product-icon" src="assets/images/product-icons/lists.svg" alt="" width="36" height="36">Lists</a></h3>
+      <p>Keep track of things in a list.</p>
+      <ul>
+        <li><a href="simple/lists.html">Simple guide</a></li>
+        <li><a href="examples/lists.html">Examples</a></li>
+        <li><a href="products/lists.html">Full guide</a></li>
+        <li><a href="technical/products/lists.html">Technical reference</a></li>
+      </ul>
+    </div>
+  </li>
+  <li class="doc-card c-planner">
+    <a class="tile-picture" href="products/planner.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/planner-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/planner.png" alt="Brightdesk Planner with sample content" width="1440" height="920" loading="lazy"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/planner.html"><img class="home-product-icon" src="assets/images/product-icons/planner.svg" alt="" width="36" height="36">Planner</a></h3>
+      <p>Plan bigger jobs, step by step.</p>
+      <ul>
+        <li><a href="simple/planner.html">Simple guide</a></li>
+        <li><a href="examples/planner.html">Examples</a></li>
+        <li><a href="products/planner.html">Full guide</a></li>
+        <li><a href="technical/products/planner.html">Technical reference</a></li>
+      </ul>
+    </div>
+  </li>
+  <li class="doc-card c-to-do">
+    <a class="tile-picture" href="products/to-do.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/to-do-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/to-do.png" alt="Brightdesk To Do with sample content" width="1440" height="920" loading="lazy"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/to-do.html"><img class="home-product-icon" src="assets/images/product-icons/to-do.svg" alt="" width="36" height="36">To Do</a></h3>
+      <p>Tick off what you need to get done.</p>
+      <ul>
+        <li><a href="simple/to-do.html">Simple guide</a></li>
+        <li><a href="examples/to-do.html">Examples</a></li>
+        <li><a href="products/to-do.html">Full guide</a></li>
+        <li><a href="technical/products/to-do.html">Technical reference</a></li>
+      </ul>
+    </div>
+  </li>
+  <li class="doc-card c-workspace">
+    <a class="tile-picture" href="products/workspace.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/images/windows/workspace-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/workspace.png" alt="Brightdesk Workspace with sample content" width="1440" height="920" loading="lazy"></picture></a>
+    <div class="doc-card-text">
+      <h3><a class="home-product-link" href="products/workspace.html"><img class="home-product-icon" src="assets/images/product-icons/workspace.svg" alt="" width="36" height="36">Workspace</a></h3>
+      <p>Keep one project’s pages together.</p>
+      <ul>
+        <li><a href="simple/workspace.html">Simple guide</a></li>
+        <li><a href="examples/workspace.html">Examples</a></li>
+        <li><a href="products/workspace.html">Full guide</a></li>
+        <li><a href="technical/products/workspace.html">Technical reference</a></li>
+      </ul>
+    </div>
+  </li>
+</ul>
 </section>
 
-<section class="home-guides" aria-labelledby="guides-title">
-  <div class="home-guides-intro">
-    <p class="home-section-kicker">COMMON HELP TOPICS</p>
-    <h2 id="guides-title">A good place to start</h2>
-    <p>Open a focused guide for common setup and support questions.</p>
-  </div>
-  <div class="home-guide-list">
-    <a href="everyday/install-update.html"><span>01</span><span><strong>Install and update</strong><small>Installation, product workspaces and updates</small></span><span class="home-arrow" aria-hidden="true">→</span></a>
-    <a href="everyday/languages-and-spelling.html"><span>02</span><span><strong>Languages and spelling</strong><small>Display language, proofing and dictionaries</small></span><span class="home-arrow" aria-hidden="true">→</span></a>
-    <a href="everyday/troubleshooting.html"><span>03</span><span><strong>Troubleshooting</strong><small>Find safe next steps for common issues</small></span><span class="home-arrow" aria-hidden="true">→</span></a>
-    <a href="products/decks-slide-shows.html"><span>04</span><span><strong>Decks slide shows</strong><small>Start a slide show and move through a presentation</small></span><span class="home-arrow" aria-hidden="true">→</span></a>
-  </div>
-</section>
-
-<section class="home-reassurance" aria-labelledby="reassurance-title">
-  <div>
-    <p class="home-section-kicker">BUILT AROUND YOUR WORK</p>
-    <h2 id="reassurance-title">Clear help. No extra hurdles.</h2>
-  </div>
-  <div>
-    <p>Brightdesk Help is free to read, static and read-only. You do not need an account, and you never need to upload your documents here.</p>
-    <p>It supports Brightdesk desktop software for Windows, macOS and Linux. Search stays in your browser, and you can move between everyday instructions and deeper technical references at any time.</p>
-  </div>
+<section class="home-topics" aria-labelledby="topics-title">
+  <h2 id="topics-title">More topics</h2>
+  <ul class="help-cards">
+    <li><a href="customer-start-here.html"><strong>Brightdesk Suite</strong><small>See how the products fit together.</small></a></li>
+    <li><a href="everyday/languages-and-spelling.html"><strong>Languages and spelling</strong><small>Change the menus or check spelling.</small></a></li>
+    <li><a href="technical/index.html"><strong>Technical reference</strong><small>File types, limits and privacy.</small></a></li>
+  </ul>
 </section>

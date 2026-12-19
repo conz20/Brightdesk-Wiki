@@ -1,0 +1,67 @@
+---
+layout: default
+title: To Do examples
+description: 4 worked examples for Brightdesk To Do, with a picture of each important step.
+permalink: /examples/to-do.html
+---
+
+![Brightdesk To Do product icon](../assets/images/product-icons/to-do.svg){: .product-guide-icon }
+
+# To Do examples
+
+Follow along step by step. Each picture shows what you should see.
+{: .lede }
+
+The pictures show To Do on Linux, so yours may look a little different. Click a picture to see it bigger.
+
+## Plan your day
+
+My Day is a fresh, short list for today.
+
+<ol>
+  <li><p>Click <strong>Add a task</strong> at the bottom, type a job and press <strong>Enter</strong>.</p></li>
+  <li><p>Add a few more.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-1-1.png"><img src="../assets/images/examples/to-do-1-1.png" alt="Four tasks on the My Day list in To Do" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your list for today, with a circle to click when each job is done.</p>
+
+## Break a big job into steps
+
+Small steps make a big job easier to start.
+
+<ol>
+  <li><p>Click a task to open its details on the right.</p></li>
+  <li><p>Click <strong>Add step</strong>, type a step and press <strong>Enter</strong>. Add as many as you like.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-2-1.png"><img src="../assets/images/examples/to-do-2-1.png" alt="A task in To Do with three smaller steps" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your steps are listed under the task. Tick them off as you go.</p>
+
+## Set a due date
+
+Dates help you see what is coming up.
+
+<ol>
+  <li><p>With the task still open, pick a day under <strong>Due date</strong>.</p></li>
+  <li><p>Choose <strong>Planned</strong> on the left.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-3-1.png"><img src="../assets/images/examples/to-do-3-1.png" alt="The Planned list in To Do, showing a task with a due date" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> <strong>Planned</strong> gathers every task that has a date.</p>
+
+## Mark what matters most
+
+Use a star for the jobs you must not forget.
+
+<ol>
+  <li><p>Choose <strong>My Day</strong>, then click the star beside a task.</p></li>
+  <li><p>Click the circle beside a job you have finished.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-4-1.png"><img src="../assets/images/examples/to-do-4-1.png" alt="My Day in To Do with one starred task. The finished task has moved to Completed" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Important</strong> on the left to see only the starred ones.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-4-2.png"><img src="../assets/images/examples/to-do-4-2.png" alt="The Important list in To Do, showing one starred task" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Starred tasks also show in <strong>Important</strong>. Finished ones move to <strong>Completed</strong>.</p>
+
+Need more detail? [Open the full To Do guide](../products/to-do.html), or [see examples for another product](index.html).

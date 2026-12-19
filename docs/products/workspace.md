@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/workspace.html
 ---
 
-# Brightdesk Workspace
-
 ![Brightdesk Workspace product icon](../assets/images/product-icons/workspace.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-workspace.svg" alt="Three-step workflow: create a workspace, add pages and blocks, then use a checklist." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Workspace
 
 ## Overview
 
 Use Workspace to bring related project information together in workspaces and pages.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -38,6 +26,12 @@ Use Workspace to bring related project information together in workspaces and pa
 A new workspace includes a **Getting started** page.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-workspace.svg" alt="Three-step workflow: create a workspace, add pages and blocks, then use a checklist." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Add a page
 

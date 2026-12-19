@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/to-do.html
 ---
 
-# Brightdesk To Do
-
 ![Brightdesk To Do product icon](../assets/images/product-icons/to-do.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-to-do.svg" alt="Three-step workflow: open My Day, add tasks, then mark finished work complete." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk To Do
 
 ## Overview
 
 Use To Do to keep track of personal tasks, due dates and priorities.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -36,6 +24,12 @@ Use To Do to keep track of personal tasks, due dates and priorities.
 4. When you add a task from **My Day**, it is automatically added to that view.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-to-do.svg" alt="Three-step workflow: open My Day, add tasks, then mark finished work complete." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Add details or edit a task
 

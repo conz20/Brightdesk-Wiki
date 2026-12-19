@@ -12,6 +12,8 @@ const SHARED_HELP_PAGES = [
   'everyday/troubleshooting.html',
   'products/decks-slide-shows.html'
 ];
+const SIMPLE_PAGES = ['simple/index.html', ...PRODUCTS.map(product => 'simple/' + product + '.html')];
+const EXAMPLE_PAGES = ['examples/index.html', ...PRODUCTS.map(product => 'examples/' + product + '.html')];
 const TECHNICAL_PAGES = [
   'technical/index.html',
   'technical/system-overview.html',
@@ -26,20 +28,40 @@ const PRODUCT_LABELS = new Map([
 ]);
 const PRODUCT_ICON_FILES = PRODUCTS.map(product => 'assets/images/product-icons/' + product + '.svg');
 const PRODUCT_WORKFLOW_FILES = PRODUCTS.map(product => 'assets/images/workflows/guide-' + product + '.svg');
+const PRODUCT_WINDOW_FILES = PRODUCTS.flatMap(product => ['', '-dark'].map(mode => 'assets/images/windows/' + product + mode + '.png'));
+// Pictures of each worked example: example number, then picture number.
+const EXAMPLE_PICTURES = {
+  'pages': ['1-1', '2-1', '2-2', '3-1', '4-1'],
+  'decks': ['1-1', '1-2', '2-1', '3-1', '3-2', '4-1'],
+  'notes': ['1-1', '2-1', '2-2', '3-1', '4-1'],
+  'sheets': ['1-1', '2-1', '3-1', '3-2', '4-1', '4-2', '5-1'],
+  'database': ['1-1', '2-1', '2-2', '3-1', '4-1'],
+  'forms': ['1-1', '2-1', '2-2', '3-1', '4-1'],
+  'lists': ['1-1', '2-1', '2-2', '3-1', '4-1'],
+  'planner': ['1-1', '2-1', '2-2', '3-1', '4-1'],
+  'to-do': ['1-1', '2-1', '3-1', '4-1', '4-2'],
+  'workspace': ['1-1', '1-2', '2-1', '3-1', '4-1']
+};
+export const EXAMPLE_PICTURE_FILES = Object.entries(EXAMPLE_PICTURES).flatMap(([product, pictures]) => pictures.map(picture => 'assets/images/examples/' + product + '-' + picture + '.png'));
 const BRAND_IMAGE_FILES = ['favicon.svg', 'assets/images/brightdesk-help-social.svg'];
 const APPROVED_SVG_FILES = [...PRODUCT_ICON_FILES, ...PRODUCT_WORKFLOW_FILES, ...BRAND_IMAGE_FILES];
-const REQUIRED_FILES = ['index.html','everyday/index.html','customer-start-here.html','assets/css/site.css','assets/js/search.js','_headers', ...BRAND_IMAGE_FILES, ...SHARED_HELP_PAGES]
+const REQUIRED_FILES = ['index.html','404.html','everyday/index.html','customer-start-here.html','assets/css/site.css','assets/js/search.js','_headers', ...BRAND_IMAGE_FILES, ...SHARED_HELP_PAGES]
   .concat(PRODUCTS.map(product => 'products/' + product + '.html'))
+  .concat(SIMPLE_PAGES)
+  .concat(EXAMPLE_PAGES)
   .concat(TECHNICAL_PAGES)
+  .concat(EXAMPLE_PICTURE_FILES)
+  .concat(PRODUCT_WINDOW_FILES)
   .concat(APPROVED_SVG_FILES);
 const ALLOWED_FILES = new Set(REQUIRED_FILES);
-const SVG_ELEMENTS = new Set(['svg', 'title', 'desc', 'rect', 'path', 'ellipse', 'circle', 'text', 'g', 'defs', 'linearGradient', 'stop']);
+const SVG_ELEMENTS = new Set(['svg', 'title', 'desc', 'rect', 'path', 'ellipse', 'circle', 'text', 'g', 'defs', 'linearGradient', 'radialGradient', 'stop', 'filter', 'feDropShadow']);
 const SVG_ATTRIBUTES = new Set([
   'xmlns', 'width', 'height', 'viewBox', 'role', 'aria-labelledby', 'id',
   'x', 'y', 'rx', 'ry', 'cx', 'cy', 'r', 'd', 'fill', 'stroke',
   'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'text-anchor',
   'font-family', 'font-size', 'font-weight', 'transform',
-  'x1', 'y1', 'x2', 'y2', 'offset', 'stop-color'
+  'x1', 'y1', 'x2', 'y2', 'offset', 'stop-color', 'stop-opacity', 'stroke-opacity', 'opacity',
+  'filter', 'dx', 'dy', 'stdDeviation', 'flood-color', 'flood-opacity'
 ]);
 const WORKFLOW_ALT_TEXT = new Map([
   ['pages', 'Three-step workflow: create a document, write and format it, then save or export.'],
@@ -67,7 +89,9 @@ function fail(message) {
   throw new Error('Public Wiki check: ' + message);
 }
 
-function validateApprovedSvg(file, svg) {
+function validateApprovedSvg(file, source) {
+  // The asset library's icons start with a plain XML declaration. Nothing else may come before <svg>.
+  const svg = source.replace(/^<\?xml version="1\.0" encoding="UTF-8"\?>\s*/, '');
   const relative = file.split(path.sep).join('/');
   if (!APPROVED_SVG_FILES.includes(relative)) {
     fail('SVG is outside the approved image library: ' + relative);
@@ -142,6 +166,15 @@ function validateApprovedSvg(file, svg) {
   if (stack.length !== 0 || !rootSeen || !rootClosed || tags[0][1] !== 'svg') {
     fail(relative + ' contains unclosed or incorrectly nested SVG elements');
   }
+}
+
+function validatePicture(file, png, width, height) {
+  const signature = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+  if (!png.subarray(0, 8).equals(signature) || png.length < 24 ||
+      png.readUInt32BE(16) !== width || png.readUInt32BE(20) !== height) {
+    fail(file + ' must be a ' + width + ' by ' + height + ' PNG product picture');
+  }
+  if (png.length > 250000) fail(file + ' is too large for a Help page picture');
 }
 
 function walkFiles(rootDir, currentDir) {
@@ -248,7 +281,7 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
     if (FORBIDDEN_PATHS.some(pattern => pattern.test(file))) {
       fail('internal or repository-only content was included: ' + file);
     }
-    if (!/\.(html|css|js|svg)$/i.test(file) && file !== '_headers') {
+    if (!/\.(html|css|js|svg|png)$/i.test(file) && file !== '_headers') {
       fail('unexpected public output file type: ' + file);
     }
     if (!ALLOWED_FILES.has(file)) {
@@ -315,12 +348,17 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
       isBrandMark(imageTag) && imageAttribute(imageTag, 'alt') === '';
     const isDecorativeProductIcon = imageTag =>
       imageAttribute(imageTag, 'class') === 'home-product-icon' &&
-      /^assets\/images\/product-icons\/(?:pages|sheets|decks|notes|database|forms|lists|planner|to-do|workspace)\.svg$/i.test(imageAttribute(imageTag, 'src') || '') &&
+      /^(?:\.\.\/){0,2}assets\/images\/product-icons\/(?:pages|sheets|decks|notes|database|forms|lists|planner|to-do|workspace)\.svg$/i.test(imageAttribute(imageTag, 'src') || '') &&
       imageAttribute(imageTag, 'alt') === '' &&
       hasTextBearingAnchor(imageTag, 'home-product-link');
+    const isSideIcon = imageTag =>
+      imageAttribute(imageTag, 'class') === 'side-icon' &&
+      /^\/assets\/images\/product-icons\/(?:pages|sheets|decks|notes|database|forms|lists|planner|to-do|workspace)\.svg$/.test(imageAttribute(imageTag, 'src') || '') &&
+      imageAttribute(imageTag, 'alt') === '' &&
+      hasTextBearingAnchor(imageTag, 'side-link');
     if (imageTags.some(imageTag => {
       const alternative = imageAttribute(imageTag, 'alt');
-      return alternative === null || (!alternative.trim() && !isDecorativeBrandMark(imageTag) && !isDecorativeProductIcon(imageTag));
+      return alternative === null || (!alternative.trim() && !isDecorativeBrandMark(imageTag) && !isDecorativeProductIcon(imageTag) && !isSideIcon(imageTag));
     })) {
       fail(file + ' does not provide the required meaningful alternative text or a justified decorative-image alternative for each image');
     }
@@ -329,18 +367,21 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
       const className = imageAttribute(imageTag, 'class') || '';
       const isProductIcon = /^(?:\.\.\/){0,2}assets\/images\/product-icons\/[a-z-]+\.svg$/i.test(source);
       const isApprovedBrandMark = isBrandMark(imageTag);
-      const isSuiteMark = className === 'product-card-mark-img' && source === '../favicon.svg' &&
-        imageAttribute(imageTag, 'alt') === 'Brightdesk Suite brand mark';
-      return !isProductIcon && !isApprovedBrandMark && !isSuiteMark;
+      const isHomeWindow = file === 'index.html' && className === 'window-picture' &&
+        PRODUCTS.some(product => source === 'assets/images/windows/' + product + '.png');
+      const isExamplePicture = /^examples\/[a-z-]+\.html$/.test(file) &&
+        source.startsWith('../assets/images/examples/' + file.slice('examples/'.length, -'.html'.length) + '-') &&
+        EXAMPLE_PICTURE_FILES.includes(source.slice(3));
+      return !isProductIcon && !isApprovedBrandMark && !isSideIcon(imageTag) && !isHomeWindow && !isExamplePicture;
     })) {
       fail(file + ' contains an image outside the approved local Brightdesk brand and product-icon library');
     }
 
     if (productPage) {
       const product = productPage[1];
-      const productImageTags = imageTags.filter(imageTag => !isBrandMark(imageTag));
-      if (!PRODUCTS.includes(product) || productImageTags.length !== 2) {
-        fail(file + ' must contain exactly one product icon and one workflow diagram, separate from the shared site logo');
+      const productImageTags = imageTags.filter(imageTag => !isBrandMark(imageTag) && !isSideIcon(imageTag));
+      if (!PRODUCTS.includes(product) || productImageTags.length !== 3) {
+        fail(file + ' must contain exactly one product icon, one product picture and one workflow diagram, separate from the shared navigation');
       }
 
       const expectedImages = [
@@ -348,6 +389,11 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
           source: '../assets/images/product-icons/' + product + '.svg',
           alternative: 'Brightdesk ' + PRODUCT_LABELS.get(product) + ' product icon',
           className: 'product-guide-icon'
+        },
+        {
+          source: '../assets/images/windows/' + product + '.png',
+          alternative: 'Brightdesk ' + PRODUCT_LABELS.get(product) + ' with sample content',
+          className: 'window-picture'
         },
         {
           source: '../assets/images/workflows/guide-' + product + '.svg',
@@ -407,6 +453,13 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
     validateApprovedSvg(file, fs.readFileSync(path.join(rootDir, file), 'utf8'));
   }
 
+  for (const file of PRODUCT_WINDOW_FILES) {
+    validatePicture(file, fs.readFileSync(path.join(rootDir, file)), 1440, 920);
+  }
+  for (const file of EXAMPLE_PICTURE_FILES) {
+    validatePicture(file, fs.readFileSync(path.join(rootDir, file)), 1200, 780);
+  }
+
   const searchScript = fs.readFileSync(path.join(rootDir, 'assets/js/search.js'), 'utf8');
   if (/(?:https?:)?\/\/|\b(?:fetch|XMLHttpRequest|WebSocket|EventSource|sendBeacon|localStorage|sessionStorage|eval|importScripts)\b|document\.cookie|new Function|new Worker/i.test(searchScript)) {
     fail('the local Help search script must not use network access, executable code generation or visitor storage');
@@ -431,8 +484,10 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
   for (const file of htmlFiles) {
     const html = decodeHtmlCharacterReferences(fs.readFileSync(path.join(rootDir, file), 'utf8'));
     const searchInputs = [...html.matchAll(/<input\b[^>]*>/gi)].map(match => match[0]);
-    if (searchInputs.length !== 1 ||
-        !/^<input\b(?=[^>]*\bid=["']help-search["'])(?=[^>]*\btype=["']search["'])[^>]*>$/i.test(searchInputs[0])) {
+    const approvedFields = file === 'index.html' ? ['help-search', 'home-search'] : ['help-search'];
+    const isSearchField = (input, id) => new RegExp('^<input\\b(?=[^>]*\\bid=["\']' + id + '["\'])(?=[^>]*\\btype=["\']search["\'])[^>]*>$', 'i').test(input);
+    if (searchInputs.length > approvedFields.length || !isSearchField(searchInputs[0] || '', 'help-search') ||
+        (searchInputs[1] && !isSearchField(searchInputs[1], approvedFields[1]))) {
       fail(file + ' must contain only the approved read-only Help search field');
     }
   }
@@ -444,7 +499,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   try {
     const siteRoot = process.argv[2] ? path.resolve(process.argv[2]) : DEFAULT_SITE_ROOT;
     const result = checkPublicSite({ siteRoot });
-    console.log('Public Wiki check passed: ' + result.htmlPages + ' Everyday Help and technical pages and ' + result.files +
+    console.log('Public Wiki check passed: ' + result.htmlPages + ' simple, example, full and technical help pages and ' + result.files +
       ' static files; no private repository links, internal docs or external resources.');
   } catch (error) {
     console.error(error.message);

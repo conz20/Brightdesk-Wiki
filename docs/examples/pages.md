@@ -1,0 +1,68 @@
+---
+layout: default
+title: Pages examples
+description: 4 worked examples for Brightdesk Pages, with a picture of each important step.
+permalink: /examples/pages.html
+---
+
+![Brightdesk Pages product icon](../assets/images/product-icons/pages.svg){: .product-guide-icon }
+
+# Pages examples
+
+Follow along step by step. Each picture shows what you should see.
+{: .lede }
+
+The pictures show Pages on Linux, so yours may look a little different. Click a picture to see it bigger.
+
+## Write a newsletter with headings
+
+Headings make a long page easy to read, and Pages uses them to build an outline for you.
+
+<ol>
+  <li><p>Click the page and type a title. Press <strong>Enter</strong> after each line. Type a short heading, then a sentence or two under it. Do that twice.</p></li>
+  <li><p>Click anywhere in the first line. On the <strong>Home</strong> tab, choose <strong>Title</strong> in the styles.</p></li>
+  <li><p>Click each short heading in turn and choose <strong>Heading 1</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-1-1.png"><img src="../assets/images/examples/pages-1-1.png" alt="A newsletter in Pages with a large title and two headings, which also appear in the Navigation list on the left" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your headings stand out, and they also appear in the <strong>Navigation</strong> list on the left. Click one there to jump to it.</p>
+
+## Put dates in a table
+
+A table keeps dates, times and names lined up.
+
+<ol>
+  <li><p>Click at the end of your text and press <strong>Enter</strong> to start a new line.</p></li>
+  <li><p>Open the <strong>Insert</strong> tab and choose <strong>Table</strong>. Move across the squares to pick a size, such as 3 across and 4 down, and click.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-2-1.png"><img src="../assets/images/examples/pages-2-1.png" alt="The table size squares open under the Table button in Pages" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click each box and type in it.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-2-2.png"><img src="../assets/images/examples/pages-2-2.png" alt="A finished table in Pages with columns for date, job and who" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A tidy table you can read at a glance.</p>
+
+## Add a list of contents
+
+This builds a contents list from the headings you already made.
+
+<ol>
+  <li><p>Open the <strong>References</strong> tab and choose <strong>Table of contents</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-3-1.png"><img src="../assets/images/examples/pages-3-1.png" alt="A contents list in Pages, made from the headings in the document" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A contents list at the top of your document, with each heading in it.</p>
+
+## Ask for feedback with a comment
+
+A comment sits beside the words. It does not change them.
+
+<ol>
+  <li><p>Double-click a word you want to ask about.</p></li>
+  <li><p>Open the <strong>Review</strong> tab and choose <strong>New comment</strong>.</p></li>
+  <li><p>Type your question and choose <strong>Comment</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-4-1.png"><img src="../assets/images/examples/pages-4-1.png" alt="A comment beside the page in Pages" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your comment appears beside the page, next to the word you chose.</p>
+
+Need more detail? [Open the full Pages guide](../products/pages.html), or [see examples for another product](index.html).

@@ -1,0 +1,8 @@
+{% assign field = include.id | default: "help-search" %}<div class="help-search" role="search" aria-labelledby="{{ field }}-label">
+  <label id="{{ field }}-label" class="visually-hidden" for="{{ field }}">Search Brightdesk Help</label>
+  <svg class="search-mark" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.75"/><path d="M13 13l4.25 4.25"/></svg>
+  <input id="{{ field }}" type="search" autocomplete="off" placeholder="{{ include.hint | default: 'Search help' }}" aria-describedby="{{ field }}-hint" aria-controls="{{ field }}-results">
+  <span id="{{ field }}-hint" class="visually-hidden">Your search stays in this browser.</span>
+  <ul id="{{ field }}-results" class="search-results" aria-label="Matching help pages" hidden></ul>
+  <p id="{{ field }}-status" class="search-status" role="status" aria-live="polite"></p>
+</div>

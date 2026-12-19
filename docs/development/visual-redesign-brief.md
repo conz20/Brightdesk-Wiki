@@ -5,6 +5,10 @@
 **Reference:** Craft Wiki (craft.wiki) and its public source repository, used for capability and information-architecture research only  
 **Ownership:** Brightdesk original design, content, code and assets
 
+## Current direction — 20 December 2026
+
+The owner replaced the navy direction below. The current design uses white pages, graphite text, a deep green-grey band and teal links. A bar across the top has five sections: simple guides, install and update, languages and spelling, fix a problem, and technical reference. The home page leads with all ten product icons, then a picture of each product. One side list, the same on every page, opens out to show the help pages for each product. The owner pointed to craft.wiki for direction; only the ideas were used, not its artwork, words or layout. Search covers all public help pages and labels each result by type. Where the older sections below differ, this one applies. Publication still needs the owner's approval.
+
 ## Why this work is required
 
 The current customer-facing site is a working prototype, not a release-quality Help experience. Small isolated CSS changes are not an acceptable substitute. The full visual system, navigation model and page templates must be reconsidered together. Brightdesk Help supports desktop applications for Windows, macOS and Linux, so the primary design target is a desktop browser on a desktop or laptop computer. Narrow-screen support is required as a readable fallback, not as the design centre.

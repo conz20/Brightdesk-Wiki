@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/sheets.html
 ---
 
-# Brightdesk Sheets
-
 ![Brightdesk Sheets product icon](../assets/images/product-icons/sheets.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-sheets.svg" alt="Three-step workflow: enter spreadsheet data, add a formula, then check the result." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Sheets
 
 ## Overview
 
 Use Sheets to organise information in a grid and calculate values with supported formulas.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -37,6 +25,12 @@ Use Sheets to organise information in a grid and calculate values with supported
 5. Select the title field to give the spreadsheet a useful name.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-sheets.svg" alt="Three-step workflow: enter spreadsheet data, add a formula, then check the result." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Enter a formula
 

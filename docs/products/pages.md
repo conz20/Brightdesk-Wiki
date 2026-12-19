@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/pages.html
 ---
 
-# Brightdesk Pages
-
 ![Brightdesk Pages product icon](../assets/images/product-icons/pages.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-pages.svg" alt="Three-step workflow: create a document, write and format it, then save or export." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Pages
 
 ## Overview
 
 Use Pages to write letters, reports and other text documents.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -36,6 +24,12 @@ Use Pages to write letters, reports and other text documents.
 4. Your edits are saved locally as you work. Check the status at the top of the workspace.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-pages.svg" alt="Three-step workflow: create a document, write and format it, then save or export." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Format your writing
 

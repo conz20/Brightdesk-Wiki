@@ -1,83 +1,152 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { searchTopics } from '../docs/assets/js/search.js';
+import { readWithIncludes } from './read-layout.mjs';
+import { currentSection, searchTopics } from '../docs/assets/js/search.js';
 
 const root = new URL('..', import.meta.url);
 const read = path => fs.readFileSync(new URL(path, root), 'utf8');
 const products = ['pages','sheets','decks','notes','database','forms','lists','planner','to-do','workspace'];
 
-test('Everyday Help has a separate task-first route and exactly ten product links', () => {
-  const everyday = read('docs/everyday/index.md');
-  const directory = everyday.match(/<div class="product-card-grid">([\s\S]*?)<\/div>/);
-  assert.ok(directory, 'Everyday Help must display its product directory');
-  const matches = [...directory[1].matchAll(/href="\.\.\/products\/([a-z-]+)\.html"/g)].map(match => match[1]);
-  assert.deepEqual(matches, products);
-  assert.match(everyday, /What are you trying to do\?/);
-  assert.match(everyday, /Technical Documentation/);
-  assert.match(everyday, /src="\.\.\/favicon\.svg" alt="Brightdesk Suite brand mark"/);
-  assert.doesNotMatch(everyday, /product-card-mark-img[^>]*>B</);
+const simplePages = ['index', ...products].map(page => '/simple/' + page + '.html');
+const examplePages = ['index', ...products].map(page => '/examples/' + page + '.html');
+const technicalPages = ['index', 'system-overview', 'file-formats', 'data-and-privacy', ...products.map(product => 'products/' + product)]
+  .map(page => '/technical/' + page + '.html');
+const layouts = ['_layouts/default.html', '_layouts/technical.html'];
+const block = (text, pattern) => text.match(pattern)?.[1] ?? '';
+const routes = text => [...text.matchAll(/'(\/[a-z/-]+\.html)' \| relative_url/g)].map(match => match[1]);
+
+test('the homepage and the list of all guides link to exactly the ten products', () => {
+  for (const page of ['docs/index.md', 'docs/everyday/index.md']) {
+    const found = [...read(page).matchAll(/href="(?:\.\.\/)?products\/([a-z-]+)\.html"/g)].map(match => match[1]);
+    assert.deepEqual([...new Set(found)].filter(slug => slug !== 'decks-slide-shows').sort(), [...products].sort(), page);
+  }
 });
 
-test('the Help header searches only its approved Everyday pages', () => {
-  const layout = read('docs/_layouts/default.html');
-  const allowlist = layout.match(/assign public_help_paths = "([^"]+)"/);
-  assert.ok(allowlist);
-  assert.deepEqual(allowlist[1].split('|'), [
-    '/index.html','/everyday/index.html','/customer-start-here.html',
-    '/everyday/install-update.html','/everyday/languages-and-spelling.html','/everyday/troubleshooting.html','/products/decks-slide-shows.html',
-    ...products.map(product => '/products/' + product + '.html')
-  ]);
-  assert.match(layout, /type="module" src="\{\{ '\/assets\/js\/search\.js'/);
-  assert.match(layout, /aria-controls="help-search-results"/);
-  assert.match(layout, /aria-live="polite"/);
+test('the bar across the top has Home and the five help sections on every page', () => {
+  for (const name of layouts) {
+    const nav = block(readWithIncludes(name), /<nav class="site-nav" aria-label="Main navigation">([\s\S]*?)<\/nav>/);
+    assert.deepEqual([...new Set(routes(nav))], [
+      '/index.html', '/simple/index.html', '/everyday/install-update.html', '/everyday/languages-and-spelling.html',
+      '/everyday/troubleshooting.html', '/technical/index.html'
+    ], name);
+  }
+});
+
+test('one side list on every page reaches each product, its help pages and every reference', () => {
+  const side = read('docs/_includes/side.html');
+  const links = routes(side);
+  for (const product of products) {
+    for (const page of ['/products/', '/simple/', '/examples/', '/technical/products/']) assert.ok(links.includes(page + product + '.html'), page + product);
+    assert.ok(side.includes("<details name=\"side-products\"{% if slug == '" + product + "'"), product + ' must open its own section');
+  }
+  for (const page of ['/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html', ...technicalPages]) assert.ok(links.includes(page), page);
+  for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include side.html %}'), name);
+});
+
+test('the section links in the side list exist in every product guide', () => {
+  for (const product of products) {
+    const guide = read('docs/products/' + product + '.md');
+    for (const heading of ['Getting started', 'Workflows', 'Troubleshooting and common questions', 'Current feature boundaries']) assert.ok(guide.includes('\n## ' + heading + '\n'), product + ': ' + heading);
+  }
+});
+
+test('every page ends with links to the help topics and references', () => {
+  const footer = routes(read('docs/_includes/footer.html'));
+  for (const page of ['/simple/index.html', '/everyday/index.html', '/everyday/troubleshooting.html', '/technical/index.html']) assert.ok(footer.includes(page), page);
+  for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include footer.html %}'), name);
+});
+
+test('search and the All documentation button come first in the side column of every page', () => {
+  const side = read('docs/_includes/side.html');
+  const search = side.indexOf('{% include search.html %}');
+  const all = side.indexOf('class="all-docs" href="{{ \'/index.html\'');
+  assert.ok(search > 0 && all > search && side.indexOf('<details class="side"') > all);
+  assert.match(side, /<\/svg>All documentation<\/a>/);
+});
+
+test('the homepage gives every product its simple guide, examples, full guide and technical reference', () => {
+  const home = read('docs/index.md');
+  for (const product of products) {
+    for (const page of ['simple/', 'examples/', 'products/', 'technical/products/']) assert.ok(home.includes('<li><a href="' + page + product + '.html">'), page + product);
+  }
+});
+
+test('the side list groups the ten products by the kind of work they do', () => {
+  const side = read('docs/_includes/side.html');
+  const titles = [...side.matchAll(/<h2>([^<]+)<\/h2>/g)].map(match => match[1]);
+  assert.deepEqual(titles, ['Create and share', 'Work with information', 'Plan and organise', 'For every product', 'Reference']);
+  assert.equal(side.match(/class="side-product /g).length, 10);
+});
+
+test('guides have an On this page list and previous and next links', () => {
+  for (const name of layouts) {
+    const layout = read('docs/' + name);
+    assert.ok(layout.includes('{% include page-toc.html html=content %}'), name);
+    assert.ok(layout.includes('{% include pager.html %}'), name);
+  }
+  const pager = read('docs/_includes/pager.html');
+  for (const product of products) {
+    for (const page of ['/simple/', '/examples/', '/products/', '/technical/products/']) assert.ok(pager.includes("{% when '" + page + product + ".html' %}"), page + product);
+  }
+});
+
+test('the marked section is the last heading that has reached the top of the page', () => {
+  const sections = [{ id: 'one', top: -300 }, { id: 'two', top: 80 }, { id: 'three', top: 600 }];
+  assert.equal(currentSection(sections, 100), 'two');
+  assert.equal(currentSection(sections, 700), 'three');
+  assert.equal(currentSection([{ id: 'one', top: 400 }], 100), '');
+});
+
+test('a wrong address gets a help page whose links work from any folder', () => {
+  const missing = read('docs/404.md');
+  assert.match(missing, /^permalink: \/404\.html$/m);
+  assert.deepEqual(routes(missing), ['/index.html', '/simple/index.html', '/everyday/index.html']);
+  assert.equal(missing.match(/href="/g).length, 3);
+});
+
+test('every Help page searches the same approved list of pages in the browser', () => {
+  for (const name of layouts) {
+    const layout = readWithIncludes(name);
+    const allowlist = block(layout, /assign public_help_paths = "([^"]+)"/).split('|');
+    assert.deepEqual([...allowlist].sort(), [
+      ...simplePages, ...examplePages, ...technicalPages, ...products.map(product => '/products/' + product + '.html'),
+      '/everyday/index.html', '/customer-start-here.html', '/everyday/install-update.html',
+      '/everyday/languages-and-spelling.html', '/everyday/troubleshooting.html', '/products/decks-slide-shows.html'
+    ].sort(), name);
+    assert.deepEqual(allowlist.slice(0, 11), simplePages, 'simple guides come first in the results');
+    assert.match(layout, /type="module" src="\{\{ '\/assets\/js\/search\.js'/);
+    assert.match(layout, /aria-controls="\{\{ field \}\}-results"/);
+    assert.match(layout, /aria-live="polite"/);
+  }
 });
 
 test('shared guide entry points are discoverable', () => {
   const everyday = read('docs/everyday/index.md');
-  const home = read('docs/index.md');
+  for (const route of ['install-update.html','languages-and-spelling.html','troubleshooting.html']) assert.ok(everyday.includes(route));
   const suite = read('docs/customer-start-here.md');
-  const decks = read('docs/products/decks.md');
-  for (const route of ['install-update.html','languages-and-spelling.html','troubleshooting.html']) {
-    assert.ok(everyday.includes(route)); assert.ok(home.includes(route));
-  }
   assert.ok(suite.includes('install-update.html')); assert.ok(suite.includes('languages-and-spelling.html'));
-  assert.ok(decks.includes('decks-slide-shows.html'));
+  assert.ok(read('docs/products/decks.md').includes('decks-slide-shows.html'));
 });
 
-test('Technical Documentation has its own fourteen-page search index', () => {
-  const layout = read('docs/_layouts/technical.html');
-  const allowlist = layout.match(/assign public_technical_paths = "([^"]+)"/);
-  assert.ok(allowlist);
-  assert.deepEqual(allowlist[1].split('|'), [
-    '/technical/index.html','/technical/system-overview.html',
-    '/technical/file-formats.html','/technical/data-and-privacy.html',
-    ...products.map(product => '/technical/products/' + product + '.html')
-  ]);
-  assert.match(layout, /Search Technical Documentation/);
-  assert.match(layout, /Matching technical references/);
-  assert.match(layout, /Technical reference navigation/);
-});
-
-test('both help areas share the same top navigation and Brightdesk brand mark', () => {
-  const everyday = read('docs/_layouts/default.html');
-  const technical = read('docs/_layouts/technical.html');
-  const everydayNav = everyday.match(/<nav class="site-nav" aria-label="Main navigation">([\s\S]*?)<\/nav>/);
-  const technicalNav = technical.match(/<nav class="site-nav" aria-label="Main navigation">([\s\S]*?)<\/nav>/);
-  assert.ok(everydayNav, 'Everyday Help must expose its main navigation');
-  assert.ok(technicalNav, 'Technical Documentation must expose its main navigation');
-  for (const href of [
-    '/index.html', '/everyday/index.html', '/customer-start-here.html',
-    '/products/pages.html', '/products/sheets.html', '/products/decks.html',
-    '/products/notes.html', '/products/database.html', '/products/forms.html',
-    '/products/lists.html', '/products/planner.html', '/products/to-do.html',
-    '/products/workspace.html', '/everyday/install-update.html',
-    '/everyday/languages-and-spelling.html', '/everyday/troubleshooting.html',
-    '/products/decks-slide-shows.html', '/technical/index.html'
-  ]) {
-    assert.ok(everydayNav[1].includes(href), 'Everyday Help navigation must include ' + href);
-    assert.ok(technicalNav[1].includes(href), 'Technical Documentation navigation must include ' + href);
+test('each product has one short, numbered simple guide', () => {
+  const index = read('docs/simple/index.md');
+  assert.deepEqual(fs.readdirSync(new URL('docs/simple/', root)).sort(), ['index.md', ...products.map(product => product + '.md')].sort());
+  for (const product of products) {
+    const guide = read('docs/simple/' + product + '.md');
+    assert.ok(index.includes('href="' + product + '.html"'));
+    assert.ok(guide.includes('permalink: /simple/' + product + '.html'));
+    assert.ok(guide.includes('product-icons/' + product + '.svg'));
+    const steps = guide.match(/^\d+\. /gm) ?? [];
+    assert.ok(steps.length >= 3 && steps.length <= 6, product + ' must have three to six steps');
+    assert.ok(guide.includes('**What you should see:**'));
+    assert.ok(guide.includes('../products/' + product + '.html'));
   }
+});
+
+test('every page shows the Brightdesk brand mark', () => {
+  const everyday = readWithIncludes(layouts[0]);
+  const technical = readWithIncludes(layouts[1]);
   for (const layout of [everyday, technical]) {
     assert.ok(layout.includes('src="{{ \'/favicon.svg\' | relative_url }}"'));
     assert.ok(layout.includes('aria-label="Brightdesk Help home"'));
@@ -133,8 +202,8 @@ test('local Help search finds natural-language product tasks without network ser
 });
 
 test('both help areas explain the browser translation privacy boundary', () => {
-  for (const path of ['docs/_layouts/default.html', 'docs/_layouts/technical.html']) {
-    const layout = read(path);
+  for (const path of layouts) {
+    const layout = readWithIncludes(path);
     assert.match(layout, /Translation is provided by your browser or its provider, not Brightdesk/);
     assert.match(layout, /that provider may process page text/);
     assert.match(layout, /Check its translation and privacy settings before using the feature/);

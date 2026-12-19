@@ -5,10 +5,9 @@ description: Spreadsheet input, formula operators, calculation functions and exp
 permalink: /technical/products/sheets.html
 ---
 
-# Sheets technical reference
-
 <img class="technical-product-icon" src="../../assets/images/product-icons/sheets.svg" alt="Brightdesk Sheets application icon" width="80" height="80" loading="lazy">
 
+# Sheets technical reference
 
 Sheets is Brightdesk's spreadsheet workspace for tabular data, calculations and totals.
 

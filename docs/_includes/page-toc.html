@@ -1,0 +1,7 @@
+{% assign parts = include.html | split: "<h" %}{% assign main_headings = include.html | split: '<h2 id="' %}{% if main_headings.size > 2 %}<aside class="page-toc" aria-labelledby="page-toc-title">
+  <h2 id="page-toc-title">On this page</h2>
+  <ul>
+    <li><a href="#main">Overview</a></li>
+{% for part in parts offset: 1 %}{% assign level = part | slice: 0, 6 %}{% if level == '2 id="' or level == '3 id="' %}{% assign anchor = part | split: '"' %}{% assign text = part | split: '</h' | first | split: '">' | last %}{% unless anchor[1] == 'overview' or anchor[1] == 'guide-status' or anchor[1] == 'need-the-technical-detail' %}    <li{% if level == '3 id="' %} class="toc-sub"{% endif %}><a href="#{{ anchor[1] }}">{{ text }}</a></li>
+{% endunless %}{% endif %}{% endfor %}  </ul>
+</aside>{% endif %}

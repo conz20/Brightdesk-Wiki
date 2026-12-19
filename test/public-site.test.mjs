@@ -3,13 +3,15 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { checkPublicSite } from '../scripts/check-public-site.mjs';
+import { checkPublicSite, EXAMPLE_PICTURE_FILES } from '../scripts/check-public-site.mjs';
 
 const PRODUCTS = ['pages','sheets','decks','notes','database','forms','lists','planner','to-do','workspace'];
 const TECHNICAL_PAGES = [
   'technical/index.html','technical/system-overview.html','technical/file-formats.html','technical/data-and-privacy.html',
   ...PRODUCTS.map(product => 'technical/products/' + product + '.html')
 ];
+const EXAMPLE_PAGES = ['examples/index.html', ...PRODUCTS.map(product => 'examples/' + product + '.html')];
+const SIMPLE_PAGES = ['simple/index.html', ...PRODUCTS.map(product => 'simple/' + product + '.html')];
 const PRODUCT_LABELS = {
   pages: 'Pages', sheets: 'Sheets', decks: 'Decks', notes: 'Notes', database: 'Database',
   forms: 'Forms', lists: 'Lists', planner: 'Planner', 'to-do': 'To Do', workspace: 'Workspace'
@@ -27,6 +29,14 @@ const WORKFLOW_ALT_TEXT = {
   workspace: 'Three-step workflow: create a workspace, add pages and blocks, then use a checklist.'
 };
 
+function pngOfSize(width, height) {
+  const png = Buffer.alloc(33);
+  Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 13, 0x49, 0x48, 0x44, 0x52]).copy(png);
+  png.writeUInt32BE(width, 16);
+  png.writeUInt32BE(height, 20);
+  return png;
+}
+
 function siteFixture(t) {
   const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), 'brightdesk-public-site-'));
   fs.mkdirSync(path.join(rootDir, 'products'), { recursive: true });
@@ -36,6 +46,10 @@ function siteFixture(t) {
   fs.mkdirSync(path.join(rootDir, 'assets/js'), { recursive: true });
   fs.mkdirSync(path.join(rootDir, 'assets/images/product-icons'), { recursive: true });
   fs.mkdirSync(path.join(rootDir, 'assets/images/workflows'), { recursive: true });
+  fs.mkdirSync(path.join(rootDir, 'assets/images/windows'), { recursive: true });
+  fs.mkdirSync(path.join(rootDir, 'simple'), { recursive: true });
+  fs.mkdirSync(path.join(rootDir, 'examples'), { recursive: true });
+  fs.mkdirSync(path.join(rootDir, 'assets/images/examples'), { recursive: true });
   fs.writeFileSync(path.join(rootDir, 'assets/css/site.css'), 'body { font-family: sans-serif; }\n');
   fs.writeFileSync(path.join(rootDir, 'assets/js/search.js'), 'export function searchTopics() { return []; }\n');
   fs.writeFileSync(path.join(rootDir, '_headers'), "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()\n  Strict-Transport-Security: max-age=31536000\n  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; upgrade-insecure-requests\n");
@@ -47,17 +61,22 @@ function siteFixture(t) {
   fs.writeFileSync(path.join(rootDir, 'index.html'), html);
   fs.writeFileSync(path.join(rootDir, 'everyday/index.html'), html);
   fs.writeFileSync(path.join(rootDir, 'customer-start-here.html'), html);
+  fs.writeFileSync(path.join(rootDir, '404.html'), html);
   for (const page of ['everyday/install-update.html','everyday/languages-and-spelling.html','everyday/troubleshooting.html','products/decks-slide-shows.html']) fs.writeFileSync(path.join(rootDir, page), html);
+  for (const page of [...SIMPLE_PAGES, ...EXAMPLE_PAGES]) fs.writeFileSync(path.join(rootDir, page), html);
+  for (const picture of EXAMPLE_PICTURE_FILES) fs.writeFileSync(path.join(rootDir, picture), pngOfSize(1200, 780));
   for (const page of TECHNICAL_PAGES) fs.writeFileSync(path.join(rootDir, page), html);
   for (const product of PRODUCTS) {
     const label = PRODUCT_LABELS[product];
     const productHtml = html.replace(
       '</body>',
       '<img src="../assets/images/product-icons/' + product + '.svg" alt="Brightdesk ' + label + ' product icon" class="product-guide-icon">' +
+      '<img class="window-picture" src="../assets/images/windows/' + product + '.png" alt="Brightdesk ' + label + ' with sample content">' +
       '<img src="../assets/images/workflows/guide-' + product + '.svg" alt="' + WORKFLOW_ALT_TEXT[product] + '" class="product-workflow-diagram"></body>'
     );
     fs.writeFileSync(path.join(rootDir, 'products', product + '.html'), productHtml);
     fs.writeFileSync(path.join(rootDir, 'assets/images/product-icons', product + '.svg'), icon);
+    for (const mode of ['', '-dark']) fs.writeFileSync(path.join(rootDir, 'assets/images/windows', product + mode + '.png'), pngOfSize(1440, 920));
     fs.writeFileSync(path.join(rootDir, 'assets/images/workflows/guide-' + product + '.svg'), workflow);
   }
   t.after(() => fs.rmSync(rootDir, { recursive: true, force: true }));
@@ -82,11 +101,24 @@ test('structured data is restricted to the approved first-party Brightdesk Help 
   assert.throws(() => checkPublicSite({ siteRoot }), /unapproved or non-first-party structured data/i);
 });
 
+test('an example page can only show its own recorded pictures', t => {
+  const siteRoot = siteFixture(t);
+  const file = path.join(siteRoot, 'examples/pages.html');
+  const html = fs.readFileSync(file, 'utf8');
+  const show = picture => fs.writeFileSync(file, html.replace('</body>', '<img src="../assets/images/examples/' + picture + '.png" alt="A step in Pages"></body>'));
+  show('pages-1-1');
+  assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
+  for (const picture of ['sheets-1-1', 'pages-9-9']) {
+    show(picture);
+    assert.throws(() => checkPublicSite({ siteRoot }), /outside the approved local Brightdesk/i, picture);
+  }
+});
+
 test('a complete static customer site passes the public-output gate', t => {
   const siteRoot = siteFixture(t);
   const result = checkPublicSite({ siteRoot });
-  assert.equal(result.files, 56);
-  assert.equal(result.htmlPages, 31);
+  assert.equal(result.files, 152);
+  assert.equal(result.htmlPages, 54);
 });
 
 test('all ten product guides use their matching local icon and workflow diagram with descriptive alternative text', t => {
@@ -196,7 +228,7 @@ test('product guide images require meaningful alternative text', t => {
   );
 });
 
-test('SVG files outside the twenty approved product image paths are rejected', t => {
+test('SVG files outside the approved product image paths are rejected', t => {
   const siteRoot = siteFixture(t);
   fs.writeFileSync(
     path.join(siteRoot, 'assets/images/product-icons/extra.svg'),
@@ -450,7 +482,7 @@ test('brand mark is not accepted as decorative outside the labelled Brightdesk h
 });
 
 
-test('the shared Brightdesk site logo is separate from the two required product guide images', t => {
+test('the shared Brightdesk site logo is separate from the three required product guide images', t => {
   const siteRoot = siteFixture(t);
   const page = path.join(siteRoot, 'products', 'pages.html');
   const html = fs.readFileSync(page, 'utf8').replace(
@@ -524,4 +556,74 @@ test('approved social SVG gradients must resolve to an ID inside the same file',
     () => checkPublicSite({ siteRoot }),
     /unresolved local SVG paint reference/i
   );
+});
+
+test('the approved icon library files pass exactly as supplied', t => {
+  const siteRoot = siteFixture(t);
+  for (const product of PRODUCTS) {
+    fs.copyFileSync(
+      new URL('../docs/assets/images/product-icons/' + product + '.svg', import.meta.url),
+      path.join(siteRoot, 'assets/images/product-icons', product + '.svg')
+    );
+  }
+  assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
+});
+
+test('icon filters cannot load an outside image', t => {
+  const siteRoot = siteFixture(t);
+  const file = path.join(siteRoot, 'assets/images/product-icons/pages.svg');
+  const svg = fs.readFileSync(file, 'utf8').replace('<rect', '<filter id="f"><feImage/></filter><rect');
+  fs.writeFileSync(file, svg);
+  assert.throws(() => checkPublicSite({ siteRoot }), /disallowed SVG element: feImage/);
+});
+
+test('only an XML declaration may come before an icon', t => {
+  const siteRoot = siteFixture(t);
+  const file = path.join(siteRoot, 'assets/images/product-icons/pages.svg');
+  fs.writeFileSync(file, '<?xml-stylesheet href="a.css"?>' + fs.readFileSync(file, 'utf8'));
+  assert.throws(() => checkPublicSite({ siteRoot }), /not a complete SVG document/);
+});
+
+test('product pictures must be real PNG files of the recorded size', t => {
+  const siteRoot = siteFixture(t);
+  const file = path.join(siteRoot, 'assets/images/windows/pages.png');
+  fs.writeFileSync(file, '<script>alert(1)</script>');
+  assert.throws(() => checkPublicSite({ siteRoot }), /1440 by 920 PNG product picture/);
+  fs.writeFileSync(file, pngOfSize(800, 600));
+  assert.throws(() => checkPublicSite({ siteRoot }), /1440 by 920 PNG product picture/);
+});
+
+test('unlisted PNG files are rejected', t => {
+  const siteRoot = siteFixture(t);
+  fs.writeFileSync(path.join(siteRoot, 'assets/images/windows/extra.png'), pngOfSize(1440, 920));
+  assert.throws(() => checkPublicSite({ siteRoot }), /outside the approved customer-help allowlist/);
+});
+
+test('side-list icons may be decorative only inside a link that names the product', t => {
+  const siteRoot = siteFixture(t);
+  const page = path.join(siteRoot, 'products/pages.html');
+  const html = fs.readFileSync(page, 'utf8');
+  const icon = '<img class="side-icon" src="/assets/images/product-icons/pages.svg" alt="">';
+  fs.writeFileSync(page, html.replace('<body>', '<body><a class="side-link c-pages" href="/products/pages.html">' + icon + 'Pages</a>'));
+  assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
+  fs.writeFileSync(page, html.replace('<body>', '<body>' + icon));
+  assert.throws(() => checkPublicSite({ siteRoot }), /meaningful alternative text/);
+});
+
+test('only the home page may have a second search field, and no other kind of field', t => {
+  const siteRoot = siteFixture(t);
+  const add = (name, field) => {
+    const file = path.join(siteRoot, name);
+    const html = fs.readFileSync(file, 'utf8');
+    fs.writeFileSync(file, html.replace('</body>', field + '</body>'));
+    return () => fs.writeFileSync(file, html);
+  };
+  const undoHome = add('index.html', '<input id="home-search" type="search">');
+  assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
+  undoHome();
+  const undoText = add('index.html', '<input id="home-search" type="text">');
+  assert.throws(() => checkPublicSite({ siteRoot }), /approved read-only Help search field/);
+  undoText();
+  add('products/pages.html', '<input id="home-search" type="search">');
+  assert.throws(() => checkPublicSite({ siteRoot }), /approved read-only Help search field/);
 });

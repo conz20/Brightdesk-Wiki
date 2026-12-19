@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { readWithIncludes } from './read-layout.mjs';
 
 const css = fs.readFileSync(new URL('../docs/assets/css/site.css', import.meta.url), 'utf8');
 
@@ -35,7 +36,7 @@ test('keyboard focus indicator is visible against both page and content surfaces
 });
 
 
-const layout = fs.readFileSync(new URL('../docs/_layouts/default.html', import.meta.url), 'utf8');
+const layout = readWithIncludes('_layouts/default.html');
 
 test('help layout exposes navigation, skip link and social metadata', () => {
   assert.match(layout, /<html lang="en-AU">/);
@@ -44,7 +45,7 @@ test('help layout exposes navigation, skip link and social metadata', () => {
   assert.match(layout, /<main id="main" class="main-content/);
   assert.ok(layout.includes("main-content-home"), 'Homepage layout must apply its dedicated width and content styling');
   assert.ok(layout.includes("Brightdesk Help Centre | Brightdesk Suite Guides"), "Homepage browser and social title must describe the Help centre");
-  assert.match(layout, /<div class="help-search" role="search" aria-labelledby="help-search-label">/);
+  assert.match(layout, /<div class="help-search" role="search" aria-labelledby="\{\{ field \}\}-label">/);
   assert.doesNotMatch(layout, /<section class="help-search"/);
   assert.ok(layout.includes('rel="canonical" href="{{ page.url | absolute_url }}"'));
   assert.ok(layout.includes('property="og:title"'));
@@ -120,20 +121,20 @@ test('body, secondary and link text maintain readable contrast', () => {
   }
 });
 
-const technicalLayout = fs.readFileSync(new URL('../docs/_layouts/technical.html', import.meta.url), 'utf8');
+const technicalLayout = readWithIncludes('_layouts/technical.html');
 
 test('technical reference layout provides the same keyboard and screen-reader essentials', () => {
   assert.match(technicalLayout, /<html lang="en-AU">/);
   assert.ok(technicalLayout.includes('<a class="skip-link" href="#main">Skip to content</a>'));
   assert.match(technicalLayout, /<nav class="site-nav" aria-label="Main navigation">/);
   assert.match(technicalLayout, /<main id="main" class="technical-layout">/);
-  assert.match(technicalLayout, /<aside class="technical-sidebar" aria-label="Technical documentation sections">/);
-  assert.match(technicalLayout, /<nav aria-label="Technical reference navigation">/);
-  assert.match(technicalLayout, /<div class="help-search" role="search" aria-labelledby="help-search-label">/);
+  assert.match(technicalLayout, /<summary>Products and topics</);
+  assert.match(technicalLayout, /<nav aria-label="Products and topics">/);
+  assert.match(technicalLayout, /<div class="help-search" role="search" aria-labelledby="\{\{ field \}\}-label">/);
   assert.doesNotMatch(technicalLayout, /<section class="help-search"/);
-  assert.match(technicalLayout, /aria-controls="help-search-results"/);
+  assert.match(technicalLayout, /aria-controls="\{\{ field \}\}-results"/);
   assert.match(technicalLayout, /role="status" aria-live="polite"/);
-  assert.match(technicalLayout, /aria-label="Matching technical references"/);
+  assert.match(technicalLayout, /aria-label="Matching help pages"/);
   assert.ok(technicalLayout.includes('rel="canonical" href="{{ page.url | absolute_url }}"'));
   assert.ok(technicalLayout.includes('property="og:title"'));
   assert.ok(technicalLayout.includes('property="og:description"'));
@@ -146,15 +147,15 @@ test('technical reference layout provides the same keyboard and screen-reader es
 });
 
 
-const homepage = fs.readFileSync(new URL('../docs/index.md', import.meta.url), 'utf8');
+const homepage = readWithIncludes('index.md');
 
 test('homepage exposes one primary heading and named section landmarks', () => {
   assert.match(homepage, /<header class="home-hero" aria-labelledby="home-title">/);
   assert.equal(homepage.split('<h1').length - 1, 1, 'The homepage must have one primary heading');
   assert.match(homepage, /<section class="home-directory" aria-labelledby="directory-title">/);
   assert.match(homepage, /<section class="home-guides" aria-labelledby="guides-title">/);
-  assert.match(homepage, /<section class="home-reassurance" aria-labelledby="reassurance-title">/);
-  assert.ok(homepage.includes('<h2 id="reassurance-title">Clear help. No extra hurdles.</h2>'));
+  assert.ok(homepage.includes('href="simple/index.html"'), 'The homepage must lead beginners to the simple guides');
+  assert.ok(layout.includes('Brightdesk Help is free to read, with no account.'));
 });
 
 test('homepage description is long enough to explain the Help site in search results', () => {
@@ -171,6 +172,6 @@ test('directory landing pages use page headers and non-article wrappers', () => 
   const technicalIndex = fs.readFileSync(new URL('../docs/technical/index.md', import.meta.url), 'utf8');
   assert.match(everydayIndex, /<header class="portal-hero" aria-labelledby="everyday-title">/);
   assert.match(technicalIndex, /<header class="technical-hero" aria-labelledby="technical-title">/);
-  assert.ok(layout.includes('portal_page_paths = "/index.html|/everyday/index.html"'));
+  assert.ok(layout.includes('portal_page_paths = "/index.html|/everyday/index.html|/simple/index.html|/examples/index.html"'));
   assert.ok(technicalLayout.includes("page.url == '/technical/index.html'"));
 });

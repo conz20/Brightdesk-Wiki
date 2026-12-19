@@ -1,6 +1,6 @@
 # Brightdesk product icon set
 
-This folder contains the original Brightdesk product icon pack. Each icon is a separate, self-contained SVG with a consistent 128 × 128 view box, distinctive product imagery and an accessible title and description.
+This folder contains the current Brightdesk product icons, copied exactly from `assets/product-icons/` in Brightdesk-Assets on 20 December 2026. Change them there first. Each icon is a separate, self-contained SVG with a 256 × 256 view box and an accessible title and description.
 
 ## Visual index
 
@@ -13,18 +13,18 @@ The visible product names provide each icon's label, so the preview images use e
 
 ## Included icons
 
-| File | Product | Visual concept |
-| --- | --- | --- |
-| `pages.svg` | Pages | Formal document page, heading and paragraphs |
-| `sheets.svg` | Sheets | Spreadsheet grid, highlighted cell and chart |
-| `decks.svg` | Decks | Presentation slide, chart and play marker |
-| `notes.svg` | Notes | Sticky note and pencil |
-| `database.svg` | Database | Structured record cylinder with stacked layers |
-| `forms.svg` | Forms | Clipboard, question heading and response choices |
-| `lists.svg` | Lists | Checklist with completed and open items |
-| `planner.svg` | Planner | Calendar board with grouped task cards |
-| `to-do.svg` | To Do | Daily task list with completed and remaining work |
-| `workspace.svg` | Workspace | Desktop workspace with navigation and content blocks |
+| File | Product |
+| --- | --- |
+| `pages.svg` | Pages |
+| `sheets.svg` | Sheets |
+| `decks.svg` | Decks |
+| `notes.svg` | Notes |
+| `database.svg` | Database |
+| `forms.svg` | Forms |
+| `lists.svg` | Lists |
+| `planner.svg` | Planner |
+| `to-do.svg` | To Do |
+| `workspace.svg` | Workspace |
 
 ## Use and accessibility
 
@@ -32,7 +32,7 @@ The visible product names provide each icon's label, so the preview images use e
 - When the nearby text already names the product, use empty alternative text (`alt=""`) so assistive technology does not announce the same name twice.
 - When the icon is used without a visible text label, provide meaningful alternative text such as `Brightdesk Pages`.
 - Keep the SVG's `title` and `desc` elements when adapting an icon.
-- Preserve the 128 × 128 view box, clear silhouette and readable contrast at small sizes.
+- Preserve the 256 × 256 view box, clear silhouette and readable contrast at small sizes.
 - Do not recolour or combine icons in ways that confuse the product distinctions.
 
 ## Publication status

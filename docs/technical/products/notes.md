@@ -5,10 +5,9 @@ description: Note content elements, local data and export formats in Brightdesk 
 permalink: /technical/products/notes.html
 ---
 
-# Notes technical reference
-
 <img class="technical-product-icon" src="../../assets/images/product-icons/notes.svg" alt="Brightdesk Notes application icon" width="80" height="80" loading="lazy">
 
+# Notes technical reference
 
 Notes is a lightweight workspace for capturing text, ideas and reminders.
 

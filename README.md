@@ -7,13 +7,11 @@ Source repository for the separate Brightdesk customer Help website.
 
 ## Website address
 
-### New design: [open the new website](https://design-professional-help.brightdesk-help.pages.dev/)
-
-### Live now: [brightdesk-help.pages.dev](https://brightdesk-help.pages.dev/)
+### [brightdesk-help.pages.dev](https://brightdesk-help.pages.dev/)
 
 [![Website checks](https://github.com/conz20/Brightdesk-Wiki/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/conz20/Brightdesk-Wiki/actions/workflows/quality.yml?query=branch%3Amain)
 
-The new design is a test copy until it is approved. It then appears at the live address, which never changes and is the one to give customers. Both are hosted free on Cloudflare Pages, so no paid domain, subscription or DNS change is needed.
+This is the permanent address, and the one to give customers. It stays the same when the design changes. It is hosted free on Cloudflare Pages, so no paid domain, subscription or DNS change is needed.
 
 ### How it stays up to date
 
@@ -50,27 +48,37 @@ The Brightdesk Help website may reflow so its pages remain readable in a narrow 
 
 ## Help structure
 
-The website provides two connected but separate reading areas:
+Every page has the same ways to get around.
 
-- **Everyday Help:** simple, plain-English, task-first instructions for customers.
-- **Technical Documentation:** deeper product, file-format, system and privacy references.
+**The bar across the top:**
 
-Each area has its own navigation and local-only search. Visitors can move between the two areas without needing an account.
+- Home
+- Simple guides
+- Install and update
+- Languages and spelling
+- Fix a problem
+- Technical reference
+
+**The side column:** a search bar, an **All documentation** button that goes back to the home page, then all ten products, grouped by the kind of work they do. Each one opens out to show its own help pages. Longer pages also have an **On this page** list on wide screens.
+
+One search covers every page. It runs in the visitor's browser, and no account is needed.
 
 ## Current status
 
-- **New design:** being checked in [pull request 21](https://github.com/conz20/Brightdesk-Wiki/pull/21). It has a home page that leads with all ten products, simple guides in everyday words, a bar across the top and one list down the side. It goes live only when the owner approves it.
+- **Design:** white pages, or dark ones when the visitor's computer is set to dark, with a deep green-grey band and teal links. Each product keeps its own colour.
+- **Simple guides:** tried in the products running from source on Linux. Windows, macOS and installed copies are still to be tested.
 - **Full guides:** marked **Needs review**. Some name buttons that have since changed and need rewriting.
+- **Product pictures:** real, but taken from source on Linux. They are not verified screenshots of installed copies.
 
 ## Help guide structure
 
-Each product guide covers an overview, getting started, workflows, troubleshooting and a link to its technical reference. Shared guides cover installing and updating, languages and spelling, and troubleshooting. Decks also has a focused slide-show guide.
+Each product has a very short simple guide, worked examples with pictures, a full guide and a technical reference. Full guides cover an overview, getting started, workflows and troubleshooting. Shared guides cover installing and updating, languages and spelling, and fixing problems. Decks also has a focused slide-show guide.
 
-Everyday Help and Technical Documentation have separate searches, and both run in the visitor's browser. New pages must pass the build and privacy checks before publication.
+New pages must pass the build and privacy checks before publication.
 
 ## Design and content
 
-Brightdesk Help must have an original, professional Brightdesk identity and a consistent visual system across the homepage, Everyday Help, Technical Documentation, search, navigation and article templates. Craft Wiki is an information-architecture reference only. Microsoft Fluent principles may inform clarity and accessibility. Do not copy either brand's logos, code, wording, assets or page designs.
+Brightdesk Help must have an original, professional Brightdesk identity and a consistent visual system across the home page, guides, technical reference, search, navigation and article templates. Craft Wiki is an information-architecture reference only. Microsoft Fluent principles may inform clarity and accessibility. Do not copy either brand's logos, code, wording, assets or page designs.
 
 Workflow illustrations are explanatory diagrams, not screenshots of running Brightdesk software. Genuine screenshots must be captured from current Windows, macOS and Linux desktop builds where those platforms are claimed, with product version, operating system and commit/build evidence recorded. Do not mark an untested workflow as verified.
 
@@ -88,7 +96,7 @@ Cloudflare Pages Free is the approved hosting route. Use the permanent address a
 
 ## Publication checklist
 
-- [ ] Complete and approve the professional visual redesign across all public pages and shared components.
+- [x] Complete and approve the professional visual redesign across all public pages and shared components.
 - [ ] Review every public route on wide desktop and standard laptop screens; confirm narrow browser layouts remain readable as a website.
 - [ ] Capture genuine screenshots from current running desktop builds of the Suite and all ten products, with evidence recorded.
 - [ ] Verify every documented workflow on each desktop operating system it claims to support: Windows, macOS and Linux.

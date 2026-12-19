@@ -1,0 +1,17 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{ '/index.html' | relative_url }}" aria-label="Brightdesk Help home">
+      <img class="brand-mark" src="{{ '/favicon.svg' | relative_url }}" alt="" width="36" height="36">
+      <span>Brightdesk <span class="brand-light">Help</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="{{ '/index.html' | relative_url }}"{% if page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/simple/index.html' | relative_url }}"{% if page.url contains '/simple/' %} aria-current="true"{% endif %}>Simple guides</a>
+      <a href="{{ '/everyday/install-update.html' | relative_url }}"{% if page.url == '/everyday/install-update.html' %} aria-current="page"{% endif %}>Install and update</a>
+      <a href="{{ '/everyday/languages-and-spelling.html' | relative_url }}"{% if page.url == '/everyday/languages-and-spelling.html' %} aria-current="page"{% endif %}>Languages and spelling</a>
+      <a href="{{ '/everyday/troubleshooting.html' | relative_url }}"{% if page.url == '/everyday/troubleshooting.html' %} aria-current="page"{% endif %}>Fix a problem</a>
+      <a href="{{ '/technical/index.html' | relative_url }}"{% if page.url contains '/technical/' %} aria-current="true"{% endif %}>Technical reference</a>
+    </nav>
+  </div>
+</header>

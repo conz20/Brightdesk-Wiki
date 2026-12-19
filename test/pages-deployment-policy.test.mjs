@@ -83,11 +83,11 @@ test('customer Help address is the approved free Pages hostname and custom DNS i
 });
 
 test('only the audited read-only customer output is configured for publishing', () => {
-  assert.match(cloudflareGuide, /31 approved HTML pages/);
-  assert.match(cloudflareGuide, /56 files total/);
+  assert.match(cloudflareGuide, /54 approved HTML pages/);
+  assert.match(cloudflareGuide, /152 files total/);
   assert.match(cloudflareGuide, /Everyday Help homepage/);
   assert.match(cloudflareGuide, /Technical Documentation homepage/);
-  assert.match(cloudflareGuide, /24 local assets/);
+  assert.match(cloudflareGuide, /97 local assets/);
   assert.match(cloudflareGuide, /local-only browser search/i);
   assert.match(cloudflareGuide, /internal.*must remain private|maintainer.*private/i);
   assert.match(cloudflareGuide, /No customer login.*comments.*uploads|no customer login.*upload/i);

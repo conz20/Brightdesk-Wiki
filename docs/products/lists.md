@@ -6,25 +6,13 @@ status: Needs review
 permalink: /products/lists.html
 ---
 
-# Brightdesk Lists
-
 ![Brightdesk Lists product icon](../assets/images/product-icons/lists.svg){: .product-guide-icon }
 
-<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
-  <img src="../assets/images/workflows/guide-lists.svg" alt="Three-step workflow: create a list, add items and columns, then search, filter or sort." class="product-workflow-diagram">
-</div>
-
-*Illustrative workflow, not a screenshot of the Brightdesk interface.*
-
+# Brightdesk Lists
 
 ## Overview
 
 Use Lists to organise projects, stock, contacts or other information as structured records.
-
-<nav class="guide-contents" aria-label="Sections in this guide">
-  <a href="#overview">Overview</a> · <a href="#getting-started">Getting started</a> · <a href="#workflows">Workflows</a> · <a href="#troubleshooting-and-common-questions">Troubleshooting</a>
-</nav>
-
 
 ## Getting started
 
@@ -38,6 +26,12 @@ Use Lists to organise projects, stock, contacts or other information as structur
 A new list starts with the columns **Title**, **Status**, **Priority**, **Due date** and **Notes**.
 
 ## Workflows
+
+<div class="workflow-diagram-scroll" role="region" tabindex="0" aria-label="Scrollable three-step workflow diagram">
+  <img src="../assets/images/workflows/guide-lists.svg" alt="Three-step workflow: create a list, add items and columns, then search, filter or sort." class="product-workflow-diagram">
+</div>
+
+*Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
 ### Add or edit a record
 

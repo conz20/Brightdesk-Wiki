@@ -5,10 +5,9 @@ description: Database field types, record operations, search, sorting and CSV ex
 permalink: /technical/products/database.html
 ---
 
-# Database technical reference
-
 <img class="technical-product-icon" src="../../assets/images/product-icons/database.svg" alt="Brightdesk Database application icon" width="80" height="80" loading="lazy">
 
+# Database technical reference
 
 Database is Brightdesk's local structured-data workspace for tables, fields and records.
 
