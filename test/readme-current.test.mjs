@@ -24,3 +24,14 @@ test('the README names the ten products that have guides and the pinned tool ver
   assert.ok(readme.includes('**' + read('.node-version').trim() + ' LTS**'));
   assert.ok(readme.includes('**' + read('.ruby-version').trim() + ' stable**'));
 });
+
+test('the README lists the same sections as the bar across the top', () => {
+  const bar = read('docs/_includes/top.html').match(/<nav class="site-nav"[\s\S]*?<\/nav>/)[0];
+  const sections = [...bar.matchAll(/>([^<>{}]+)<\/a>/g)].map(match => match[1].trim());
+  assert.equal(sections.length, 6);
+  for (const section of sections) assert.ok(readme.includes('\n- ' + section + '\n'), 'README must list ' + section);
+});
+
+test('the README does not send people to a test copy once this design is live', () => {
+  assert.doesNotMatch(readme, /design-professional-help/);
+});
