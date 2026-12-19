@@ -72,7 +72,7 @@ function siteFixture(t) {
     );
     fs.writeFileSync(path.join(rootDir, 'products', product + '.html'), productHtml);
     fs.writeFileSync(path.join(rootDir, 'assets/images/product-icons', product + '.svg'), icon);
-    fs.writeFileSync(path.join(rootDir, 'assets/images/windows', product + '.png'), pngOfSize(1440, 920));
+    for (const mode of ['', '-dark']) fs.writeFileSync(path.join(rootDir, 'assets/images/windows', product + mode + '.png'), pngOfSize(1440, 920));
     fs.writeFileSync(path.join(rootDir, 'assets/images/workflows/guide-' + product + '.svg'), workflow);
   }
   t.after(() => fs.rmSync(rootDir, { recursive: true, force: true }));
@@ -100,7 +100,7 @@ test('structured data is restricted to the approved first-party Brightdesk Help 
 test('a complete static customer site passes the public-output gate', t => {
   const siteRoot = siteFixture(t);
   const result = checkPublicSite({ siteRoot });
-  assert.equal(result.files, 78);
+  assert.equal(result.files, 88);
   assert.equal(result.htmlPages, 43);
 });
 

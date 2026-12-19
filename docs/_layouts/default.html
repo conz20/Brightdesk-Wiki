@@ -62,7 +62,7 @@
           {% include tabs.html slug=product now="full" %}
           {% include contents.html html=content limit=4 %}
           <figure>
-            <img class="window-picture" src="../assets/images/windows/{{ product }}.png" alt="{{ page.title | escape }} with sample content" width="1440" height="920" loading="lazy">
+            <picture><source srcset="../assets/images/windows/{{ product }}-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="../assets/images/windows/{{ product }}.png" alt="{{ page.title | escape }} with sample content" width="1440" height="920" loading="lazy"></picture>
             <figcaption>{{ page.title | escape }} with sample content, shown on Linux.</figcaption>
           </figure>
           <p class="guide-status">Guide status: {{ page.status | escape }}. Some steps may not match the current version yet. The <a href="../simple/{{ product }}.html">simple guide</a> was checked more recently.</p>

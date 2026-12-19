@@ -128,8 +128,8 @@ test('technical reference layout provides the same keyboard and screen-reader es
   assert.ok(technicalLayout.includes('<a class="skip-link" href="#main">Skip to content</a>'));
   assert.match(technicalLayout, /<nav class="site-nav" aria-label="Main navigation">/);
   assert.match(technicalLayout, /<main id="main" class="technical-layout">/);
-  assert.match(technicalLayout, /<summary>All technical references<\/summary>/);
-  assert.match(technicalLayout, /<nav aria-label="Technical reference navigation">/);
+  assert.match(technicalLayout, /<summary>All products and topics<\/summary>/);
+  assert.match(technicalLayout, /<nav aria-label="Products and topics">/);
   assert.match(technicalLayout, /<div class="help-search" role="search" aria-labelledby="help-search-label">/);
   assert.doesNotMatch(technicalLayout, /<section class="help-search"/);
   assert.match(technicalLayout, /aria-controls="help-search-results"/);

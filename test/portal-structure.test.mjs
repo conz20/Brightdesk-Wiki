@@ -32,17 +32,26 @@ test('the bar across the top has Home and the five help sections on every page',
   }
 });
 
-test('the side lists reach every product, and the technical list reaches every reference', () => {
-  const side = routes(read('docs/_includes/side.html'));
-  for (const product of products) assert.ok(side.includes('/products/' + product + '.html'), product);
-  for (const page of ['/everyday/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html']) assert.ok(side.includes(page), page);
-  const technical = routes(read('docs/_includes/technical-side.html')).filter(route => !route.startsWith('/assets/'));
-  assert.deepEqual([...new Set(technical)], technicalPages);
+test('one side list on every page reaches each product, its help pages and every reference', () => {
+  const side = read('docs/_includes/side.html');
+  const links = routes(side);
+  for (const product of products) {
+    for (const page of ['/products/', '/simple/', '/technical/products/']) assert.ok(links.includes(page + product + '.html'), page + product);
+    assert.ok(side.includes("{% if slug == '" + product + "' %} open"), product + ' must open its own section');
+  }
+  for (const page of ['/everyday/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html', ...technicalPages]) assert.ok(links.includes(page), page);
+  for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include side.html %}'), name);
 });
 
-test('every page ends with links to the products, help topics and references', () => {
+test('the section links in the side list exist in every product guide', () => {
+  for (const product of products) {
+    const guide = read('docs/products/' + product + '.md');
+    for (const heading of ['Getting started', 'Workflows', 'Troubleshooting and common questions']) assert.ok(guide.includes('\n## ' + heading + '\n'), product + ': ' + heading);
+  }
+});
+
+test('every page ends with links to the help topics and references', () => {
   const footer = routes(read('docs/_includes/footer.html'));
-  for (const product of products) assert.ok(footer.includes('/products/' + product + '.html'), product);
   for (const page of ['/simple/index.html', '/everyday/index.html', '/everyday/troubleshooting.html', '/technical/index.html']) assert.ok(footer.includes(page), page);
   for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include footer.html %}'), name);
 });

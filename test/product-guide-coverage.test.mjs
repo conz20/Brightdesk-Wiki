@@ -93,8 +93,10 @@ test('product pictures match the recorded originals', () => {
   const record = fs.readFileSync(path.join(root, 'docs', 'development', 'guide-evidence-register.md'), 'utf8');
   for (const product of expected.keys()) {
     const name = product.replace(/\.md$/, '');
-    const picture = fs.readFileSync(path.join(root, 'docs', 'assets', 'images', 'windows', name + '.png'));
-    assert.ok(record.includes(createHash('sha256').update(picture).digest('hex')), name + ' picture must match its evidence record');
+    for (const mode of ['', '-dark']) {
+      const picture = fs.readFileSync(path.join(root, 'docs', 'assets', 'images', 'windows', name + mode + '.png'));
+      assert.ok(record.includes(createHash('sha256').update(picture).digest('hex')), name + mode + ' picture must match its evidence record');
+    }
   }
 });
 
@@ -123,4 +125,3 @@ test('every product workflow diagram is placed in a keyboard-scrollable region',
     assert.match(source, /class="product-workflow-diagram"/);
   }
 });
-

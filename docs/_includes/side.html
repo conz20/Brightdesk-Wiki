@@ -1,24 +1,149 @@
 <details class="side">
   <summary>All products and topics</summary>
   <nav aria-label="Products and topics">
-    <h2>Product guides</h2>
+    <h2>Products</h2>
     <ul>
-      <li><a class="side-link c-pages" href="{{ '/products/pages.html' | relative_url }}"{% if page.url == '/products/pages.html' or page.url == '/simple/pages.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/pages.svg' | relative_url }}" alt="" width="26" height="26">Pages</a></li>
-      <li><a class="side-link c-sheets" href="{{ '/products/sheets.html' | relative_url }}"{% if page.url == '/products/sheets.html' or page.url == '/simple/sheets.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/sheets.svg' | relative_url }}" alt="" width="26" height="26">Sheets</a></li>
-      <li><a class="side-link c-decks" href="{{ '/products/decks.html' | relative_url }}"{% if page.url == '/products/decks.html' or page.url == '/simple/decks.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/decks.svg' | relative_url }}" alt="" width="26" height="26">Decks</a></li>
-      <li><a class="side-link c-notes" href="{{ '/products/notes.html' | relative_url }}"{% if page.url == '/products/notes.html' or page.url == '/simple/notes.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/notes.svg' | relative_url }}" alt="" width="26" height="26">Notes</a></li>
-      <li><a class="side-link c-database" href="{{ '/products/database.html' | relative_url }}"{% if page.url == '/products/database.html' or page.url == '/simple/database.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/database.svg' | relative_url }}" alt="" width="26" height="26">Database</a></li>
-      <li><a class="side-link c-forms" href="{{ '/products/forms.html' | relative_url }}"{% if page.url == '/products/forms.html' or page.url == '/simple/forms.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/forms.svg' | relative_url }}" alt="" width="26" height="26">Forms</a></li>
-      <li><a class="side-link c-lists" href="{{ '/products/lists.html' | relative_url }}"{% if page.url == '/products/lists.html' or page.url == '/simple/lists.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/lists.svg' | relative_url }}" alt="" width="26" height="26">Lists</a></li>
-      <li><a class="side-link c-planner" href="{{ '/products/planner.html' | relative_url }}"{% if page.url == '/products/planner.html' or page.url == '/simple/planner.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/planner.svg' | relative_url }}" alt="" width="26" height="26">Planner</a></li>
-      <li><a class="side-link c-to-do" href="{{ '/products/to-do.html' | relative_url }}"{% if page.url == '/products/to-do.html' or page.url == '/simple/to-do.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/to-do.svg' | relative_url }}" alt="" width="26" height="26">To Do</a></li>
-      <li><a class="side-link c-workspace" href="{{ '/products/workspace.html' | relative_url }}"{% if page.url == '/products/workspace.html' or page.url == '/simple/workspace.html' %} aria-current="page"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/workspace.svg' | relative_url }}" alt="" width="26" height="26">Workspace</a></li>
+      <li class="side-product c-pages">
+        <a class="side-link" href="{{ '/products/pages.html' | relative_url }}"{% if slug == 'pages' %} aria-current="{% if page.url == '/products/pages.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/pages.svg' | relative_url }}" alt="" width="28" height="28">Pages</a>
+        <details name="side-products"{% if slug == 'pages' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Pages help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/pages.html' | relative_url }}"{% if page.url == '/simple/pages.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/pages.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/pages.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/pages.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/pages.html' | relative_url }}"{% if page.url == '/technical/products/pages.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-sheets">
+        <a class="side-link" href="{{ '/products/sheets.html' | relative_url }}"{% if slug == 'sheets' %} aria-current="{% if page.url == '/products/sheets.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/sheets.svg' | relative_url }}" alt="" width="28" height="28">Sheets</a>
+        <details name="side-products"{% if slug == 'sheets' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Sheets help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/sheets.html' | relative_url }}"{% if page.url == '/simple/sheets.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/sheets.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/sheets.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/sheets.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/sheets.html' | relative_url }}"{% if page.url == '/technical/products/sheets.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-decks">
+        <a class="side-link" href="{{ '/products/decks.html' | relative_url }}"{% if slug == 'decks' %} aria-current="{% if page.url == '/products/decks.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/decks.svg' | relative_url }}" alt="" width="28" height="28">Decks</a>
+        <details name="side-products"{% if slug == 'decks' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Decks help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/decks.html' | relative_url }}"{% if page.url == '/simple/decks.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/decks.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/decks.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/decks.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/decks.html' | relative_url }}"{% if page.url == '/technical/products/decks.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-notes">
+        <a class="side-link" href="{{ '/products/notes.html' | relative_url }}"{% if slug == 'notes' %} aria-current="{% if page.url == '/products/notes.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/notes.svg' | relative_url }}" alt="" width="28" height="28">Notes</a>
+        <details name="side-products"{% if slug == 'notes' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Notes help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/notes.html' | relative_url }}"{% if page.url == '/simple/notes.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/notes.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/notes.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/notes.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/notes.html' | relative_url }}"{% if page.url == '/technical/products/notes.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-database">
+        <a class="side-link" href="{{ '/products/database.html' | relative_url }}"{% if slug == 'database' %} aria-current="{% if page.url == '/products/database.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/database.svg' | relative_url }}" alt="" width="28" height="28">Database</a>
+        <details name="side-products"{% if slug == 'database' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Database help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/database.html' | relative_url }}"{% if page.url == '/simple/database.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/database.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/database.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/database.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/database.html' | relative_url }}"{% if page.url == '/technical/products/database.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-forms">
+        <a class="side-link" href="{{ '/products/forms.html' | relative_url }}"{% if slug == 'forms' %} aria-current="{% if page.url == '/products/forms.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/forms.svg' | relative_url }}" alt="" width="28" height="28">Forms</a>
+        <details name="side-products"{% if slug == 'forms' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Forms help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/forms.html' | relative_url }}"{% if page.url == '/simple/forms.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/forms.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/forms.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/forms.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/forms.html' | relative_url }}"{% if page.url == '/technical/products/forms.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-lists">
+        <a class="side-link" href="{{ '/products/lists.html' | relative_url }}"{% if slug == 'lists' %} aria-current="{% if page.url == '/products/lists.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/lists.svg' | relative_url }}" alt="" width="28" height="28">Lists</a>
+        <details name="side-products"{% if slug == 'lists' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Lists help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/lists.html' | relative_url }}"{% if page.url == '/simple/lists.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/lists.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/lists.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/lists.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/lists.html' | relative_url }}"{% if page.url == '/technical/products/lists.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-planner">
+        <a class="side-link" href="{{ '/products/planner.html' | relative_url }}"{% if slug == 'planner' %} aria-current="{% if page.url == '/products/planner.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/planner.svg' | relative_url }}" alt="" width="28" height="28">Planner</a>
+        <details name="side-products"{% if slug == 'planner' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Planner help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/planner.html' | relative_url }}"{% if page.url == '/simple/planner.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/planner.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/planner.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/planner.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/planner.html' | relative_url }}"{% if page.url == '/technical/products/planner.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-to-do">
+        <a class="side-link" href="{{ '/products/to-do.html' | relative_url }}"{% if slug == 'to-do' %} aria-current="{% if page.url == '/products/to-do.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/to-do.svg' | relative_url }}" alt="" width="28" height="28">To Do</a>
+        <details name="side-products"{% if slug == 'to-do' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show To Do help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/to-do.html' | relative_url }}"{% if page.url == '/simple/to-do.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/to-do.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/to-do.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/to-do.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/to-do.html' | relative_url }}"{% if page.url == '/technical/products/to-do.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="side-product c-workspace">
+        <a class="side-link" href="{{ '/products/workspace.html' | relative_url }}"{% if slug == 'workspace' %} aria-current="{% if page.url == '/products/workspace.html' %}page{% else %}true{% endif %}"{% endif %}><img class="side-icon" src="{{ '/assets/images/product-icons/workspace.svg' | relative_url }}" alt="" width="28" height="28">Workspace</a>
+        <details name="side-products"{% if slug == 'workspace' %} open{% endif %}>
+          <summary><span class="visually-hidden">Show Workspace help pages</span></summary>
+          <ul>
+            <li><a href="{{ '/simple/workspace.html' | relative_url }}"{% if page.url == '/simple/workspace.html' %} aria-current="page"{% endif %}>Simple guide</a></li>
+            <li><a href="{{ '/products/workspace.html' | relative_url }}#getting-started">Getting started</a></li>
+            <li><a href="{{ '/products/workspace.html' | relative_url }}#workflows">Step-by-step tasks</a></li>
+            <li><a href="{{ '/products/workspace.html' | relative_url }}#troubleshooting-and-common-questions">Fix a problem</a></li>
+            <li><a href="{{ '/technical/products/workspace.html' | relative_url }}"{% if page.url == '/technical/products/workspace.html' %} aria-current="page"{% endif %}>Technical reference</a></li>
+          </ul>
+        </details>
+      </li>
     </ul>
-    <h2>More</h2>
+    <h2>Guides</h2>
     <ul>
       <li><a href="{{ '/everyday/index.html' | relative_url }}"{% if page.url == '/everyday/index.html' %} aria-current="page"{% endif %}>All guides</a></li>
       <li><a href="{{ '/customer-start-here.html' | relative_url }}"{% if page.url == '/customer-start-here.html' %} aria-current="page"{% endif %}>Start with the Suite</a></li>
       <li><a href="{{ '/products/decks-slide-shows.html' | relative_url }}"{% if page.url == '/products/decks-slide-shows.html' %} aria-current="page"{% endif %}>Present a slide show</a></li>
+    </ul>
+    <h2>Reference</h2>
+    <ul>
+      <li><a href="{{ '/technical/index.html' | relative_url }}"{% if page.url == '/technical/index.html' %} aria-current="page"{% endif %}>Overview</a></li>
+      <li><a href="{{ '/technical/system-overview.html' | relative_url }}"{% if page.url == '/technical/system-overview.html' %} aria-current="page"{% endif %}>How it fits together</a></li>
       <li><a href="{{ '/technical/file-formats.html' | relative_url }}"{% if page.url == '/technical/file-formats.html' %} aria-current="page"{% endif %}>File formats</a></li>
       <li><a href="{{ '/technical/data-and-privacy.html' | relative_url }}"{% if page.url == '/technical/data-and-privacy.html' %} aria-current="page"{% endif %}>Data and privacy</a></li>
     </ul>

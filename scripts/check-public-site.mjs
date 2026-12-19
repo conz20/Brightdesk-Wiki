@@ -27,7 +27,7 @@ const PRODUCT_LABELS = new Map([
 ]);
 const PRODUCT_ICON_FILES = PRODUCTS.map(product => 'assets/images/product-icons/' + product + '.svg');
 const PRODUCT_WORKFLOW_FILES = PRODUCTS.map(product => 'assets/images/workflows/guide-' + product + '.svg');
-const PRODUCT_WINDOW_FILES = PRODUCTS.map(product => 'assets/images/windows/' + product + '.png');
+const PRODUCT_WINDOW_FILES = PRODUCTS.flatMap(product => ['', '-dark'].map(mode => 'assets/images/windows/' + product + mode + '.png'));
 const BRAND_IMAGE_FILES = ['favicon.svg', 'assets/images/brightdesk-help-social.svg'];
 const APPROVED_SVG_FILES = [...PRODUCT_ICON_FILES, ...PRODUCT_WORKFLOW_FILES, ...BRAND_IMAGE_FILES];
 const REQUIRED_FILES = ['index.html','404.html','everyday/index.html','customer-start-here.html','assets/css/site.css','assets/js/search.js','_headers', ...BRAND_IMAGE_FILES, ...SHARED_HELP_PAGES]
@@ -350,7 +350,8 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
       const className = imageAttribute(imageTag, 'class') || '';
       const isProductIcon = /^(?:\.\.\/){0,2}assets\/images\/product-icons\/[a-z-]+\.svg$/i.test(source);
       const isApprovedBrandMark = isBrandMark(imageTag);
-      const isHomeWindow = file === 'index.html' && className === 'window-picture' && source === 'assets/images/windows/pages.png';
+      const isHomeWindow = file === 'index.html' && className === 'window-picture' &&
+        PRODUCTS.some(product => source === 'assets/images/windows/' + product + '.png');
       return !isProductIcon && !isApprovedBrandMark && !isSideIcon(imageTag) && !isHomeWindow;
     })) {
       fail(file + ' contains an image outside the approved local Brightdesk brand and product-icon library');
