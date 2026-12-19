@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Planner examples
-description: 4 worked examples for Brightdesk Planner, with a picture of each important step.
+description: 9 worked examples for Brightdesk Planner, with a picture of each important step.
 permalink: /examples/planner.html
 ---
 
@@ -62,5 +62,61 @@ Good for spotting a week with too much in it.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Each task on the day it is due.</p>
+
+## See your plan as a table
+
+Grid view is easier to read when you have a lot of tasks.
+
+<ol>
+  <li><p>Choose <strong>Grid</strong> above the board.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-5-1.png"><img src="../assets/images/examples/planner-5-1.png" alt="The tasks of a plan in a table in Planner" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Every task on its own line, with its bucket, date and person.</p>
+
+## See how long things take
+
+A timeline shows jobs side by side, so you can see what overlaps.
+
+<ol>
+  <li><p>Choose <strong>Board</strong> and click a task. Pick a <strong>Start</strong> date as well as a <strong>Due</strong> date.</p></li>
+  <li><p>Choose <strong>Timeline</strong>, then <strong>Months</strong> to see more at once.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-6-1.png"><img src="../assets/images/examples/planner-6-1.png" alt="The Timeline view in Planner, with a bar for each task" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Each task is a bar across the days it takes.</p>
+
+## Show only the urgent tasks
+
+Hide the rest while you get the important things done.
+
+<ol>
+  <li><p>Choose <strong>Board</strong>. Under <strong>All priorities</strong>, choose <strong>High</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-7-1.png"><img src="../assets/images/examples/planner-7-1.png" alt="A Planner board showing only the high priority tasks" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Only high priority tasks. Choose <strong>All priorities</strong> to see everything again.</p>
+
+## Finish a task
+
+A small click, and a good feeling.
+
+<ol>
+  <li><p>Click the circle beside a task.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-8-1.png"><img src="../assets/images/examples/planner-8-1.png" alt="A finished task on a Planner board" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The task is marked as done, and the charts count it.</p>
+
+## Find a task
+
+Search looks through the whole plan.
+
+<ol>
+  <li><p>Click <strong>Search tasks</strong> at the top and type a word, such as <strong>gazebos</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-9-1.png"><img src="../assets/images/examples/planner-9-1.png" alt="A search in Planner showing one matching task" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Only the tasks that match. Clear the box to see the rest.</p>
 
 Need more detail? [Open the full Planner guide](../products/planner.html), or [see examples for another product](index.html).

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Database examples
-description: 4 worked examples for Brightdesk Database, with a picture of each important step.
+description: 8 worked examples for Brightdesk Database, with a picture of each important step.
 permalink: /examples/database.html
 ---
 
@@ -63,5 +63,57 @@ A report sets out your records neatly for paper or PDF.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> A page with all your records. Choose <strong>File</strong>, then <strong>Print</strong> when you are ready.</p>
+
+## Find a record
+
+Faster than reading down a long table.
+
+<ol>
+  <li><p>Click your table in the list on the left.</p></li>
+  <li><p>Click <strong>Search records</strong> at the top and type part of a name, such as <strong>bas</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-5-1.png"><img src="../assets/images/examples/database-5-1.png" alt="A search in Database showing one matching record" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Only the records that match. Clear the box to see them all.</p>
+
+## Put records in order
+
+Sort by any field, such as name or date.
+
+<ol>
+  <li><p>Open the <strong>Home</strong> tab.</p></li>
+  <li><p>Under <strong>Sort by</strong>, choose a field, such as <strong>Plant</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-6-1.png"><img src="../assets/images/examples/database-6-1.png" alt="Records in Database sorted by plant name" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The same records in a new order.</p>
+
+## Ask a question with a query
+
+A query is a question you can keep and ask again.
+
+<ol>
+  <li><p>Open the <strong>Create</strong> tab and choose <strong>Query</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-7-1.png"><img src="../assets/images/examples/database-7-1.png" alt="A new query in Database, ready to choose fields" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Under <strong>Add a field</strong>, choose each field you want to see.</p></li>
+  <li><p>Choose <strong>Add a rule</strong> and say what you are looking for. Here it is <strong>Bed</strong> and <strong>2</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-7-2.png"><img src="../assets/images/examples/database-7-2.png" alt="A query in Database with three fields and a rule for bed 2" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Run</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-7-3.png"><img src="../assets/images/examples/database-7-3.png" alt="The answer to a query in Database: the two plants in bed 2" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The records that answer your question. The query stays in the list on the left.</p>
+
+## Keep two kinds of things
+
+Use one table for each kind of thing, such as plants and people.
+
+<ol>
+  <li><p>Open the <strong>Create</strong> tab and choose <strong>Table</strong>.</p></li>
+  <li><p>Type a name, such as <strong>Volunteers</strong>, and choose <strong>Create</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-8-1.png"><img src="../assets/images/examples/database-8-1.png" alt="A second table called Volunteers in Database" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Both tables are in the list on the left. Click one to open it.</p>
 
 Need more detail? [Open the full Database guide](../products/database.html), or [see examples for another product](index.html).

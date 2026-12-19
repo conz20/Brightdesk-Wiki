@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Workspace examples
-description: 4 worked examples for Brightdesk Workspace, with a picture of each important step.
+description: 8 worked examples for Brightdesk Workspace, with a picture of each important step.
 permalink: /examples/workspace.html
 ---
 
@@ -63,5 +63,51 @@ Search looks at page names and the words on them.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> The list on the left shows only the pages with that word. Click one to open it.</p>
+
+## Add a table
+
+Keep names, dates or costs on the same page as your notes.
+
+<ol>
+  <li><p>Clear the search box and open your project page.</p></li>
+  <li><p>Choose <strong>Table</strong> under your text. Click a box, type, and press <strong>Enter</strong>. Then click the next one.</p>
+    <a class="step-picture" href="../assets/images/examples/workspace-5-1.png"><img src="../assets/images/examples/workspace-5-1.png" alt="A table of jobs on a project page in Workspace" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Choose <strong>Add a row</strong> or <strong>Add a column</strong> if you need more room.</p>
+
+## Make something stand out
+
+A callout is a coloured box for the one thing people must not miss.
+
+<ol>
+  <li><p>Choose <strong>Callout</strong> and type your message.</p>
+    <a class="step-picture" href="../assets/images/examples/workspace-6-1.png"><img src="../assets/images/examples/workspace-6-1.png" alt="A coloured callout on a project page in Workspace" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your message in a coloured box.</p>
+
+## Put one page inside another
+
+Keep the smaller pages of a project tucked under the main one.
+
+<ol>
+  <li><p>Click the main page in the list on the left, then choose the <strong>+</strong> beside it.</p></li>
+  <li><p>Type a name, such as <strong>Volunteers</strong>, and choose <strong>Create page</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/workspace-7-1.png"><img src="../assets/images/examples/workspace-7-1.png" alt="A page called Volunteers tucked under Open day in Workspace" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The new page sits under the main one in the list.</p>
+
+## See everything on one screen
+
+Home shows your pages and workspaces together.
+
+<ol>
+  <li><p>Choose <strong>Home</strong> on the left.</p>
+    <a class="step-picture" href="../assets/images/examples/workspace-8-1.png"><img src="../assets/images/examples/workspace-8-1.png" alt="The Home screen in Workspace, showing pages and workspaces" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Click any page to open it.</p>
 
 Need more detail? [Open the full Workspace guide](../products/workspace.html), or [see examples for another product](index.html).

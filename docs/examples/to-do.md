@@ -1,7 +1,7 @@
 ---
 layout: default
 title: To Do examples
-description: 4 worked examples for Brightdesk To Do, with a picture of each important step.
+description: 9 worked examples for Brightdesk To Do, with a picture of each important step.
 permalink: /examples/to-do.html
 ---
 
@@ -63,5 +63,64 @@ Use a star for the jobs you must not forget.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Starred tasks also show in <strong>Important</strong>. Finished ones move to <strong>Completed</strong>.</p>
+
+## Make a separate list
+
+Keep shopping, home and work apart.
+
+<ol>
+  <li><p>Choose <strong>New list</strong>. Type a name, such as <strong>Shopping</strong>, and choose <strong>Create</strong>.</p></li>
+  <li><p>Click <strong>Add a task</strong> and type each thing. Press <strong>Enter</strong> after it.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-5-1.png"><img src="../assets/images/examples/to-do-5-1.png" alt="A shopping list in To Do with three things on it" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your new list is on the left, under the others.</p>
+
+## Add a note to a task
+
+Write down a phone number, an address or a reminder to yourself.
+
+<ol>
+  <li><p>Click a task to open its details.</p></li>
+  <li><p>Click <strong>Note</strong> and type.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-6-1.png"><img src="../assets/images/examples/to-do-6-1.png" alt="A task in To Do with a note typed in its details" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The note stays with the task.</p>
+
+## Make a task come back
+
+For jobs you do again and again, such as putting the bins out.
+
+<ol>
+  <li><p>With the task open, pick a day under <strong>Due date</strong>.</p></li>
+  <li><p>Under <strong>Repeat</strong>, choose how often, such as <strong>Every week</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-7-1.png"><img src="../assets/images/examples/to-do-7-1.png" alt="A task in To Do set to repeat every week" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> When you finish it, the next one is ready.</p>
+
+## Find a task
+
+Search looks through the list you have open, and the notes in it.
+
+<ol>
+  <li><p>Choose <strong>Tasks</strong> on the left, which holds everything.</p></li>
+  <li><p>Click <strong>Search tasks and notes</strong> at the top and type a word, such as <strong>compost</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-8-1.png"><img src="../assets/images/examples/to-do-8-1.png" alt="A search in To Do for the word compost" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Every task with that word.</p>
+
+## Look back at what you finished
+
+Nice to see, and useful if you ticked something by mistake.
+
+<ol>
+  <li><p>Choose <strong>Completed</strong> on the left.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-9-1.png"><img src="../assets/images/examples/to-do-9-1.png" alt="The Completed list in To Do" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Click the circle again to put a task back on your list.</p>
 
 Need more detail? [Open the full To Do guide](../products/to-do.html), or [see examples for another product](index.html).

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Sheets examples
-description: 5 worked examples for Brightdesk Sheets, with a picture of each important step.
+description: 10 worked examples for Brightdesk Sheets, with a picture of each important step.
 permalink: /examples/sheets.html
 ---
 
@@ -78,5 +78,69 @@ A drop-down list saves typing and stops spelling mistakes.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> The cell now offers your three choices.</p>
+
+## Put a list in order
+
+Sort names from A to Z, or numbers from small to big.
+
+<ol>
+  <li><p>Choose the <strong>+</strong> beside the sheet names for a new sheet. Type your list with a heading at the top.</p></li>
+  <li><p>Click any name in your list, such as the one in A3.</p></li>
+  <li><p>Open the <strong>Data</strong> tab and choose <strong>A to Z</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-6-1.png"><img src="../assets/images/examples/sheets-6-1.png" alt="A list of plants in Sheets sorted from A to Z" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your rows in order. Each number stays with its own name.</p>
+
+## Work out an average
+
+The average is the middle amount across all your numbers.
+
+<ol>
+  <li><p>Type <strong>Average</strong> in A8, then click B8.</p></li>
+  <li><p>Type <strong>=AVERAGE(B2:B6)</strong> and press <strong>Enter</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-7-1.png"><img src="../assets/images/examples/sheets-7-1.png" alt="A list in Sheets with the average worked out underneath" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> One number that sums up your list.</p>
+
+## Show prices as dollars
+
+Sheets can add the dollar sign and cents for you.
+
+<ol>
+  <li><p>Type <strong>Price</strong> in C1 and a few prices underneath.</p></li>
+  <li><p>Select the prices. On the <strong>Home</strong> tab, choose the <strong>$</strong> button.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-8-1.png"><img src="../assets/images/examples/sheets-8-1.png" alt="Prices in Sheets shown with a dollar sign and cents" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Every price lines up, with a dollar sign and two places for cents.</p>
+
+## Show only some rows
+
+A filter hides the rows you do not need right now. Nothing is deleted.
+
+<ol>
+  <li><p>Click any cell in your list.</p></li>
+  <li><p>Open the <strong>Data</strong> tab and choose <strong>Filter</strong>. Click the small arrow beside a heading.</p></li>
+  <li><p>Take the tick off anything you do not want to see.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-9-1.png"><img src="../assets/images/examples/sheets-9-1.png" alt="The filter box in Sheets with two plants unticked" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Apply</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-9-2.png"><img src="../assets/images/examples/sheets-9-2.png" alt="A list in Sheets with two of its rows hidden" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Only the rows you picked. Choose <strong>Show all rows</strong> to bring the rest back.</p>
+
+## Keep the headings in view
+
+In a long sheet, the top row can stay put while you scroll.
+
+<ol>
+  <li><p>Open the <strong>View</strong> tab and choose <strong>Freeze</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-10-1.png"><img src="../assets/images/examples/sheets-10-1.png" alt="The Freeze choices in Sheets, with Top row first" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Top row</strong>.</p></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your headings stay at the top while the rest moves.</p>
 
 Need more detail? [Open the full Sheets guide](../products/sheets.html), or [see examples for another product](index.html).

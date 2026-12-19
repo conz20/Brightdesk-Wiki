@@ -31,16 +31,16 @@ const PRODUCT_WORKFLOW_FILES = PRODUCTS.map(product => 'assets/images/workflows/
 const PRODUCT_WINDOW_FILES = PRODUCTS.flatMap(product => ['', '-dark'].map(mode => 'assets/images/windows/' + product + mode + '.png'));
 // Pictures of each worked example: example number, then picture number.
 const EXAMPLE_PICTURES = {
-  'pages': ['1-1', '2-1', '2-2', '3-1', '4-1'],
-  'decks': ['1-1', '1-2', '2-1', '3-1', '3-2', '4-1'],
-  'notes': ['1-1', '2-1', '2-2', '3-1', '4-1'],
-  'sheets': ['1-1', '2-1', '3-1', '3-2', '4-1', '4-2', '5-1'],
-  'database': ['1-1', '2-1', '2-2', '3-1', '4-1'],
-  'forms': ['1-1', '2-1', '2-2', '3-1', '4-1'],
-  'lists': ['1-1', '2-1', '2-2', '3-1', '4-1'],
-  'planner': ['1-1', '2-1', '2-2', '3-1', '4-1'],
-  'to-do': ['1-1', '2-1', '3-1', '4-1', '4-2'],
-  'workspace': ['1-1', '1-2', '2-1', '3-1', '4-1']
+  'pages': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '5-2', '6-1', '6-2', '7-1', '7-2', '8-1', '9-1'],
+  'decks': ['1-1', '1-2', '2-1', '3-1', '3-2', '4-1', '5-1', '5-2', '6-1', '7-1', '8-1', '8-2', '9-1'],
+  'notes': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '6-2', '7-1', '8-1'],
+  'sheets': ['1-1', '2-1', '3-1', '3-2', '4-1', '4-2', '5-1', '6-1', '7-1', '8-1', '9-1', '9-2', '10-1'],
+  'database': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '7-2', '7-3', '8-1'],
+  'forms': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1'],
+  'lists': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1'],
+  'planner': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1'],
+  'to-do': ['1-1', '2-1', '3-1', '4-1', '4-2', '5-1', '6-1', '7-1', '8-1', '9-1'],
+  'workspace': ['1-1', '1-2', '2-1', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1']
 };
 export const EXAMPLE_PICTURE_FILES = Object.entries(EXAMPLE_PICTURES).flatMap(([product, pictures]) => pictures.map(picture => 'assets/images/examples/' + product + '-' + picture + '.png'));
 const BRAND_IMAGE_FILES = ['favicon.svg', 'assets/images/brightdesk-help-social.svg'];
