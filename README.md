@@ -7,7 +7,8 @@ Source repository for the separate Brightdesk customer Help website.
 
 ## Website address
 
-### [brightdesk-help.pages.dev](https://brightdesk-help.pages.dev/](https://design-professional-help.brightdesk-help.pages.dev/)
+### [brightdesk-help.pages.dev]
+(https://brightdesk-help.pages.dev/](https://design-professional-help.brightdesk-help.pages.dev/)
 
 [![Website checks](https://github.com/conz20/Brightdesk-Wiki/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/conz20/Brightdesk-Wiki/actions/workflows/quality.yml?query=branch%3Amain)
 
