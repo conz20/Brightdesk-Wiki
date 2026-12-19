@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Forms
-description: Build a form, preview it and review responses in Brightdesk Forms.
+description: Make forms, surveys and quizzes in Brightdesk Forms, then look at the answers.
 status: Needs review
+checked: December 2026
 permalink: /products/forms.html
 ---
 
@@ -12,15 +13,27 @@ permalink: /products/forms.html
 
 ## Overview
 
-Use Forms to create local forms, surveys and quizzes, then review the responses saved on your device.
+Use Forms to make sign-up forms, surveys and quizzes, then see the answers on your own computer.
+
+Would you rather see it done? Open the [Forms examples](../examples/forms.html). There are 8, each with a picture of the finished result.
 
 ## Getting started
 
 ### Create a form
 
-1. Under **Your forms**, enter a name in **New form name**.
-2. Choose **Create form**.
-3. Select the new form in the left-hand list.
+1. Choose **New form**.
+2. Type a name. Keep **Blank form**, or pick a ready-made one such as **Event registration**.
+3. Choose **Create**.
+
+Your form is in the **My forms** list on the left. Ready-made forms come with questions, and you can change every word.
+
+### Add a question
+
+1. Open **Questions**. Choose the kind you want: **Choice**, **Text**, **Long text**, **Multiple answers**, **Rating**, **Date**, **Ranking**, **Likert**, **File** or **Net Promoter Score**.
+2. Type the question. For a **Choice** or **Multiple answers** question, type each answer too. Press **Enter** after each one.
+3. If people must answer it, click the question and tick **Required**.
+
+Your changes are kept as you go. There is no button to press.
 
 ## Workflows
 
@@ -30,84 +43,63 @@ Use Forms to create local forms, surveys and quizzes, then review the responses 
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Set the form title and description
+### Change, copy or move a question
 
-1. Open the **Questions** tab.
-2. Enter a **Form title**.
-3. Add a **Description** if it will help explain the form.
-4. Choose **Save form details**.
+1. Click the question.
+2. Change its words, or choose another **Kind**.
+3. Use the small buttons above it to add a picture, or to copy, delete or move the question.
 
-### Add questions
+Deleting a question removes that question's answer from every saved response.
 
-1. Under **Add a question**, enter the question text.
-2. Choose a question type: **Short answer**, **Long answer**, **Single choice**, **Multiple choice** or **Date**.
-3. For a choice question, enter the available choices separated by commas.
-4. Select **Required question** when an answer must be provided.
-5. Choose **Add question**.
+### Send people to different questions
 
-To change an existing question, edit it in the question list and choose **Save question**. Deleting a question also removes that question's answer from every saved response. It does not delete the whole response, but the removed answers cannot be recovered from that form.
+Branching skips questions that do not matter to someone.
 
-### Preview and collect a response
+1. Choose **Branching**.
+2. For each answer, choose where it goes next: another question, another section or the end.
 
-1. Open the **Preview** tab.
-2. Complete the form as a respondent would.
-3. Choose **Submit response**.
-4. The response is saved on this device.
+Questions that are passed over are never required.
 
-### Review responses
+### Make a quiz
 
-1. Open the **Responses** tab.
-2. Read the saved answers.
-3. Choose **Delete response** only when you intend to remove a response.
+1. Choose **Quiz**.
+2. Click a question. Give it points and mark the right answer.
 
-### Try this example: make a short feedback form
+Choices and short answers are marked for you. You mark long answers yourself in **Responses**.
 
-1. Create a form called **Product feedback**.
-2. Open **Questions** and set the form title to **Tell us what you think**.
-3. Add a **Short answer** question: **What did you use today?**
-4. Add a **Single choice** question with choices **Easy**, **Okay** and **Difficult**.
-5. Open **Preview**, enter sample answers and choose **Submit response**.
-6. Open **Responses** to see the saved sample response.
+### Fill in a form
 
-**What you should have:** a two-question form and one response saved on this device. The form is not published online.
-### More examples to try
+1. Choose **Preview**.
+2. Fill in the form the way someone else would.
+3. Choose **Submit**.
 
-#### Create a simple event feedback form
+The answers are saved on this device.
 
-1. Create a form called **Event feedback**.
-2. Open **Questions** and set the form title to **How was the event?**
-3. Add a **Single choice** question with choices such as **Good**, **Okay** and **Needs improvement**.
-4. Add a **Long answer** question asking what could be improved.
-5. Open **Preview**, enter sample answers and choose **Submit response**.
-6. Open **Responses** to review the saved response.
+### Look at the answers
 
-**What you should have:** a two-question feedback form and a response saved on this device.
+1. Choose **Responses**.
+2. Read the summary of each question, then each response underneath.
+3. Choose **Export responses** to keep a copy as a CSV file, which opens in Sheets.
 
-#### Ask for a preferred date
-
-1. Create a form called **Preferred meeting date**.
-2. Add a **Short answer** question asking for the person's name.
-3. Add a **Date** question asking for a preferred date.
-4. Open **Preview** and submit a practice response.
-5. Open **Responses** to check what was saved.
-
-**What you should have:** a small local form with a name field and a date question. It is not published online or sent to other people.
+Choose **Delete response** only when you want to remove one for good.
 
 ## Troubleshooting and common questions
 
-**Can I send someone a public link to fill in this form?** No. The current Forms workflow saves responses on this device; online publishing and public response links are not included.
+**Can I send someone a link to fill in my form?** No. Forms works on this computer, so people fill it in here. There is no online link.
 
-**What happens if I delete a question?** That question's answer is removed from every saved response for that form and cannot be recovered from the form. Review the impact before deleting a question.
+**What happens if I delete a question?** Its answers are removed from every saved response. Choose **Undo** straight away if you did not mean to.
 
-**Where do I find a submitted practice response?** Open the form's **Responses** tab.
+**My last change did not stay. Why?** Press **Enter** after you type a question or an answer, before you click something else.
+
+**Where do the answers go?** They are saved on this device. Open **Responses** to see them.
 
 ## Current feature boundaries
 
-Forms collects responses locally on the device. Online publishing, public response links, branching logic, scoring, file attachments, cloud response collection and collaboration are not included in the current stated scope.
+Forms keeps everything on this computer. It does not publish forms online, make public links or collect answers over the internet. Attached files can be up to 25 MB each.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Forms interface and source. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Forms running on Linux in December 2026. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Workspace
-description: Bring project pages, notes and checklists together in Brightdesk Workspace.
+description: Keep notes, checklists and plans together on pages in Brightdesk Workspace.
 status: Needs review
+checked: December 2026
 permalink: /products/workspace.html
 ---
 
@@ -12,18 +13,26 @@ permalink: /products/workspace.html
 
 ## Overview
 
-Use Workspace to bring related project information together in workspaces and pages.
+Use Workspace to keep the notes, lists and plans for a project together on pages.
+
+Would you rather see it done? Open the [Workspace examples](../examples/workspace.html). There are 8, each with a picture of the finished result.
 
 ## Getting started
 
-### Create a workspace
+### Make a page
 
-1. In the left panel, find **Your workspaces**.
-2. Choose the **＋** button labelled **Create workspace**.
-3. Enter a **Workspace name**.
-4. Choose **Create**.
+1. Choose **New page**.
+2. Type a name. Under **Start with**, keep **Blank page** or pick a ready-made one such as **Meeting notes**.
+3. Choose **Create page**.
 
-A new workspace includes a **Getting started** page.
+Your page is in the **Pages** list on the left.
+
+### Add something to a page
+
+1. Choose what to add: **Text**, **Heading**, **Checklist**, **Table**, **Picture** and more.
+2. Type your words.
+
+You can also type **/** at the start of a line to see the same choices.
 
 ## Workflows
 
@@ -33,89 +42,65 @@ A new workspace includes a **Getting started** page.
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Add a page
-
-1. Under **Pages**, choose the **＋** button labelled **Add page**.
-2. Enter a page title in the prompt.
-3. The new page appears in the page list. Select it to work on it.
-
-Use **Find a page** to search page titles and page content.
-
-### Add content to a page
-
-1. Open the page you want to edit.
-2. Choose a content type from the block list: **Text**, **Heading**, **Bullet list**, **Callout**, **Checklist** or **Divider**.
-3. For Text, Heading, Bullet list or Callout, enter the content in the text field.
-4. Choose **Add block**.
-
 ### Use a checklist
 
-1. Add a **Checklist** block to the page.
-2. Enter an item in **Add a checklist item**.
-3. Choose **Add item**.
-4. Select the checkbox when the item is complete.
-5. Edit the item text or use its remove control when needed.
+1. Choose **Checklist**.
+2. Type a job and choose **Add item**.
+3. Click the box when the job is done.
 
-### Organise your page
+Finished jobs are crossed out, so you can see what is left.
 
-- Use the **↑** and **↓** controls on a block to move it.
-- Choose **Rename page** to change the current page title.
-- Choose **Rename workspace** to change the workspace name.
-- **Delete page** removes the page and all its content. A workspace must keep at least one page.
-- **Delete workspace** removes that workspace and all its pages. At least one workspace must remain.
+### Move or remove part of a page
 
-### Save your work
+1. Point to the part you want.
+2. Use the small arrows beside it to move it, or the **×** to delete it.
 
-Workspaces and pages are saved on this device as you work. Check the local-save status in the workspace.
+Choose **Undo** at the top if you change your mind.
 
-### Try this example: keep a small project together
+### Put a page inside another page
 
-1. Create a workspace called **Home project**.
-2. Rename its starting page **Project notes**.
-3. Add a **Heading** block called **Things to do**.
-4. Add a **Text** block with a short description.
-5. Add a **Checklist** block and enter two items.
-6. Tick an item when it is complete.
+1. Choose the **+** beside a page in the list on the left.
+2. Type a name and choose **Create page**.
 
-**What you should have:** one project page with a heading, notes and a checklist. It stays on this device.
-### More examples to try
+The new page sits under the first one. The way back shows above its title.
 
-#### Keep a project brief and actions together
+### Find a page
 
-1. Create a workspace called **Website refresh**.
-2. Rename the starting page **Project brief**.
-3. Add a **Heading** block for the project goal.
-4. Add a **Text** block with the background and key details.
-5. Add a **Checklist** block for the next actions.
-6. Use the up and down controls to put the blocks in a useful order.
+1. Type a word in **Find a page** at the top.
 
-**What you should have:** one project page with a brief and an action checklist.
+The list shows the pages with that word in their name or on the page.
 
-#### Organise information across pages
+### Keep work and home apart
 
-1. Create a workspace called **Home renovation**.
-2. Rename the first page **Overview**.
-3. Add another page for a separate topic, such as **Materials**.
-4. Add Text, Bullet list or Callout blocks to record information.
-5. Use **Find a page** to search for a page by its title or content.
+1. Choose **Personal** or **Business** at the top left.
+2. Choose the **+** beside the workspaces to make a new one.
 
-**What you should have:** a workspace with separate pages for related information.
+A business workspace starts with areas for projects, clients, meetings and goals.
+
+### Rename or delete a page or workspace
+
+1. Open the page. Choose **Rename** or **Delete** at the top.
+2. Choose whether you mean this page or the whole workspace.
+
+**Delete this page** removes the page and all its content, but keeps the pages inside it. **Delete this workspace** removes that workspace and all its pages. Workspace asks you first.
 
 ## Troubleshooting and common questions
 
-**Can I share a workspace with another person?** The current Workspace scope is local workspaces and pages. Live collaboration and shared workspaces are not included.
+**Can I share a workspace with someone?** Not online. Print a page as a PDF, or email it as text with **Share**.
 
-**What happens when I delete a page?** The page and all its content are removed. A workspace must keep at least one page.
+**How do I keep a safe copy?** Choose **File**, then **Export**, then **Back up all workspaces**. The copy includes your pictures.
 
-**Can I delete every workspace?** No. At least one workspace must remain.
+**What happens to the pages inside a page I delete?** They are kept. Only the page you chose is removed.
+
+**Can I write a comment on a page?** Yes. Choose the comment button beside a line. Comments stay on this computer.
 
 ## Current feature boundaries
 
-Workspace supports local workspaces and pages with text, heading, bullet, callout, divider and checklist blocks. Live collaboration, shared workspaces, accounts, cloud sync, permissions, external integrations and connected multi-user components are not included in the current stated scope.
+Workspace keeps everything on this computer. It does not share pages online or let people edit together. Pictures can be up to 25 MB each, and a backup up to 200 MB.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Workspace interface and source. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Workspace running on Linux in December 2026. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Lists
-description: Create lists, add records and organise them with columns and filters.
+description: Make lists, add columns, and sort, filter and view your items in Brightdesk Lists.
 status: Needs review
+checked: December 2026
 permalink: /products/lists.html
 ---
 
@@ -12,18 +13,27 @@ permalink: /products/lists.html
 
 ## Overview
 
-Use Lists to organise projects, stock, contacts or other information as structured records.
+Use Lists to keep track of things: stock, contacts, bills, books, or anything else with a few facts about each one.
+
+Would you rather see it done? Open the [Lists examples](../examples/lists.html). There are 8, each with a picture of the finished result.
 
 ## Getting started
 
 ### Create a list
 
-1. Under **Your lists**, enter a name in **New list name**.
-2. Add a description if you need one.
-3. Choose **Create list**.
-4. Select your list in the left-hand panel.
+1. Choose **New list**.
+2. Choose **Empty list**, or a ready-made one such as **Contacts** or **Costs and bills**.
+3. Type a name and choose **Create list**.
 
-A new list starts with the columns **Title**, **Status**, **Priority**, **Due date** and **Notes**.
+An empty list starts with five columns: **Title**, **Status**, **Priority**, **Due date** and **Notes**.
+
+### Add an item
+
+1. Choose **Add new item**.
+2. Fill in the boxes on the right.
+3. Choose **Save**.
+
+Click an item at any time to change it.
 
 ## Workflows
 
@@ -33,88 +43,71 @@ A new list starts with the columns **Title**, **Status**, **Priority**, **Due da
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Add or edit a record
+### Change many items at once
 
-1. Open your list.
-2. Choose **Add record**.
-3. Complete the fields shown.
-4. Choose **Add record** to save the record.
-5. To change an existing record, choose **Edit**, make your changes and choose **Save changes**.
-6. Choose **Delete** only when you intend to remove a record.
+1. Choose **Edit in grid view**.
+2. Type straight into the boxes.
+3. Choose **Exit grid view** when you have finished.
 
-### Add a custom column
+Your changes are saved as you type.
 
-1. Expand **Add a custom column**.
-2. Enter a name in **Column name**.
-3. Choose **Text**, **Date** or **Choice** as the column type.
-4. For a Choice column, enter the options in the comma-separated options field.
-5. Choose **Add column**.
+### Add a column
 
-### Search, filter and sort
+1. Choose **Add column**.
+2. Type a name, then choose what it holds, such as **Text**, **Number**, **Date**, **Choice** or **Yes or No**.
+3. Choose **Add column**.
 
-- Enter a word in **Search this list** to find matching records.
-- Use **Filter by status** to choose **All statuses**, **Not started**, **In progress** or **Done**.
-- Choose a field in **Sort by column**.
-- Choose **A to Z** or **Z to A** under **Sort direction**, then choose **Sort**.
+Click a column heading to rename, hide, sort or group by it.
+
+### See your list in another way
+
+1. Choose **Board** to see cards in columns.
+2. Choose **Calendar** to see items by date.
+3. Choose **Gallery** to see a card for each item.
+4. Choose **All items** to go back.
+
+The items stay the same. Only the way you see them changes.
+
+### Show only some items
+
+1. Choose **Filter**, then **Add a filter**.
+2. Choose a column and what to look for.
+3. Choose **Save view** to keep it under a name.
+
+To find one thing quickly, type a word in **Search this list** instead.
+
+### Bring in a list you already have
+
+1. Choose **Import**.
+2. Pick a CSV or Excel file.
+3. Check the columns, then make the list.
+
+Each line becomes an item. Files can be up to 50 MB.
 
 ### Rename or delete a list
 
-Choose **Rename** to change the list name. Choose **Delete list** only when you intend to remove the list and all its records.
+1. Open the list. Choose **Rename** (the pencil) and type a new name.
+2. To remove it, choose **Delete list** (the bin).
 
-### Save your work
-
-Lists are saved on this device as you work. Check the local-save status in the workspace.
-
-### Try this example: organise a reading list
-
-1. Create a list called **Books to read**.
-2. Choose **Add record** and enter a book title.
-3. Expand **Add a custom column**.
-4. Name the column **Genre**, choose **Choice**, and enter a few options separated by commas.
-5. Edit the book record and choose its genre.
-6. Use **Search this list** to find the title.
-
-**What you should have:** a local reading list with a custom Genre column that you can search and sort.
-### More examples to try
-
-#### Organise a home inventory
-
-1. Create a list called **Home inventory**.
-2. Add a record for an item.
-3. Expand **Add a custom column** and add **Room** as a **Choice** column.
-4. Enter room names separated by commas.
-5. Edit the item and choose its room.
-6. Use **Search this list** to find an item.
-
-**What you should have:** a local inventory list with a custom room column.
-
-#### Track follow-up items
-
-1. Create a list called **Follow-ups**.
-2. Add a record for each item that needs attention.
-3. Use the default **Status**, **Priority** and **Due date** fields to organise each record.
-4. Use **Filter by status** to show items with the status you need.
-5. Sort by a useful column when you want to change the order.
-
-**What you should have:** a list of follow-up items that you can search, filter and sort.
+Lists asks first, because this will remove the list and all its records.
 
 ## Troubleshooting and common questions
 
-**Which custom column types can I add?** The current guide lists **Text**, **Date** and **Choice**.
+**Can I get a reminder?** Yes. Choose **Reminders**, then **Add a reminder**. Reminders come while Lists is open. One you missed comes the next time you open it.
 
-**Which status filters are available?** Choose **All statuses**, **Not started**, **In progress** or **Done**. Use **Search this list** when you need to find a word or title.
+**Can a column work something out for me?** Yes. Add a **Calculated** column and type a sum, such as `[Price]*[Count]`. The answer for your first item shows while you type.
 
-**Can I remove a custom column?** The current Lists workspace does not provide a control for removing custom columns.
+**How do I remove a column?** Click its heading and choose **Delete this column**. Hide it instead if you may need it again.
 
-**What happens if I delete a list?** The list and all its records are removed. Make sure you intend to remove the records before choosing **Delete list**.
+**What happens if I delete a list?** The list and everything in it are removed. Lists asks you first.
 
 ## Current feature boundaries
 
-Lists is a local structured-list tool. Shared editing, user permissions, attachments, automation, connected data sources and online forms are not included in the current stated scope.
+Lists keeps everything on this computer. It does not share lists online or connect to other services. Attached files can be up to 25 MB each.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Lists interface and source. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Lists running on Linux in December 2026. The check did not cover the file window in “Bring in a list you already have”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 
