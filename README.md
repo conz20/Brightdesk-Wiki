@@ -3,14 +3,15 @@
 > **Portfolio contract:** This repository follows the [Brightdesk Portfolio Charter](https://github.com/conz20/Brightdesk-suite/blob/main/docs/architecture/BRIGHTDESK_PORTFOLIO_CHARTER.md) alongside its repository-specific requirements.
 
 
-Private source repository for the separate Brightdesk customer Help website.
+Source repository for the separate Brightdesk customer Help website.
 
-## Website addresses
+## Website address
 
-- **Customer Help:** https://brightdesk-help.pages.dev/ — the permanent public address. It uses the free Cloudflare Pages address; no paid domain, subscription or DNS change is required.
-- **PR #6 review preview:** https://reconcile-customer-help-main.brightdesk-help.pages.dev/ — a review-only preview address, not the production website.
+**Customer Help:** https://brightdesk-help.pages.dev/
 
-When the latest preview build fails, the stable preview address may continue to show an older successful build. It is not proof that the current PR commit has deployed. The source repository remains private. Do not replace the permanent customer address with a temporary preview URL.
+This is the permanent public address, and the only one to give customers. It uses the free Cloudflare Pages address, so no paid domain, subscription or DNS change is required.
+
+Each pull request may also get a temporary preview address for review. Never share a preview address as the Help website.
 
 ## What Brightdesk Help covers
 
@@ -48,23 +49,30 @@ Each area has its own navigation and local-only search. Visitors can move betwee
 
 ## Current release status
 
-**Reviewed: Wednesday, 2 December 2026.**
+**Reviewed: Sunday, 20 December 2026.**
 
-The customer Help source was reconciled and merged into `main` through [PR #6](https://github.com/conz20/Brightdesk-Wiki/pull/6) on **14 November 2026** (merge commit [`457408c`](https://github.com/conz20/Brightdesk-Wiki/commit/457408c41266b3e48c7487a3daf5e3666438a99c)). PR #6 is complete; it is no longer a draft.
+- **Live:** commit [`6400612`](https://github.com/conz20/Brightdesk-Wiki/commit/6400612be30f653fe57f03fcfaa3a1666df1f1e2) from [PR #19](https://github.com/conz20/Brightdesk-Wiki/pull/19) was built and deployed by Cloudflare Pages on 20 December 2026. All ten guide pictures on the public website were compared with the files in this repository and matched.
+- **Updated in PR #19:** the ten guide pictures use the current product colours, and the Suite map uses the current logos.
+- **Publishing repaired:** Cloudflare had saved older Node.js and Ruby versions that overrode this repository, so new versions were not being published. Both now match the versions under [Development runtime](#development-runtime).
+- **Guides still to test:** all ten product guides and the Decks slide-show guide remain marked **Needs review** until their steps are followed from start to finish in an installed copy.
 
-The earlier main-branch quality run [#43587357146](https://github.com/conz20/Brightdesk-Wiki/actions/runs/43587357146) passed 96 automated tests, Markdown-link checks, the Jekyll build and the then-current public-output privacy audit. This is historical evidence for that merged source revision. It does not prove that a later redesign is merged, deployed or currently live.
+### Redesign in progress
 
-The active redesign is [draft PR #8](https://github.com/conz20/Brightdesk-Wiki/pull/8), last updated on 1 December 2026. It remains **open, draft and unmerged**. Its exact-head quality run [#46607862173](https://github.com/conz20/Brightdesk-Wiki/actions/runs/46607862173) passed the recorded source checks: pinned runtime setup, documentation tests, Markdown-link checks, Jekyll build and public-output privacy checks. That result applies to PR #8's branch commit, not `main`. It validates source output only; it is not a production deployment or a live-site verification.
+A calmer, more professional design is being prepared. **It is not live yet.** The direction chosen so far:
 
-PR #8 also proposes changing the publishing platform to GitHub Pages. That change has not been approved or merged. Keep the existing Cloudflare Pages Free hosting arrangement and the permanent customer address **https://brightdesk-help.pages.dev/** unchanged. Do not change hosting, DNS, provider settings or publish a new production version as part of this README update.
+- White pages with near-black text and soft greys.
+- One deep green-grey, mixed from teal and charcoal, for the band at the top of the homepage. Teal for links. No navy in the page colours.
+- One list of products down the side of every page, in place of several menus.
+- The current product icons and real product pictures. The website still shows an older icon set.
+- Each product's own colour, used only on its own guide.
 
-The current main website and its actual Cloudflare deployment must be checked separately before claiming that a particular source commit is live. Keep the source repository private and keep PR #8 in draft until its redesign and any proposed publishing changes have been reviewed and explicitly approved.
+The existing guides, links and topics stay. [PR #8](https://github.com/conz20/Brightdesk-Wiki/pull/8) is an earlier redesign draft. It is unmerged and is not the design described here. Its proposal to move to GitHub Pages has not been approved.
 
 ## Help guide structure
 
-The draft adds shared Suite install/update, languages-and-spelling and troubleshooting guides, plus a focused Decks slide-show guide. Product homes remain the entry points for overview, getting started, workflows, troubleshooting and technical references. These additions do not imply that every Craft Wiki feature exists in Brightdesk.
+Each product guide covers an overview, getting started, workflows, troubleshooting and a link to its technical reference. Shared guides cover installing and updating, languages and spelling, and troubleshooting. Decks also has a focused slide-show guide.
 
-The homepage search remains prominent and local. Everyday Help and Technical Documentation retain separate search indexes. New routes remain draft content and must pass the exact-head build and privacy checks before publication.
+Everyday Help and Technical Documentation have separate searches, and both run in the visitor's browser. New pages must pass the build and privacy checks before publication.
 
 ## Design and content
 
@@ -92,10 +100,10 @@ Cloudflare Pages Free is the approved hosting route. Use the permanent address a
 - [ ] Verify every documented workflow on each desktop operating system it claims to support: Windows, macOS and Linux.
 - [ ] Complete keyboard, visible-focus, contrast and screen-reader review.
 - [ ] Pass exact-head automated tests, Markdown-link checks, Jekyll build and public-output privacy audit.
-- [ ] Verify the Cloudflare production deployment, HTTPS and deployed commit at the permanent customer address.
-- [ ] Keep the source repository private and keep PR #6 in draft until every publication gate is complete.
+- [ ] Verify the Cloudflare production deployment, HTTPS and deployed commit at the permanent customer address after each release.
+- [ ] Confirm with the owner whether this source repository should be public or private.
 
 
 ## Development runtime
 
-Brightdesk Wiki uses Node.js **26.14.0 LTS** and Ruby **4.0.10 stable** for validation and GitHub-hosted quality checks. The help website remains a separate public documentation site and does not add a customer product to the Brightdesk Suite.
+Brightdesk Wiki uses Node.js **26.14.0 LTS** and Ruby **4.0.10 stable** for validation and GitHub-hosted quality checks. Cloudflare Pages must use the same versions: if `NODE_VERSION` or `RUBY_VERSION` is set in its settings, update it whenever these change. The help website remains a separate public documentation site and does not add a customer product to the Brightdesk Suite.
