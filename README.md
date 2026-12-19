@@ -7,11 +7,21 @@ Source repository for the separate Brightdesk customer Help website.
 
 ## Website address
 
-**Customer Help:** https://brightdesk-help.pages.dev/
+### [brightdesk-help.pages.dev](https://brightdesk-help.pages.dev/)
 
-This is the permanent public address, and the only one to give customers. It uses the free Cloudflare Pages address, so no paid domain, subscription or DNS change is required.
+[![Website checks](https://github.com/conz20/Brightdesk-Wiki/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/conz20/Brightdesk-Wiki/actions/workflows/quality.yml?query=branch%3Amain)
 
-Each pull request may also get a temporary preview address for review. Never share a preview address as the Help website.
+This is the permanent address, and the one to give customers. It stays the same when the design changes. It is hosted free on Cloudflare Pages, so no paid domain, subscription or DNS change is needed.
+
+**See the new design:** [open the test copy](https://design-professional-help.brightdesk-help.pages.dev/). It is for checking only and is not live yet, so don't give this address to customers.
+
+### How it stays up to date
+
+1. A change is added to the `main` branch here.
+2. Cloudflare Pages builds and checks the website.
+3. If every check passes, the new version replaces the old one at the address above. If a check fails, the old version stays up.
+
+The badge above shows whether the latest checks passed. The [list of changes](https://github.com/conz20/Brightdesk-Wiki/commits/main/) shows a tick or a cross beside each one, including the Cloudflare build.
 
 ## What Brightdesk Help covers
 
@@ -47,26 +57,10 @@ The website provides two connected but separate reading areas:
 
 Each area has its own navigation and local-only search. Visitors can move between the two areas without needing an account.
 
-## Current release status
+## Current status
 
-**Reviewed: Sunday, 20 December 2026.**
-
-- **Live:** commit [`6400612`](https://github.com/conz20/Brightdesk-Wiki/commit/6400612be30f653fe57f03fcfaa3a1666df1f1e2) from [PR #19](https://github.com/conz20/Brightdesk-Wiki/pull/19) was built and deployed by Cloudflare Pages on 20 December 2026. All ten guide pictures on the public website were compared with the files in this repository and matched.
-- **Updated in PR #19:** the ten guide pictures use the current product colours, and the Suite map uses the current logos.
-- **Publishing repaired:** Cloudflare had saved older Node.js and Ruby versions that overrode this repository, so new versions were not being published. Both now match the versions under [Development runtime](#development-runtime).
-- **Guides still to test:** all ten product guides and the Decks slide-show guide remain marked **Needs review** until their steps are followed from start to finish in an installed copy.
-
-### Redesign in progress
-
-A calmer, more professional design is being prepared. **It is not live yet.** The direction chosen so far:
-
-- White pages with near-black text and soft greys.
-- One deep green-grey, mixed from teal and charcoal, for the band at the top of the homepage. Teal for links. No navy in the page colours.
-- One list of products down the side of every page, in place of several menus.
-- The current product icons and real product pictures. The website still shows an older icon set.
-- Each product's own colour, used only on its own guide.
-
-The existing guides, links and topics stay. [PR #8](https://github.com/conz20/Brightdesk-Wiki/pull/8) is an earlier redesign draft. It is unmerged and is not the design described here. Its proposal to move to GitHub Pages has not been approved.
+- **New design:** being checked in [pull request 21](https://github.com/conz20/Brightdesk-Wiki/pull/21). It has a home page that leads with all ten products, simple guides in everyday words, a bar across the top and one list down the side. It goes live only when the owner approves it.
+- **Full guides:** marked **Needs review**. Some name buttons that have since changed and need rewriting.
 
 ## Help guide structure
 
