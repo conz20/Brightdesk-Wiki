@@ -20,4 +20,4 @@ Workspace is for keeping everything about one project together.
 **What you should see:** Your page is listed on the left, ready to open again.
 {: .result }
 
-Ready for more? [Open the full Workspace guide](../products/workspace.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Workspace examples with pictures](../examples/workspace.html), [open the full Workspace guide](../products/workspace.html), or [choose another simple guide](index.html).

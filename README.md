@@ -72,7 +72,7 @@ One search covers every page. It runs in the visitor's browser, and no account i
 
 ## Help guide structure
 
-Each product has a very short simple guide, a full guide and a technical reference. Full guides cover an overview, getting started, workflows and troubleshooting. Shared guides cover installing and updating, languages and spelling, and fixing problems. Decks also has a focused slide-show guide.
+Each product has a very short simple guide, worked examples with pictures, a full guide and a technical reference. Full guides cover an overview, getting started, workflows and troubleshooting. Shared guides cover installing and updating, languages and spelling, and fixing problems. Decks also has a focused slide-show guide.
 
 New pages must pass the build and privacy checks before publication.
 

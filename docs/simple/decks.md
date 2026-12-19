@@ -21,4 +21,4 @@ Decks is for showing your ideas on a screen, one slide at a time.
 **What you should see:** Your slides fill the screen, one after the other.
 {: .result }
 
-Ready for more? [Open the full Decks guide](../products/decks.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Decks examples with pictures](../examples/decks.html), [open the full Decks guide](../products/decks.html), or [choose another simple guide](index.html).

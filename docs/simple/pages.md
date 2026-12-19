@@ -21,4 +21,4 @@ Pages is for letters, notes and anything you would write on paper.
 **What you should see:** Your words are on the page.
 {: .result }
 
-Ready for more? [Open the full Pages guide](../products/pages.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Pages examples with pictures](../examples/pages.html), [open the full Pages guide](../products/pages.html), or [choose another simple guide](index.html).

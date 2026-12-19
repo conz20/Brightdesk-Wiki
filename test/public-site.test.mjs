@@ -3,13 +3,14 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { checkPublicSite } from '../scripts/check-public-site.mjs';
+import { checkPublicSite, EXAMPLE_PICTURE_FILES } from '../scripts/check-public-site.mjs';
 
 const PRODUCTS = ['pages','sheets','decks','notes','database','forms','lists','planner','to-do','workspace'];
 const TECHNICAL_PAGES = [
   'technical/index.html','technical/system-overview.html','technical/file-formats.html','technical/data-and-privacy.html',
   ...PRODUCTS.map(product => 'technical/products/' + product + '.html')
 ];
+const EXAMPLE_PAGES = ['examples/index.html', ...PRODUCTS.map(product => 'examples/' + product + '.html')];
 const SIMPLE_PAGES = ['simple/index.html', ...PRODUCTS.map(product => 'simple/' + product + '.html')];
 const PRODUCT_LABELS = {
   pages: 'Pages', sheets: 'Sheets', decks: 'Decks', notes: 'Notes', database: 'Database',
@@ -47,6 +48,8 @@ function siteFixture(t) {
   fs.mkdirSync(path.join(rootDir, 'assets/images/workflows'), { recursive: true });
   fs.mkdirSync(path.join(rootDir, 'assets/images/windows'), { recursive: true });
   fs.mkdirSync(path.join(rootDir, 'simple'), { recursive: true });
+  fs.mkdirSync(path.join(rootDir, 'examples'), { recursive: true });
+  fs.mkdirSync(path.join(rootDir, 'assets/images/examples'), { recursive: true });
   fs.writeFileSync(path.join(rootDir, 'assets/css/site.css'), 'body { font-family: sans-serif; }\n');
   fs.writeFileSync(path.join(rootDir, 'assets/js/search.js'), 'export function searchTopics() { return []; }\n');
   fs.writeFileSync(path.join(rootDir, '_headers'), "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()\n  Strict-Transport-Security: max-age=31536000\n  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; upgrade-insecure-requests\n");
@@ -60,7 +63,8 @@ function siteFixture(t) {
   fs.writeFileSync(path.join(rootDir, 'customer-start-here.html'), html);
   fs.writeFileSync(path.join(rootDir, '404.html'), html);
   for (const page of ['everyday/install-update.html','everyday/languages-and-spelling.html','everyday/troubleshooting.html','products/decks-slide-shows.html']) fs.writeFileSync(path.join(rootDir, page), html);
-  for (const page of SIMPLE_PAGES) fs.writeFileSync(path.join(rootDir, page), html);
+  for (const page of [...SIMPLE_PAGES, ...EXAMPLE_PAGES]) fs.writeFileSync(path.join(rootDir, page), html);
+  for (const picture of EXAMPLE_PICTURE_FILES) fs.writeFileSync(path.join(rootDir, picture), pngOfSize(1200, 780));
   for (const page of TECHNICAL_PAGES) fs.writeFileSync(path.join(rootDir, page), html);
   for (const product of PRODUCTS) {
     const label = PRODUCT_LABELS[product];
@@ -97,11 +101,24 @@ test('structured data is restricted to the approved first-party Brightdesk Help 
   assert.throws(() => checkPublicSite({ siteRoot }), /unapproved or non-first-party structured data/i);
 });
 
+test('an example page can only show its own recorded pictures', t => {
+  const siteRoot = siteFixture(t);
+  const file = path.join(siteRoot, 'examples/pages.html');
+  const html = fs.readFileSync(file, 'utf8');
+  const show = picture => fs.writeFileSync(file, html.replace('</body>', '<img src="../assets/images/examples/' + picture + '.png" alt="A step in Pages"></body>'));
+  show('pages-1-1');
+  assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
+  for (const picture of ['sheets-1-1', 'pages-9-9']) {
+    show(picture);
+    assert.throws(() => checkPublicSite({ siteRoot }), /outside the approved local Brightdesk/i, picture);
+  }
+});
+
 test('a complete static customer site passes the public-output gate', t => {
   const siteRoot = siteFixture(t);
   const result = checkPublicSite({ siteRoot });
-  assert.equal(result.files, 88);
-  assert.equal(result.htmlPages, 43);
+  assert.equal(result.files, 152);
+  assert.equal(result.htmlPages, 54);
 });
 
 test('all ten product guides use their matching local icon and workflow diagram with descriptive alternative text', t => {

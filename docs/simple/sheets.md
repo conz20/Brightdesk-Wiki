@@ -20,4 +20,4 @@ Sheets is for sums, budgets and lists of numbers. Each box is called a cell.
 **What you should see:** The box shows 60. Sheets added the three numbers for you.
 {: .result }
 
-Ready for more? [Open the full Sheets guide](../products/sheets.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Sheets examples with pictures](../examples/sheets.html), [open the full Sheets guide](../products/sheets.html), or [choose another simple guide](index.html).

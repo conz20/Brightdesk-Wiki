@@ -39,7 +39,7 @@
     {% assign slug = page.url | split: "/" | last | remove: ".html" %}
     {% assign product = "" %}
     {% if product_slugs contains slug %}{% assign product = slug %}{% endif %}
-    {% assign portal_page_paths = "/index.html|/everyday/index.html|/simple/index.html" | split: "|" %}
+    {% assign portal_page_paths = "/index.html|/everyday/index.html|/simple/index.html|/examples/index.html" | split: "|" %}
     {% include top.html %}
     {% include search-index.html %}
     <div class="frame">
@@ -52,12 +52,15 @@
           {{ content }}
           </div>
           {% else %}
-          <article class="content-card{% if product != "" %} has-icon c-{{ product }}{% endif %}{% if page.url contains '/simple/' %} simple-guide{% endif %}">
+          <article class="content-card{% if product != "" %} has-icon c-{{ product }}{% endif %}{% if page.url contains '/simple/' %} simple-guide{% elsif page.url contains '/examples/' %} example-guide{% endif %}">
           {% assign opening = content | split: "</h1>" | first %}
           {% assign opening_tag = opening | append: "</h1>" %}
           {{ opening_tag }}
           {% if product != "" and page.url contains '/simple/' %}
           {% include tabs.html slug=product now="simple" %}
+          {% elsif product != "" and page.url contains '/examples/' %}
+          {% include tabs.html slug=product now="examples" %}
+          {% include contents.html html=content limit=6 %}
           {% elsif product != "" %}
           {% include tabs.html slug=product now="full" %}
           {% include contents.html html=content limit=4 %}

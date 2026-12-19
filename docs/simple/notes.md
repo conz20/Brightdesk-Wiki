@@ -20,4 +20,4 @@ Notes is for ideas, reminders and anything you want to remember.
 **What you should see:** Your notes are listed on the left. Click one to open it. If it does not open, click it again.
 {: .result }
 
-Ready for more? [Open the full Notes guide](../products/notes.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Notes examples with pictures](../examples/notes.html), [open the full Notes guide](../products/notes.html), or [choose another simple guide](index.html).

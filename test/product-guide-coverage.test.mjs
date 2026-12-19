@@ -100,6 +100,32 @@ test('product pictures match the recorded originals', () => {
   }
 });
 
+test('every product has worked examples, and each picture matches its record', () => {
+  const record = fs.readFileSync(path.join(root, 'docs', 'development', 'guide-evidence-register.md'), 'utf8');
+  const folder = path.join(root, 'docs', 'assets', 'images', 'examples');
+  const used = new Set();
+  for (const product of expected.keys()) {
+    const name = product.replace(/\.md$/, '');
+    const source = fs.readFileSync(path.join(root, 'docs', 'examples', product), 'utf8');
+    const examples = source.split(/^## /m).slice(1);
+    assert.ok(examples.length >= 4, name + ' needs at least four examples');
+    for (const example of examples) {
+      const title = name + ': ' + example.split('\n')[0];
+      assert.match(example, /<ol>\n  <li>/, title + ' needs numbered steps');
+      assert.match(example, /What you should see:/, title + ' must say what should happen');
+      const pictures = [...example.matchAll(/<a class="step-picture" href="([^"]+)"><img src="([^"]+)" alt="([^"]+)" width="1200" height="780" loading="lazy"><\/a>/g)];
+      assert.ok(pictures.length >= 1, title + ' needs a picture');
+      for (const [, href, src, alt] of pictures) {
+        assert.equal(href, src, title);
+        assert.ok(alt.length > 20, title + ' needs a useful picture description');
+        used.add(path.basename(src));
+      }
+    }
+  }
+  assert.deepEqual([...used].sort(), fs.readdirSync(folder).sort(), 'every picture is used, and every used picture exists');
+  for (const picture of used) assert.ok(record.includes(createHash('sha256').update(fs.readFileSync(path.join(folder, picture))).digest('hex')), picture + ' must match its evidence record');
+});
+
 test('published workflow diagrams match the canonical visual library', () => {
   for (const product of expected.keys()) {
     const name = product.replace(/\.md$/, '');

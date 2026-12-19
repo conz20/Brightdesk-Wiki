@@ -20,4 +20,4 @@ Database is for keeping the same details about lots of things, such as names and
 **What you should see:** The name appears in your table. Click **New record** to add the next one.
 {: .result }
 
-Ready for more? [Open the full Database guide](../products/database.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Database examples with pictures](../examples/database.html), [open the full Database guide](../products/database.html), or [choose another simple guide](index.html).

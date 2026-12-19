@@ -9,6 +9,7 @@ const read = path => fs.readFileSync(new URL(path, root), 'utf8');
 const products = ['pages','sheets','decks','notes','database','forms','lists','planner','to-do','workspace'];
 
 const simplePages = ['index', ...products].map(page => '/simple/' + page + '.html');
+const examplePages = ['index', ...products].map(page => '/examples/' + page + '.html');
 const technicalPages = ['index', 'system-overview', 'file-formats', 'data-and-privacy', ...products.map(product => 'products/' + product)]
   .map(page => '/technical/' + page + '.html');
 const layouts = ['_layouts/default.html', '_layouts/technical.html'];
@@ -36,7 +37,7 @@ test('one side list on every page reaches each product, its help pages and every
   const side = read('docs/_includes/side.html');
   const links = routes(side);
   for (const product of products) {
-    for (const page of ['/products/', '/simple/', '/technical/products/']) assert.ok(links.includes(page + product + '.html'), page + product);
+    for (const page of ['/products/', '/simple/', '/examples/', '/technical/products/']) assert.ok(links.includes(page + product + '.html'), page + product);
     assert.ok(side.includes("<details name=\"side-products\"{% if slug == '" + product + "'"), product + ' must open its own section');
   }
   for (const page of ['/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html', ...technicalPages]) assert.ok(links.includes(page), page);
@@ -64,10 +65,10 @@ test('search and the All documentation button come first in the side column of e
   assert.match(side, /<\/svg>All documentation<\/a>/);
 });
 
-test('the homepage gives every product its simple guide, full guide and technical reference', () => {
+test('the homepage gives every product its simple guide, examples, full guide and technical reference', () => {
   const home = read('docs/index.md');
   for (const product of products) {
-    for (const page of ['simple/', 'products/', 'technical/products/']) assert.ok(home.includes('<li><a href="' + page + product + '.html">'), page + product);
+    for (const page of ['simple/', 'examples/', 'products/', 'technical/products/']) assert.ok(home.includes('<li><a href="' + page + product + '.html">'), page + product);
   }
 });
 
@@ -86,7 +87,7 @@ test('guides have an On this page list and previous and next links', () => {
   }
   const pager = read('docs/_includes/pager.html');
   for (const product of products) {
-    for (const page of ['/simple/', '/products/', '/technical/products/']) assert.ok(pager.includes("{% when '" + page + product + ".html' %}"), page + product);
+    for (const page of ['/simple/', '/examples/', '/products/', '/technical/products/']) assert.ok(pager.includes("{% when '" + page + product + ".html' %}"), page + product);
   }
 });
 
@@ -109,7 +110,7 @@ test('every Help page searches the same approved list of pages in the browser', 
     const layout = readWithIncludes(name);
     const allowlist = block(layout, /assign public_help_paths = "([^"]+)"/).split('|');
     assert.deepEqual([...allowlist].sort(), [
-      ...simplePages, ...technicalPages, ...products.map(product => '/products/' + product + '.html'),
+      ...simplePages, ...examplePages, ...technicalPages, ...products.map(product => '/products/' + product + '.html'),
       '/everyday/index.html', '/customer-start-here.html', '/everyday/install-update.html',
       '/everyday/languages-and-spelling.html', '/everyday/troubleshooting.html', '/products/decks-slide-shows.html'
     ].sort(), name);

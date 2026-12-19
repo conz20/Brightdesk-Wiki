@@ -213,7 +213,7 @@ details[open] > summary > .arrow { transform: rotate(180deg); }
 .home-guides, .home-directory, .home-topics { max-width: 1240px; padding: 48px clamp(18px, 5vw, 72px) 0; }
 .home-topics { padding-bottom: 64px; }
 .content-card .home-guides h2, .content-card .home-directory h2, .content-card .home-topics h2 { margin: 0 0 18px; font-size: 1.75rem; }
-.content-card .help-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
+.content-card .help-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
 .content-card .help-cards li { max-width: none; padding: 0; }
 .help-cards a { display: block; height: 100%; padding: 20px 22px; border-radius: 16px; background: var(--page); color: var(--ink); text-decoration: none; }
 .help-cards a:hover { background: var(--accent-soft); }
@@ -250,6 +250,18 @@ details[open] > summary > .arrow { transform: rotate(180deg); }
 
 /* Pictures, tables and code */
 figure { margin: 0 0 20px; }
+.example-guide ol > li { max-width: none; padding-bottom: 16px; }
+.example-guide ol > li > p { margin: 0; }
+.step-picture { display: block; margin: 14px 0 8px; border-radius: 12px; }
+.step-picture img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.step-picture:hover img { border-color: var(--accent); }
+.content-card .example-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px; margin: 28px 0 0; padding: 0; list-style: none; }
+.content-card .example-cards > li { max-width: none; padding: 20px 22px; border-radius: 16px; background: var(--page); }
+.content-card .example-cards h2 { margin: 0 0 10px; font-size: 1.25rem; }
+.example-cards .home-product-link { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; }
+.example-cards .home-product-link:hover { color: var(--accent); }
+.content-card .example-cards ul { margin: 0; padding: 0; list-style: none; }
+.content-card .example-cards ul li { padding: 5px 0; line-height: 1.45; }
 .window-picture { display: block; border: 1px solid var(--line); border-radius: 12px; }
 .workflow-diagram-scroll { max-width: 100%; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
 .product-workflow-diagram { display: block; width: 100%; min-width: 720px; max-width: none; height: auto; }

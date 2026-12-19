@@ -20,4 +20,4 @@ Lists is for keeping track of things, such as books, tools or repairs.
 **What you should see:** Your item is in the list. Click **Add new item** to add more.
 {: .result }
 
-Ready for more? [Open the full Lists guide](../products/lists.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Lists examples with pictures](../examples/lists.html), [open the full Lists guide](../products/lists.html), or [choose another simple guide](index.html).

@@ -20,4 +20,4 @@ Planner is for bigger jobs with lots of steps, such as moving house.
 **What you should see:** Your task appears on the board as a card.
 {: .result }
 
-Ready for more? [Open the full Planner guide](../products/planner.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Planner examples with pictures](../examples/planner.html), [open the full Planner guide](../products/planner.html), or [choose another simple guide](index.html).

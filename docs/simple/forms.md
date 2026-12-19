@@ -21,4 +21,4 @@ Forms is for asking questions and keeping the answers on this computer.
 **What you should see:** The answer you typed is there. Forms stay on this computer. They are not put online.
 {: .result }
 
-Ready for more? [Open the full Forms guide](../products/forms.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the Forms examples with pictures](../examples/forms.html), [open the full Forms guide](../products/forms.html), or [choose another simple guide](index.html).

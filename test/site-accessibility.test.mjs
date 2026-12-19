@@ -172,6 +172,6 @@ test('directory landing pages use page headers and non-article wrappers', () => 
   const technicalIndex = fs.readFileSync(new URL('../docs/technical/index.md', import.meta.url), 'utf8');
   assert.match(everydayIndex, /<header class="portal-hero" aria-labelledby="everyday-title">/);
   assert.match(technicalIndex, /<header class="technical-hero" aria-labelledby="technical-title">/);
-  assert.ok(layout.includes('portal_page_paths = "/index.html|/everyday/index.html|/simple/index.html"'));
+  assert.ok(layout.includes('portal_page_paths = "/index.html|/everyday/index.html|/simple/index.html|/examples/index.html"'));
   assert.ok(technicalLayout.includes("page.url == '/technical/index.html'"));
 });

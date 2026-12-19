@@ -20,4 +20,4 @@ To Do is for the things you need to get done today.
 **What you should see:** Finished jobs move to **Completed**.
 {: .result }
 
-Ready for more? [Open the full To Do guide](../products/to-do.html), or [choose another simple guide](index.html).
+Ready for more? [Follow the To Do examples with pictures](../examples/to-do.html), [open the full To Do guide](../products/to-do.html), or [choose another simple guide](index.html).
