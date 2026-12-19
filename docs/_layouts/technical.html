@@ -44,6 +44,7 @@
     <div class="frame">
       {% include side.html %}
       <div class="page-column">
+        <div class="reading">
         <main id="main" class="technical-layout">
           {% if page.url == '/technical/index.html' %}
           <div class="content-card technical-card">
@@ -57,9 +58,12 @@
           {% if product != "" %}{% include tabs.html slug=product now="technical" %}{% endif %}
           {% include contents.html html=content limit=8 %}
           {{ content | remove_first: opening_tag }}
+          {% include pager.html %}
           </article>
           {% endif %}
         </main>
+        {% unless page.url == '/technical/index.html' %}{% include page-toc.html html=content %}{% endunless %}
+        </div>
         {% include footer.html %}
       </div>
     </div>

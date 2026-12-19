@@ -59,7 +59,7 @@ Every page has the same ways to get around.
 - Fix a problem
 - Technical reference
 
-**The side column:** a search bar, an **All documentation** button that goes back to the home page, then all ten products. Each one opens out to show its simple guide, getting started, step-by-step tasks, help with problems and technical reference.
+**The side column:** a search bar, an **All documentation** button that goes back to the home page, then all ten products, grouped by the kind of work they do. Each one opens out to show its own help pages. Longer pages also have an **On this page** list on wide screens.
 
 One search covers every page. It runs in the visitor's browser, and no account is needed.
 

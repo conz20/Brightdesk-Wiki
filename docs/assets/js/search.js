@@ -107,7 +107,57 @@ function showSideList() {
   if (side && !CSS.supports('selector(::details-content)') && matchMedia('(min-width: 861px)').matches) side.open = true;
 }
 
+/* Mark the part of the page being read, in "On this page" and in the side list. */
+export function currentSection(sections, line) {
+  let current = '';
+  for (const section of sections) if (section.top <= line) current = section.id;
+  return current;
+}
+
+function markCurrentSection() {
+  const samePage = link => link.pathname.replace(/\.html$/, '') === location.pathname.replace(/\.html$/, '');
+  const groups = ['.page-toc a', '.side-product details[open] a']
+    .map(selector => Array.from(document.querySelectorAll(selector)).filter(samePage))
+    .map(links => links.map(link => ({ link, id: decodeURIComponent(link.hash.slice(1)).replace(/^main$/, '') })))
+    .filter(entries => entries.length > 1);
+  if (!groups.length) return;
+  let waiting = false;
+  function update() {
+    waiting = false;
+    const line = document.querySelector('.site-header').offsetHeight + 60;
+    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    for (const entries of groups) {
+      const sections = entries.filter(entry => entry.id).map(entry => ({ id: entry.id, top: document.getElementById(entry.id)?.getBoundingClientRect().top ?? Infinity }));
+      const visible = sections.filter(section => section.top < innerHeight);
+      const current = atEnd && scrollY > 0 && visible.length ? visible.at(-1).id : currentSection(sections, line);
+      for (const { link, id } of entries) {
+        if (id === current) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+    }
+  }
+  function request() {
+    if (waiting) return;
+    waiting = true;
+    requestAnimationFrame(update);
+  }
+  addEventListener('scroll', request, { passive: true });
+  addEventListener('resize', request);
+  update();
+}
+
+function showCurrentProduct() {
+  const side = document.querySelector('.side');
+  const current = side?.querySelector('details[open]')?.parentElement;
+  if (!current || !matchMedia('(min-width: 861px)').matches) return;
+  const box = current.getBoundingClientRect();
+  const frame = side.getBoundingClientRect();
+  if (box.bottom > frame.bottom) side.scrollTop += Math.min(box.bottom - frame.bottom + 20, box.top - frame.top - 10);
+}
+
 if (typeof document !== 'undefined') {
   document.querySelectorAll('.help-search').forEach(initialiseHelpSearch);
   showSideList();
+  showCurrentProduct();
+  markCurrentSection();
 }

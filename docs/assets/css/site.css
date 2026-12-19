@@ -112,7 +112,7 @@ details[open] > summary > .arrow { transform: rotate(180deg); }
 .side-product details ul { margin: 2px 0 10px; padding: 0; }
 .side-product details a { min-height: 36px; padding: 3px 12px 3px 52px; color: var(--muted); font-size: 0.9375rem; }
 .side-product details a:hover { color: var(--ink); }
-.side-product details a[aria-current] { background: none; color: var(--accent); }
+.side-product details a[aria-current] { background: none; color: var(--accent); font-weight: 650; }
 @media (min-width: 861px) {
   @supports selector(::details-content) {
     .side > summary { display: none; }
@@ -134,6 +134,29 @@ details[open] > summary > .arrow { transform: rotate(180deg); }
 .search-results a { display: block; padding: 9px 12px; border-radius: 8px; color: var(--ink); line-height: 1.35; text-decoration: none; }
 .search-results a:hover, .search-results a:focus { background: var(--page); }
 .search-results small { display: block; color: var(--muted); font-size: 0.875rem; }
+
+/* On this page, and previous / next */
+.reading { display: grid; grid-template-columns: minmax(0, 1fr); }
+.page-toc { display: none; }
+@media (min-width: 1220px) {
+  .reading:has(.page-toc) { grid-template-columns: minmax(0, 1fr) 248px; }
+  .reading:has(.page-toc) .content-card { padding-right: 40px; }
+  .reading:has(.page-toc) .guide-contents { display: none; }
+  .page-toc { position: sticky; top: var(--bar); display: block; align-self: start; max-height: calc(100vh - var(--bar)); padding: 44px 24px 32px 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  .page-toc h2 { margin: 0 0 8px 12px; font-size: 0.9375rem; font-weight: 650; letter-spacing: 0; }
+  .page-toc ul { margin: 0; padding: 0; list-style: none; }
+  .page-toc a { display: block; padding: 5px 12px; border-radius: 8px; color: var(--muted); font-size: 0.9375rem; line-height: 1.4; text-decoration: none; }
+  .page-toc .toc-sub a { padding-left: 26px; font-size: 0.875rem; }
+  .page-toc a:hover { color: var(--ink); }
+  .page-toc a[aria-current] { background: var(--page); color: var(--brand-dark); font-weight: 600; }
+}
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 56px; }
+.pager a { padding: 16px 20px; border-radius: 14px; background: var(--page); color: var(--ink); text-decoration: none; }
+.pager a:hover { background: var(--accent-soft); }
+.pager small, .pager strong { display: block; line-height: 1.4; }
+.pager small { color: var(--muted); font-size: 0.9375rem; }
+.pager strong { font-weight: 650; }
+.pager-next { grid-column: 2; text-align: right; }
 
 /* Pages */
 .content-card { position: relative; max-width: calc(780px + 2 * clamp(18px, 5vw, 72px)); padding: 36px clamp(18px, 5vw, 72px) 56px; border-radius: 0; }
@@ -284,6 +307,6 @@ blockquote { margin: 20px 0; padding: 14px 20px; border-radius: 12px; background
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 @media print {
-  .site-header, .side-column, .guide-tabs, .guide-contents, .footer-links { display: none; }
+  .site-header, .side-column, .guide-tabs, .guide-contents, .page-toc, .pager, .footer-links { display: none; }
   .frame { display: block; }
 }

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { readWithIncludes } from './read-layout.mjs';
-import { searchTopics } from '../docs/assets/js/search.js';
+import { currentSection, searchTopics } from '../docs/assets/js/search.js';
 
 const root = new URL('..', import.meta.url);
 const read = path => fs.readFileSync(new URL(path, root), 'utf8');
@@ -37,7 +37,7 @@ test('one side list on every page reaches each product, its help pages and every
   const links = routes(side);
   for (const product of products) {
     for (const page of ['/products/', '/simple/', '/technical/products/']) assert.ok(links.includes(page + product + '.html'), page + product);
-    assert.ok(side.includes("{% if slug == '" + product + "' %} open"), product + ' must open its own section');
+    assert.ok(side.includes("<details name=\"side-products\"{% if slug == '" + product + "'"), product + ' must open its own section');
   }
   for (const page of ['/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html', ...technicalPages]) assert.ok(links.includes(page), page);
   for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include side.html %}'), name);
@@ -46,7 +46,7 @@ test('one side list on every page reaches each product, its help pages and every
 test('the section links in the side list exist in every product guide', () => {
   for (const product of products) {
     const guide = read('docs/products/' + product + '.md');
-    for (const heading of ['Getting started', 'Workflows', 'Troubleshooting and common questions']) assert.ok(guide.includes('\n## ' + heading + '\n'), product + ': ' + heading);
+    for (const heading of ['Getting started', 'Workflows', 'Troubleshooting and common questions', 'Current feature boundaries']) assert.ok(guide.includes('\n## ' + heading + '\n'), product + ': ' + heading);
   }
 });
 
@@ -69,6 +69,32 @@ test('the homepage gives every product its simple guide, full guide and technica
   for (const product of products) {
     for (const page of ['simple/', 'products/', 'technical/products/']) assert.ok(home.includes('<li><a href="' + page + product + '.html">'), page + product);
   }
+});
+
+test('the side list groups the ten products by the kind of work they do', () => {
+  const side = read('docs/_includes/side.html');
+  const titles = [...side.matchAll(/<h2>([^<]+)<\/h2>/g)].map(match => match[1]);
+  assert.deepEqual(titles, ['Create and share', 'Work with information', 'Plan and organise', 'For every product', 'Reference']);
+  assert.equal(side.match(/class="side-product /g).length, 10);
+});
+
+test('guides have an On this page list and previous and next links', () => {
+  for (const name of layouts) {
+    const layout = read('docs/' + name);
+    assert.ok(layout.includes('{% include page-toc.html html=content %}'), name);
+    assert.ok(layout.includes('{% include pager.html %}'), name);
+  }
+  const pager = read('docs/_includes/pager.html');
+  for (const product of products) {
+    for (const page of ['/simple/', '/products/', '/technical/products/']) assert.ok(pager.includes("{% when '" + page + product + ".html' %}"), page + product);
+  }
+});
+
+test('the marked section is the last heading that has reached the top of the page', () => {
+  const sections = [{ id: 'one', top: -300 }, { id: 'two', top: 80 }, { id: 'three', top: 600 }];
+  assert.equal(currentSection(sections, 100), 'two');
+  assert.equal(currentSection(sections, 700), 'three');
+  assert.equal(currentSection([{ id: 'one', top: 400 }], 100), '');
 });
 
 test('a wrong address gets a help page whose links work from any folder', () => {

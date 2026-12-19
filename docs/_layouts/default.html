@@ -45,6 +45,7 @@
     <div class="frame">
       {% include side.html %}
       <div class="page-column">
+        <div class="reading">
         <main id="main" class="main-content{% if page.url == '/index.html' %} main-content-home{% endif %}">
           {% if portal_page_paths contains page.url %}
           <div class="content-card{% if page.url == '/index.html' %} content-card-home{% endif %}">
@@ -70,9 +71,12 @@
           {% if page.status %}<p class="guide-status">Guide status: {{ page.status | escape }}.</p>{% endif %}
           {% endif %}
           {{ content | remove_first: opening_tag }}
+          {% include pager.html %}
           </article>
           {% endif %}
         </main>
+        {% unless portal_page_paths contains page.url %}{% include page-toc.html html=content %}{% endunless %}
+        </div>
         {% include footer.html %}
       </div>
     </div>
