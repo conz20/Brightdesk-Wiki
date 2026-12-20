@@ -17,6 +17,8 @@ Workspace is for keeping everything about one project together.
 3. Click **Text**.
 4. Type your notes.
 
+<figure><a class="step-picture" href="../assets/images/guides/simple-workspace.png"><img src="../assets/images/guides/simple-workspace.png" alt="A project page with a few words on it in Workspace" width="1200" height="780" loading="lazy"></a></figure>
+
 **What you should see:** Your page is listed on the left, ready to open again.
 {: .result }
 

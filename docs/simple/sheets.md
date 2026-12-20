@@ -17,6 +17,8 @@ Sheets is for sums, budgets and lists of numbers. Each box is called a cell.
 3. Type **10** and press **Enter**. Then do the same with **20** and **30**.
 4. In the next box down, type **=SUM(A1:A3)** and press **Enter**.
 
+<figure><a class="step-picture" href="../assets/images/guides/simple-sheets.png"><img src="../assets/images/guides/simple-sheets.png" alt="Sheets with 10, 20 and 30 in a column and the total, 60, underneath" width="1200" height="780" loading="lazy"></a></figure>
+
 **What you should see:** The box shows 60. Sheets added the three numbers for you.
 {: .result }
 

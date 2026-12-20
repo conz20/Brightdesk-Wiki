@@ -15,7 +15,9 @@ permalink: /products/lists.html
 
 Use Lists to keep track of things: stock, contacts, bills, books, or anything else with a few facts about each one.
 
-Would you rather see it done? Open the [Lists examples](../examples/lists.html). There are 8, each with a picture of the finished result.
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [Lists examples](../examples/lists.html). There are 8.
 
 ## Getting started
 
@@ -25,6 +27,8 @@ Would you rather see it done? Open the [Lists examples](../examples/lists.html).
 2. Choose **Empty list**, or a ready-made one such as **Contacts** or **Costs and bills**.
 3. Type a name and choose **Create list**.
 
+<figure><a class="step-picture" href="../assets/images/guides/lists-1.png"><img src="../assets/images/guides/lists-1.png" alt="The New list box in Lists with ready-made lists to choose from" width="1200" height="780" loading="lazy"></a></figure>
+
 An empty list starts with five columns: **Title**, **Status**, **Priority**, **Due date** and **Notes**.
 
 ### Add an item
@@ -32,6 +36,8 @@ An empty list starts with five columns: **Title**, **Status**, **Priority**, **D
 1. Choose **Add new item**.
 2. Fill in the boxes on the right.
 3. Choose **Save**.
+
+<figure><a class="step-picture" href="../assets/images/guides/lists-2.png"><img src="../assets/images/guides/lists-2.png" alt="The New item boxes in Lists with a title typed in" width="1200" height="780" loading="lazy"></a></figure>
 
 Click an item at any time to change it.
 
@@ -49,6 +55,8 @@ Click an item at any time to change it.
 2. Type straight into the boxes.
 3. Choose **Exit grid view** when you have finished.
 
+<figure><a class="step-picture" href="../assets/images/guides/lists-3.png"><img src="../assets/images/guides/lists-3.png" alt="A list in grid view in Lists, where every box can be typed in" width="1200" height="780" loading="lazy"></a></figure>
+
 Your changes are saved as you type.
 
 ### Add a column
@@ -56,6 +64,8 @@ Your changes are saved as you type.
 1. Choose **Add column**.
 2. Type a name, then choose what it holds, such as **Text**, **Number**, **Date**, **Choice** or **Yes or No**.
 3. Choose **Add column**.
+
+<figure><a class="step-picture" href="../assets/images/guides/lists-4.png"><img src="../assets/images/guides/lists-4.png" alt="The Add a column boxes in Lists with a name typed in" width="1200" height="780" loading="lazy"></a></figure>
 
 Click a column heading to rename, hide, sort or group by it.
 
@@ -66,6 +76,8 @@ Click a column heading to rename, hide, sort or group by it.
 3. Choose **Gallery** to see a card for each item.
 4. Choose **All items** to go back.
 
+<figure><a class="step-picture" href="../assets/images/guides/lists-5.png"><img src="../assets/images/guides/lists-5.png" alt="A list shown as a board of cards in Lists" width="1200" height="780" loading="lazy"></a></figure>
+
 The items stay the same. Only the way you see them changes.
 
 ### Show only some items
@@ -73,6 +85,8 @@ The items stay the same. Only the way you see them changes.
 1. Choose **Filter**, then **Add a filter**.
 2. Choose a column and what to look for.
 3. Choose **Save view** to keep it under a name.
+
+<figure><a class="step-picture" href="../assets/images/guides/lists-6.png"><img src="../assets/images/guides/lists-6.png" alt="A filter in Lists that finds items with the word garden" width="1200" height="780" loading="lazy"></a></figure>
 
 To find one thing quickly, type a word in **Search this list** instead.
 
@@ -82,12 +96,16 @@ To find one thing quickly, type a word in **Search this list** instead.
 2. Pick a CSV or Excel file.
 3. Check the columns, then make the list.
 
+<figure><a class="step-picture" href="../assets/images/guides/lists-7.png"><img src="../assets/images/guides/lists-7.png" alt="The Import button in Lists" width="1200" height="780" loading="lazy"></a></figure>
+
 Each line becomes an item. Files can be up to 50 MB.
 
 ### Rename or delete a list
 
 1. Open the list. Choose **Rename** (the pencil) and type a new name.
 2. To remove it, choose **Delete list** (the bin).
+
+<figure><a class="step-picture" href="../assets/images/guides/lists-8.png"><img src="../assets/images/guides/lists-8.png" alt="The Rename button beside the name of a list in Lists" width="1200" height="780" loading="lazy"></a></figure>
 
 Lists asks first, because this will remove the list and all its records.
 
@@ -107,7 +125,7 @@ Lists keeps everything on this computer. It does not share lists online or conne
 
 ## Guide status
 
-**Needs review.** These steps were checked in Lists running on Linux in December 2026. The check did not cover the file window in “Bring in a list you already have”. They still need to be checked in an installed copy on Windows, Mac and Linux.
+**Needs review.** These steps were checked in Lists running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover the file window in “Bring in a list you already have”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

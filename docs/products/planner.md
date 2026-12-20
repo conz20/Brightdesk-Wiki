@@ -15,7 +15,9 @@ permalink: /products/planner.html
 
 Use Planner to turn a project into tasks, then see who is doing what and by when.
 
-Would you rather see it done? Open the [Planner examples](../examples/planner.html). There are 9, each with a picture of the finished result.
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [Planner examples](../examples/planner.html). There are 9.
 
 ## Getting started
 
@@ -25,12 +27,16 @@ Would you rather see it done? Open the [Planner examples](../examples/planner.ht
 2. Type a name. Keep **Blank plan**, or pick a ready-made one such as **Event** or **Moving house**.
 3. Choose **Create**.
 
+<figure><a class="step-picture" href="../assets/images/guides/planner-1.png"><img src="../assets/images/guides/planner-1.png" alt="The New plan box in Planner with a name typed in" width="1200" height="780" loading="lazy"></a></figure>
+
 A blank plan starts with one bucket called **To do**. A bucket is a column of tasks.
 
 ### Add a bucket
 
 1. Choose **Add bucket**.
 2. Type a name and choose **Add**.
+
+<figure><a class="step-picture" href="../assets/images/guides/planner-2.png"><img src="../assets/images/guides/planner-2.png" alt="A plan in Planner with two buckets" width="1200" height="780" loading="lazy"></a></figure>
 
 Use buckets for stages, people or places.
 
@@ -40,6 +46,8 @@ Use buckets for stages, people or places.
 2. Type what needs doing.
 3. Choose the bucket, the priority, the progress and the dates. Type who it is for.
 4. Choose **Add task** at the bottom.
+
+<figure><a class="step-picture" href="../assets/images/guides/planner-3.png"><img src="../assets/images/guides/planner-3.png" alt="The New task boxes in Planner, filled in" width="1200" height="780" loading="lazy"></a></figure>
 
 The task is a card in its bucket.
 
@@ -57,6 +65,8 @@ The task is a card in its bucket.
 2. Change anything you like. You can also add a checklist, labels, files and comments.
 3. Close the details when you have finished.
 
+<figure><a class="step-picture" href="../assets/images/guides/planner-4.png"><img src="../assets/images/guides/planner-4.png" alt="The details of a task in Planner, open on the right" width="1200" height="780" loading="lazy"></a></figure>
+
 Drag a card to move it to another bucket. Click its circle when it is done.
 
 ### Look at your plan in other ways
@@ -67,6 +77,8 @@ Drag a card to move it to another bucket. Click its circle when it is done.
 4. Choose **Charts** to see how the plan is going.
 5. Choose **Board** to go back.
 
+<figure><a class="step-picture" href="../assets/images/guides/planner-5.png"><img src="../assets/images/guides/planner-5.png" alt="The Charts view of a plan in Planner" width="1200" height="780" loading="lazy"></a></figure>
+
 It is the same plan each time, shown in a different way.
 
 ### Find a task
@@ -74,11 +86,15 @@ It is the same plan each time, shown in a different way.
 1. Type a word in **Search tasks** at the top.
 2. To narrow the board, choose a value under **All progress** or **All priorities**.
 
+<figure><a class="step-picture" href="../assets/images/guides/planner-6.png"><img src="../assets/images/guides/planner-6.png" alt="A search in Planner that finds one task" width="1200" height="780" loading="lazy"></a></figure>
+
 Choose **All progress** or **All priorities** again to see everything.
 
 ### Remove a bucket
 
-1. Choose the **×** on the bucket and agree.
+1. Point to the name of the bucket. Choose the **×** that appears and agree.
+
+<figure><a class="step-picture" href="../assets/images/guides/planner-7.png"><img src="../assets/images/guides/planner-7.png" alt="The small cross that removes a bucket in Planner" width="1200" height="780" loading="lazy"></a></figure>
 
 Its tasks are kept and moved to another remaining bucket. A plan needs one bucket, so you cannot delete its final bucket.
 
@@ -98,7 +114,7 @@ Planner keeps everything on this computer. It does not share plans online or sen
 
 ## Guide status
 
-**Needs review.** These steps were checked in Planner running on Linux in December 2026. They still need to be checked in an installed copy on Windows, Mac and Linux.
+**Needs review.** These steps were checked in Planner running on Linux in December 2026, and the pictures were taken at the same time. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

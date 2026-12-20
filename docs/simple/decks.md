@@ -18,6 +18,8 @@ Decks is for showing your ideas on a screen, one slide at a time.
 4. Click **Slide Show**, then **From beginning**.
 5. Press the right arrow key for the next slide. Press **Esc** to stop.
 
+<figure><a class="step-picture" href="../assets/images/guides/simple-decks.png"><img src="../assets/images/guides/simple-decks.png" alt="Two slides in Decks, with the Slide Show tab open" width="1200" height="780" loading="lazy"></a></figure>
+
 **What you should see:** Your slides fill the screen, one after the other.
 {: .result }
 

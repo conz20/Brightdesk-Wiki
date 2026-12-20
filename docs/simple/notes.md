@@ -17,6 +17,8 @@ Notes is for ideas, reminders and anything you want to remember.
 3. Click underneath and type your note.
 4. For another note, click **Add page**.
 
+<figure><a class="step-picture" href="../assets/images/guides/simple-notes.png"><img src="../assets/images/guides/simple-notes.png" alt="A shopping note in Notes" width="1200" height="780" loading="lazy"></a></figure>
+
 **What you should see:** Your notes are listed on the left. Click one to open it. If it does not open, click it again.
 {: .result }
 

@@ -17,6 +17,8 @@ Planner is for bigger jobs with lots of steps, such as moving house.
 3. Click **Add task**.
 4. Type something you need to do, then click **Add task** at the bottom.
 
+<figure><a class="step-picture" href="../assets/images/guides/simple-planner.png"><img src="../assets/images/guides/simple-planner.png" alt="One task on the board in Planner" width="1200" height="780" loading="lazy"></a></figure>
+
 **What you should see:** Your task appears on the board as a card.
 {: .result }
 

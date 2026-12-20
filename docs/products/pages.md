@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Pages
-description: Find practical help for Brightdesk Pages, including creating documents, writing and formatting content, saving files and working with supported document formats.
+description: Write, format, check and print documents in Brightdesk Pages.
 status: Needs review
+checked: December 2026
 permalink: /products/pages.html
 ---
 
@@ -12,16 +13,32 @@ permalink: /products/pages.html
 
 ## Overview
 
-Use Pages to write letters, reports and other text documents.
+Use Pages to write letters, reports, newsletters and anything else made of words.
+
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [Pages examples](../examples/pages.html). There are 9.
 
 ## Getting started
 
-### Create a document
+### Start a document
 
-1. Open Brightdesk Pages. A new document opens in the writing workspace.
-2. Select the title field, which starts as **Untitled document**, and enter a name.
-3. Click in the document writing area and start typing.
-4. Your edits are saved locally as you work. Check the status at the top of the workspace.
+1. Click **Untitled document** at the top and type a name.
+2. Click the page and type. Press **Enter** to start a new line.
+
+<figure><a class="step-picture" href="../assets/images/guides/pages-1.png"><img src="../assets/images/guides/pages-1.png" alt="A named document in Pages with a few lines typed in it" width="1200" height="780" loading="lazy"></a></figure>
+
+Pages saves on this computer as you go. If nothing shows when you type in a new document, see [Why can I not type in a new document?](#troubleshooting-and-common-questions).
+
+### Add a title and headings
+
+1. Click anywhere in the first line.
+2. On the **Home** tab, choose **Title** in the styles.
+3. Click each short heading and choose **Heading 1**.
+
+<figure><a class="step-picture" href="../assets/images/guides/pages-2.png"><img src="../assets/images/guides/pages-2.png" alt="A document in Pages with a title and two headings" width="1200" height="780" loading="lazy"></a></figure>
+
+Your headings also show in the **Navigation** list on the left. Click one to go straight to it.
 
 ## Workflows
 
@@ -31,91 +48,92 @@ Use Pages to write letters, reports and other text documents.
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Format your writing
+### Change how words look
 
-1. Select the text you want to format.
-2. Open the **Home** tab.
-3. Choose **Bold**, **Italic** or **Underline**.
-4. Choose **Heading 1** or **Heading 2** to create a heading.
-5. Use **Bullets**, **Numbering** or **Quote** to format paragraphs.
-6. Use **Undo** or **Redo** when you need to step backwards or forwards through an edit.
+1. Double-click a word, or drag across a few words to select them.
+2. On the **Home** tab, choose **Bold**, **Italic**, **Underline**, a colour or a font.
 
-### Insert content
+<figure><a class="step-picture" href="../assets/images/guides/pages-3.png"><img src="../assets/images/guides/pages-3.png" alt="A bold word in Pages" width="1200" height="780" loading="lazy"></a></figure>
 
-Open **Insert** and choose one of the available options:
+Choose **Clear formatting** to go back to plain words.
 
-- **Table 2 × 2** to insert a small table.
-- **Horizontal line** to separate sections.
-- **Date** to insert the current date at the cursor.
+### Add a table, a picture or a chart
+
+1. Click at the end of your text and press **Enter**.
+2. Open the **Insert** tab.
+3. Choose **Table**, **Pictures** or **Chart**. For a table, move across the squares to pick a size, then click.
+
+<figure><a class="step-picture" href="../assets/images/guides/pages-4.png"><img src="../assets/images/guides/pages-4.png" alt="A table of dates and jobs in Pages" width="1200" height="780" loading="lazy"></a></figure>
+
+Click any box in a table to type in it.
 
 ### Set up the page
 
-1. Open **Layout**.
-2. Under **Page setup**, choose a **Paper** size: A4, US Letter or US Legal.
-3. Choose **Orientation**: Portrait or Landscape.
-4. Choose a **Margins** preset: Normal, Narrow, Moderate or Wide.
+1. Open the **Layout** tab.
+2. Choose **Margins**, then one of the sizes, such as **Narrow**.
+3. Choose **Size** for the paper, or **Orientation** to turn the page sideways.
 
-### Review and view your document
+<figure><a class="step-picture" href="../assets/images/guides/pages-5.png"><img src="../assets/images/guides/pages-5.png" alt="The Layout tab in Pages, with Margins, Orientation and Size" width="1200" height="780" loading="lazy"></a></figure>
 
-- Open **Review** and choose **Word count** to see the number of words.
-- Use **Spell check** to switch the editor's spell-check setting on or off.
-- Open **View** to change the zoom or switch **Focus mode** on or off.
+The whole document moves to fit.
 
-### Save and export your document
+### Find and change a word
 
-- Choose **Save project** to save Brightdesk project data.
-- Choose **Open** to open supported existing project or document data.
-- Choose **Export** in the top bar to see the document formats available in your installed version.
-- To create a PDF copy, open **Home** and choose **PDF** in the **Export** group.
+1. On the **Home** tab, choose **Find**.
+2. Type the word to look for, then the word to use instead.
+3. Choose **Replace all**.
 
-### Try this example: write a meeting note
+<figure><a class="step-picture" href="../assets/images/guides/pages-6.png"><img src="../assets/images/guides/pages-6.png" alt="The find and replace boxes in Pages, filled in" width="1200" height="780" loading="lazy"></a></figure>
 
-1. Give the document the name **Team meeting notes**.
-2. Add a **Heading 1** called **Topics**.
-3. Write three bullet points for the things you want to discuss.
-4. Bold the most important action.
-5. Choose **Save project** to keep the editable Brightdesk project.
+Choose **Undo** at the top if you change your mind.
 
-**What you should have:** a short meeting document with a clear heading, bullet points and one highlighted action.
-### More examples to try
+### Check your writing
 
-#### Write a formal letter
+1. Open the **Review** tab.
+2. Choose **Spell check** to look for spelling mistakes, or **Grammar** to check your sentences.
+3. Choose **Word count** to see how much you have written.
 
-1. Create a document and give it a clear name, such as **Letter to the landlord**.
-2. Type the date, greeting, main message and sign-off in the writing area.
-3. Select the letter's heading or important sentence and use **Bold** if it helps the reader.
-4. Open **Layout** and choose **A4**, **Portrait** and a margin preset.
-5. Choose **Save project** to keep an editable Brightdesk copy.
-6. To make a PDF copy, choose **Home → PDF** in the **Export** group.
+<figure><a class="step-picture" href="../assets/images/guides/pages-7.png"><img src="../assets/images/guides/pages-7.png" alt="The word count box in Pages" width="1200" height="780" loading="lazy"></a></figure>
 
-**What you should have:** a named letter with a page size and a saved editable copy. The PDF is a separate copy.
+The word count also shows at the bottom of the window.
 
-#### Prepare a short report
+### Leave a comment or show your changes
 
-1. Create a document called **Monthly progress report**.
-2. Add a **Heading 1** for the report title.
-3. Use **Heading 2** for sections such as **Completed**, **In progress** and **Next steps**.
-4. Use bullet points under each section.
-5. Open **Review → Word count** to check the length.
-6. Save the project. Choose **Home → PDF** when you need a shareable PDF copy.
+1. Select the words you want to talk about.
+2. Open the **Review** tab and choose **New comment**. Type it and choose **Comment**.
+3. Choose **Track changes** to mark every change you make from now on.
 
-**What you should have:** a report with clear sections, a word count and an editable project copy.
+<figure><a class="step-picture" href="../assets/images/guides/pages-8.png"><img src="../assets/images/guides/pages-8.png" alt="A comment beside the page in Pages" width="1200" height="780" loading="lazy"></a></figure>
+
+**Accept** keeps a marked change. **Reject** takes it out.
+
+### Print, save or send a copy
+
+1. Choose **File**.
+2. Choose **Save as** for a **Brightdesk project**, a **Word document** or a **PDF document**.
+3. Choose **Export** for more kinds of file, or **Print** to see the pages before you print.
+
+<figure><a class="step-picture" href="../assets/images/guides/pages-9.png"><img src="../assets/images/guides/pages-9.png" alt="The Save as choices in Pages" width="1200" height="780" loading="lazy"></a></figure>
+
+Keep a **Brightdesk project** copy if you plan to carry on writing.
 
 ## Troubleshooting and common questions
 
-**How do I make a PDF?** Choose **Home**, then **PDF** in the **Export** group. The general **Export** menu may offer other formats.
+**How do I make a PDF?** Choose **File**, then **Save as**, then **PDF document**.
 
-**How do I keep editing later?** Choose **Save project** and keep the Brightdesk project file. A PDF is a separate output copy, not the editable project.
+**How do I carry on with my document later?** Choose **File**, then **Open**. Documents you had open before are under **Recent**.
 
-**Why did formatting change?** Select the text first, then apply the formatting command. Imported documents may not preserve every advanced layout feature.
+**Why does my Word document look a little different?** Pages keeps most things, but not everything Word can do. Keep the original until you are happy with the copy.
+
+**Why can I not type in a new document?** In the version checked for this guide, a new, empty document did not take typing. It is a known fault, not something you did wrong.
 
 ## Current feature boundaries
 
-Pages provides core document writing, formatting and page setup. It is not full word-processor feature parity. Advanced page-layout tools, macros, collaboration and perfect round-trip conversion are not promised.
+Pages keeps everything on this computer. It does not do everything Word does, and it does not let several people write at once. A long paragraph or table is not split across two pages. In the version checked for this guide, a new, empty document did not take typing. For this guide, the first empty line was put in by script, and everything after it was typed.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Pages interface and source. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Pages running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover the file windows and a real printer in “Print, save or send a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

@@ -1,73 +1,60 @@
 ---
 layout: default
 title: Languages and spelling
-description: Choose a Brightdesk display language, install an official spelling dictionary and check a document.
+description: Change the language Brightdesk uses, choose a spelling language and see which dictionaries are ready.
 status: Source-confirmed
 permalink: /everyday/languages-and-spelling.html
 ---
 
 # Languages and spelling
 
-Brightdesk separates the language used by its menus from the language used to check your writing. You can choose these separately.
+Brightdesk has two language settings. One is for its menus and buttons. The other is for checking your spelling. They do not have to match.
 
-Display-language packs and spelling dictionaries are obtained through the official Brightdesk language controls. Do not download dictionary files from third-party sites.
-
-## Open the language controls
+## Open the language settings
 
 1. Open Brightdesk Suite.
-2. Select the **Settings** cogwheel in the top-right corner.
-3. Choose **Languages & dictionaries**.
+2. Choose the cogwheel at the top right.
 
-## Change the display language
+## Change the menus and buttons
 
 1. Find **Display language**.
-2. Choose a language that appears under the installed languages.
-3. To add another one, find it under **Available language packs** and choose **Install**.
-4. When the pack appears under **Installed language packs**, select it as the display language.
+2. Choose a language from the list.
 
-The display language changes Brightdesk menus, labels and messages. The change applies straight away.
+<figure><a class="step-picture" href="../assets/images/guides/suite-5.png"><img src="../assets/images/guides/suite-5.png" alt="Language settings in Brightdesk Suite, with Display language and Proofing language" width="1200" height="780" loading="lazy"></a></figure>
 
-## Choose a proofing language
+The menus change straight away. The list shows only the languages you have installed.
 
-The proofing language is separate from the display language. It tells the spelling checker which language to use for the open document.
+## Add another language
+
+1. Scroll down to **Available language packs**.
+2. Choose **Install** on the language you want.
+3. Go back to **Display language** and choose it.
+
+<figure><a class="step-picture" href="../assets/images/guides/suite-6.png"><img src="../assets/images/guides/suite-6.png" alt="French, German and Spanish under Available language packs in Brightdesk Suite" width="1200" height="780" loading="lazy"></a></figure>
+
+French, German and Spanish are on this list.
+
+## Choose a spelling language
 
 1. Find **Proofing language**.
-2. Choose the language you want to check.
-3. Read the status shown beside the selection. Availability can depend on the installed resources and your operating system.
+2. Choose the language you write in.
+3. Read the line underneath. It tells you whether spelling works for that language.
 
-## Install a spelling dictionary
+## Find a dictionary
 
-1. Find **Available spelling dictionaries**.
-2. Search for the language or region you need.
-3. Choose **Install** beside the matching dictionary.
-4. Check that it appears under **Installed spelling dictionaries**.
+1. Scroll down to **Available spelling dictionaries**.
+2. Type a language under **Find a language**.
 
-Only use the official Brightdesk catalogue and update route. A language name being visible in a menu does not, by itself, mean its spelling dictionary is installed.
+<figure><a class="step-picture" href="../assets/images/guides/suite-7.png"><img src="../assets/images/guides/suite-7.png" alt="A search for English in the list of spelling dictionaries in Brightdesk Suite" width="1200" height="780" loading="lazy"></a></figure>
 
-## Check spelling in a document
+**Can I install one now?** Not yet. The list shows 92 dictionaries, and each one says **Coming later**. Once a dictionary is ready, you can install it here.
 
-Spelling checks are available for open Pages, Sheets, Decks and Notes documents where the required dictionary is installed.
+## Common questions
 
-1. Open the document in its product.
-2. Return to **Settings → Languages & dictionaries** if you need to change the proofing language.
-3. Under **Check the current document**, choose an installed dictionary.
-4. Select **Check spelling**.
-5. Review the possible spelling issues and suggestions.
+**The menus changed, but spelling did not. Why?** They are separate settings. Change **Proofing language** too.
 
-The spelling check reports suggestions. It does not rewrite or change your document automatically.
+**Why are there no red lines under my mistakes?** On Windows and Linux, spelling needs a Brightdesk dictionary, and none has been released yet. A Mac uses its own spelling checker.
 
-## When a dictionary is unavailable
-
-**The language appears, but spelling is not available.** Check whether the matching item appears under **Installed spelling dictionaries**. If it is only in the available catalogue, install it first.
-
-**The proofing status says no dictionary.** Choose a language with an installed dictionary or install the required official dictionary pack.
-
-**The menus changed, but spelling did not.** Display language and proofing language are separate settings. Choose the proofing language as well.
-
-**The language is not listed.** Check the official Brightdesk language catalogue again when connected to the approved language-resource service. Do not substitute an unrelated dictionary download.
-
-## Technical detail
-
-Language packs provide interface translations. Spelling dictionaries provide proofing data. They are different resources and may have different availability. See [Technical Documentation](../technical/index.html) for system and data-boundary information.
+**Can I use a dictionary from another website?** No. Use only the ones in the Brightdesk list.
 
 [Back to Brightdesk Help](../index.html)

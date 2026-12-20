@@ -14,8 +14,10 @@ To Do is for the things you need to get done today.
 
 1. Open Brightdesk To Do and click **Add a task**.
 2. Type what you need to do and press **Enter**.
-3. When you have done it, tick the box beside it.
+3. When you have done it, click the circle beside it.
 4. Click **Completed** on the left to see what you have finished.
+
+<figure><a class="step-picture" href="../assets/images/guides/simple-to-do.png"><img src="../assets/images/guides/simple-to-do.png" alt="One finished job in the Completed list in To Do" width="1200" height="780" loading="lazy"></a></figure>
 
 **What you should see:** Finished jobs move to **Completed**.
 {: .result }
