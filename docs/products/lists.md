@@ -107,7 +107,7 @@ Each line becomes an item. Files can be up to 50 MB.
 
 <figure><a class="step-picture" href="../assets/images/guides/lists-8.png"><img src="../assets/images/guides/lists-8.png" alt="The Rename button beside the name of a list in Lists" width="1200" height="780" loading="lazy"></a></figure>
 
-Lists asks first, because this will remove the list and all its records.
+Lists asks first. The list and its items then wait in the **Recycle bin** for 30 days. Choose **Restore** there to bring them back.
 
 ## Troubleshooting and common questions
 
@@ -131,4 +131,4 @@ Lists keeps everything on this computer. It does not share lists online or conne
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Lists technical reference](../technical/products/lists.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

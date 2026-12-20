@@ -139,4 +139,4 @@ Pages keeps everything on this computer. It does not do everything Word does, an
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Pages technical reference](../technical/products/pages.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

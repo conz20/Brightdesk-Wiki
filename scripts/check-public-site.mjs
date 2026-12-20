@@ -458,7 +458,7 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
     if (Object.keys(structuredData).sort().join('|') !== expectedStructuredDataKeys.join('|') ||
         structuredData['@context'] !== 'https://schema.org' ||
         structuredData['@type'] !== 'WebSite' ||
-        structuredData.name !== 'Brightdesk Help' ||
+        structuredData.name !== 'Brightdesk Wiki' ||
         structuredData.url !== 'https://brightdesk-wiki.pages.dev/' ||
         structuredData.description !== 'Public, read-only customer help for Brightdesk desktop products.' ||
         structuredData.inLanguage !== 'en-AU') {

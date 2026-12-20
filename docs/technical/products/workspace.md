@@ -13,7 +13,7 @@ Workspace keeps project pages made of blocks. Everything you make stays on your 
 
 ## Kinds of block
 
-Text, heading, bulleted list, numbered list, checklist, table, voting table, progress tracker, board, code, picture, callout, quote and divider. Type `/` at the start of a line to choose one.
+Text, heading, bulleted list, numbered list, checklist, table, voting table, progress tracker, board, code, picture, callout, quote, table of contents and divider. Type `/` at the start of a line to choose one.
 
 ## Pages
 
@@ -21,6 +21,8 @@ Text, heading, bulleted list, numbered list, checklist, table, voting table, pro
 - Type `@` to mention a page, a person or a date.
 - Ready-made pages: Project brief, Meeting notes, Decision record, Procedure and Personal plan.
 - Comments with answers sit beside the page.
+- A page can have an icon and a cover, and can be added to your favourites.
+- Tables can sort, filter and add up.
 
 ## Personal and Business
 

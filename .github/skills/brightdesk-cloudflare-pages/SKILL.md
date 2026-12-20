@@ -1,9 +1,9 @@
 ---
 name: brightdesk-cloudflare-pages
-description: Use when setting up, configuring, deploying, or troubleshooting the existing Brightdesk Help site on Cloudflare Pages.
+description: Use when setting up, configuring, deploying, or troubleshooting the existing Brightdesk Wiki site on Cloudflare Pages.
 ---
 
-# Brightdesk Help on Cloudflare Pages
+# Brightdesk Wiki on Cloudflare Pages
 
 ## Scope
 

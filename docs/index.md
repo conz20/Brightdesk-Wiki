@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Brightdesk Help
+title: Brightdesk Wiki
 description: Clear, practical help for Brightdesk Suite and ten desktop products. Search everyday guides, browse products and open detailed technical references.
 permalink: /index.html
 ---

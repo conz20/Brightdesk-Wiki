@@ -122,4 +122,4 @@ Planner keeps everything on this computer. It does not share plans online or sen
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Planner technical reference](../technical/products/planner.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

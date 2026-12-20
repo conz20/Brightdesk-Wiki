@@ -128,4 +128,4 @@ To Do keeps everything on this computer. It does not share lists online or copy 
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk To Do technical reference](../technical/products/to-do.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

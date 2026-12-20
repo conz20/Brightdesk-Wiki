@@ -101,7 +101,7 @@ test('a missing Jekyll output link still fails when no Markdown source exists', 
 
 test('generated and vendored Markdown is excluded from the authored documentation check', t => {
   const rootDir = fixture(t);
-  fs.writeFileSync(path.join(rootDir, 'README.md'), '# Brightdesk Help\\n');
+  fs.writeFileSync(path.join(rootDir, 'README.md'), '# Brightdesk Wiki\\n');
 
   const vendored = path.join(rootDir, 'vendor', 'bundle', 'third-party');
   const generated = path.join(rootDir, '_site', 'generated');

@@ -13,7 +13,7 @@ Planner keeps plans, buckets and tasks. Everything you make stays on your comput
 
 ## What a task holds
 
-Title, description, bucket, priority, progress, start and due dates, who it is for, labels, a checklist, files, comments, a repeat, tasks it waits for, and fields of your own.
+Title, description, bucket, priority, progress, start and due dates, who it is for, labels, a checklist, smaller tasks inside it, files, comments, a repeat, tasks it waits for, its history, and fields of your own.
 
 ## Views
 
@@ -24,6 +24,8 @@ Title, description, bucket, priority, progress, start and due dates, who it is f
 | Schedule | A month calendar |
 | Timeline | Bars across days, weeks or months, with milestones and the critical path |
 | Sprints | A backlog beside your sprints |
+| People | Each person's tasks beside each other |
+| Goals | What the plan is for, and how far each goal is |
 | Charts | Progress by bucket, priority and person |
 
 ## Tasks that wait
@@ -34,7 +36,7 @@ The timeline draws a line between two tasks that depend on each other. A task th
 
 | What Brightdesk does | Kinds of file |
 | --- | --- |
-| Opens | Nothing. Plans are made in Planner. |
+| Opens | Microsoft Project files (`.mpp` from Project 2007 or later, and `.xml`) |
 | Saves a copy as | PDF and the plan as CSV |
 
 To save a copy, choose **File**, then **Export**.
@@ -43,6 +45,7 @@ To save a copy, choose **File**, then **Export**.
 
 ## Limits
 
+- From a Microsoft Project file, costs, baselines and some kinds of link are left out. A file with a password is not opened.
 - A plan needs at least one bucket. When you remove a bucket, its tasks move to another one.
 - A name on a task is only words. Planner does not send that person a message.
 - Attached files can be up to 25 MB each.

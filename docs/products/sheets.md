@@ -128,4 +128,4 @@ Sheets keeps everything on this computer. It does not run Excel macros. An Excel
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Sheets technical reference](../technical/products/sheets.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

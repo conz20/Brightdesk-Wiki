@@ -138,4 +138,4 @@ Notes keeps everything on this computer. It does not share notebooks online or l
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Notes technical reference](../technical/products/notes.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

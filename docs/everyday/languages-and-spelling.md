@@ -57,4 +57,4 @@ French, German and Spanish are on this list.
 
 **Can I use a dictionary from another website?** No. Use only the ones in the Brightdesk list.
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

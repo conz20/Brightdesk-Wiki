@@ -111,4 +111,4 @@ Each product also has its own **File** menu. Use that one when you are already w
 | **Source-confirmed** | The program does this, but the whole job has not been tested in an installed copy. |
 | **Needs review** | The page still has to be checked in an installed copy. |
 
-[Back to Brightdesk Help](index.html)
+[Back to Brightdesk Wiki](index.html)

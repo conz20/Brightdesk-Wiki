@@ -124,4 +124,4 @@ Workspace keeps everything on this computer. It does not share pages online or l
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Workspace technical reference](../technical/products/workspace.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

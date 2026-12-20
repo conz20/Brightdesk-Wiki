@@ -44,7 +44,7 @@ test('help layout exposes navigation, skip link and social metadata', () => {
   assert.match(layout, /<nav aria-label="Products and topics">/);
   assert.match(layout, /<main id="main" class="main-content/);
   assert.ok(layout.includes("main-content-home"), 'Homepage layout must apply its dedicated width and content styling');
-  assert.ok(layout.includes("Brightdesk Help Centre | Brightdesk Suite Guides"), "Homepage browser and social title must describe the Help centre");
+  assert.ok(layout.includes("Brightdesk Wiki | Brightdesk Suite Guides"), "Homepage browser and social title must describe the Help centre");
   assert.match(layout, /<div class="help-search" role="search" aria-labelledby="\{\{ field \}\}-label">/);
   assert.doesNotMatch(layout, /<section class="help-search"/);
   assert.ok(layout.includes('rel="canonical" href="{{ page.url | absolute_url }}"'));
@@ -155,7 +155,7 @@ test('homepage exposes one primary heading and named section landmarks', () => {
   assert.match(homepage, /<section class="home-directory" aria-labelledby="directory-title">/);
   assert.match(homepage, /<section class="home-guides" aria-labelledby="guides-title">/);
   assert.ok(homepage.includes('href="simple/index.html"'), 'The homepage must lead beginners to the simple guides');
-  assert.ok(layout.includes('Brightdesk Help is free to read, with no account.'));
+  assert.ok(layout.includes('Brightdesk Wiki is free to read, with no account.'));
 });
 
 test('homepage description is long enough to explain the Help site in search results', () => {

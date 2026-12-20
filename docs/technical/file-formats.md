@@ -20,7 +20,7 @@ This page lists the kinds of file each product opens and saves. They were read f
 | [Database](products/database.html) | `.csv`, `.tsv`, `.txt`, `.xlsx`, `.xlsm`, `.accdb` and `.mdb`, each as a new table |
 | [Forms](products/forms.html) | Nothing. Forms are made in Forms. |
 | [Lists](products/lists.html) | `.csv`, `.tsv`, `.txt`, `.xlsx` and `.xlsm`, each as a new list |
-| [Planner](products/planner.html) | Nothing. Plans are made in Planner. |
+| [Planner](products/planner.html) | Microsoft Project files (`.mpp` from Project 2007 or later, and `.xml`) |
 | [To Do](products/to-do.html) | Nothing. Tasks are typed in To Do. |
 | [Workspace](products/workspace.html) | A Workspace backup (`.bdworkspace`) |
 
