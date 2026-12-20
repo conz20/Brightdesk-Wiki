@@ -9,44 +9,55 @@ permalink: /technical/products/sheets.html
 
 # Sheets technical reference
 
-Sheets is Brightdesk's spreadsheet workspace for tabular data, calculations and totals.
+Sheets is the spreadsheet editor. Everything you make stays on your computer.
 
-## Formula engine
+## Formulas
 
-A formula begins with an equals sign (`=`). The current calculation engine supports:
+A formula starts with `=`. There are 478 functions, including `SUM`, `AVERAGE`, `XLOOKUP`, `FILTER`, `SORT`, `UNIQUE`, `LET` and `LAMBDA`.
 
-- Cell references such as `A1` and `B4`.
-- Cell ranges such as `A1:A5` inside a supported function.
-- Addition (`+`), subtraction (`-`), multiplication (`*`), division (`/`) and remainder (`%`).
-- Positive and negative values, plus parentheses for grouping.
-
-The six supported named functions are:
-
-| Function | Purpose |
+| Write | Meaning |
 | --- | --- |
-| `SUM` | Adds numeric values |
-| `AVERAGE` | Finds the average of numeric values |
-| `MIN` | Finds the smallest numeric value |
-| `MAX` | Finds the largest numeric value |
-| `COUNT` | Counts numeric values |
-| `COUNTA` | Counts non-empty values |
+| `A1` | One cell |
+| `A1:A5` | A group of cells |
+| `$A$1` | A cell that stays the same when you copy the formula. Press **F4** to switch. |
+| `=SUM(B2:B6)` | Adds the numbers from B2 to B6 |
 
-For example, `=SUM(B2:B6)` adds the numeric values in cells B2 through B6. `=B2*1.1` multiplies the value in B2 by 1.1.
+A function that gives a list of answers fills the cells below by itself.
 
-A circular reference is rejected and shown as `#VALUE!`, rather than being allowed to calculate forever. Unsupported or invalid formulas and calculations that need a non-numeric cell value also show `#VALUE!`.
+## Data
 
-These are the six named functions confirmed in the current formula implementation. Do not assume that other spreadsheet functions, external data connections or macro execution are supported.
+- Sort, filter, slicers and tables with a name.
+- PivotTables on a new sheet.
+- Remove duplicates, text to columns, Flash Fill and Goal Seek.
+- Get data from a text, CSV, JSON or XML file, and repeat the same steps later with **Update**.
+- Colour rules, drop-down lists, grouped rows and columns, and names for cells.
 
-## File handling
+## Charts
 
-| Operation | Formats |
+Column, stacked column, bar, line, area, pie, doughnut, scatter, and columns with a line. Trend lines are included. Excel files keep the charts.
+
+## Files
+
+|  | Kinds of file |
 | --- | --- |
-| Open | XLSX, XLSM, CSV, TSV |
-| Export | XLSX, CSV |
+| Opens | `.xlsx`, `.xlsm`, `.xlsb`, `.ods`, `.csv`, `.tsv`, `.slk` and Brightdesk projects (`.bdesk`) |
+| Saves a copy as | PDF, Excel (`.xlsx`) and Brightdesk projects |
 
-The open-file route does not mean that every feature of a source workbook, including macros or unsupported formula types, will behave identically. Keep the original workbook when exact compatibility matters.
+To save a copy, choose **File**, then **Export**.
+
+<figure><a class="step-picture" href="../../assets/images/guides/export-sheets.png"><img src="../../assets/images/guides/export-sheets.png" alt="The Export page in Sheets, with the kinds of file it can save" width="1200" height="780" loading="lazy"></a></figure>
+
+## Limits
+
+- Macros do not run.
+- An Excel copy keeps the answers of a PivotTable, not a live one. It leaves out the small charts inside cells and the slicers.
+- Charts and pictures in `.ods` and `.xlsb` files are left out, and a notice says so.
+- Sheet protection stops changes by accident. It is not a password.
+- In the version checked in December 2026, the **Insert** and **Delete** menus on the **Home** tab did not open.
 
 ## Related information
 
+- [Sheets full guide](../../products/sheets.html)
+- [Sheets examples with pictures](../../examples/sheets.html)
 - [File formats](../file-formats.html)
-- [Everyday Help: Sheets](../../products/sheets.html)
+- [Data and privacy](../data-and-privacy.html)

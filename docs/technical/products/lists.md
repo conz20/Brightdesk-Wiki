@@ -9,48 +9,46 @@ permalink: /technical/products/lists.html
 
 # Lists technical reference
 
-Lists is a local structured-list workspace.
+Lists keeps items in columns you choose. Everything you make stays on your computer.
 
-## Default record fields
+## Kinds of column
 
-A new list starts with five built-in fields:
+Text, long text, date, choice, number, currency, yes or no, person, place, picture and calculated. A calculated column works out a value, such as `[Price]*[Count]`.
 
-| Field | Use |
+## Views
+
+| View | What it shows |
 | --- | --- |
-| Title | Main record label |
-| Status | Work state: Not started, In progress or Done |
-| Priority | Importance: Low, Normal or High |
-| Due date | Target date |
-| Notes | Additional detail |
+| All items | A table |
+| Board | Cards in columns |
+| Calendar | Items by their first date column |
+| Gallery | A card for each item |
+| Saved view | Your own filter, columns, order and groups |
 
-Built-in columns cannot be deleted.
+## Reminders and colours
 
-## Custom columns
+A reminder comes some days before a date, while Lists is open. One you missed comes the next time you open it. A colour rule marks a box or an item that fits a rule.
 
-The current custom column types are **Text**, **Date** and **Choice**. A Choice column contains between 1 and 30 distinct options.
+## Files
 
-The current Lists workspace supports adding custom columns, but it does not expose a control to remove them.
-
-## Search, sorting and status filtering
-
-Search checks values across all columns in the current list. It is case-insensitive and matches part of a value.
-
-The visible **Filter by status** choices are **All statuses**, **Not started**, **In progress** and **Done**.
-
-| Filter option | Records included |
+|  | Kinds of file |
 | --- | --- |
-| All statuses | Every record |
-| Not started | Records with that status |
-| In progress | Records with that status |
-| Done | Completed records |
+| Opens | `.csv`, `.tsv`, `.txt`, `.xlsx` and `.xlsm`, each as a new list |
+| Saves a copy as | PDF and CSV |
 
-Search is case-insensitive and checks values across the list's columns. Status filtering uses the selected status value. Records can be sorted by a chosen column; the **Sort direction** choices are **A to Z** and **Z to A**. Priority sorting follows Low, Normal and High order.
+To save a copy, choose **File**, then **Export**.
 
-## Data boundary
+<figure><a class="step-picture" href="../../assets/images/guides/export-lists.png"><img src="../../assets/images/guides/export-lists.png" alt="The Export page in Lists, with the kinds of file it can save" width="1200" height="780" loading="lazy"></a></figure>
 
-Lists saves records locally. Connected data sources and shared editing are not part of the current product scope.
+## Limits
+
+- Deleting a list deletes its items.
+- A file you bring in can be up to 50 MB.
+- Attached files can be up to 25 MB each.
 
 ## Related information
 
+- [Lists full guide](../../products/lists.html)
+- [Lists examples with pictures](../../examples/lists.html)
+- [File formats](../file-formats.html)
 - [Data and privacy](../data-and-privacy.html)
-- [Everyday Help: Lists](../../products/lists.html)

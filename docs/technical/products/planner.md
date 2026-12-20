@@ -9,40 +9,47 @@ permalink: /technical/products/planner.html
 
 # Planner technical reference
 
-Planner organises local work into plans, buckets and tasks.
+Planner keeps plans, buckets and tasks. Everything you make stays on your computer.
 
-## Data model
+## What a task holds
 
-A plan contains buckets. Each bucket contains tasks. A new plan starts with a **To do** bucket.
+Title, description, bucket, priority, progress, start and due dates, who it is for, labels, a checklist, files, comments, a repeat, tasks it waits for, and fields of your own.
 
-Tasks can include:
+## Views
 
-- Task name and description.
-- Bucket assignment.
-- Priority: Low, Normal or High.
-- Progress: Not started, In progress or Completed.
-- Due date.
-- Assigned to value.
-- Labels.
+| View | What it shows |
+| --- | --- |
+| Board | Tasks in buckets |
+| Grid | A table |
+| Schedule | A month calendar |
+| Timeline | Bars across days, weeks or months, with milestones and the critical path |
+| Sprints | A backlog beside your sprints |
+| Charts | Progress by bucket, priority and person |
 
-## Search and filters
+## Tasks that wait
 
-The task view can be filtered by bucket, progress and priority. Text search checks the task name, description, assigned-to value and labels.
+The timeline draws a line between two tasks that depend on each other. A task that would start too early moves along by itself.
 
-## Bucket safeguards
+## Files
 
-- The final bucket in a plan cannot be deleted.
-- When a bucket is deleted, its tasks move to the first remaining bucket in that plan.
+|  | Kinds of file |
+| --- | --- |
+| Opens | Nothing. Plans are made in Planner. |
+| Saves a copy as | PDF and the plan as CSV |
 
-## Task-card behaviour
+To save a copy, choose **File**, then **Export**.
 
-The task card exposes title editing and a progress selector. Other task details are set when the task is created.
+<figure><a class="step-picture" href="../../assets/images/guides/export-planner.png"><img src="../../assets/images/guides/export-planner.png" alt="The Export page in Planner, with the kinds of file it can save" width="1200" height="780" loading="lazy"></a></figure>
 
-## Data boundary
+## Limits
 
-Plans, buckets and tasks are saved locally. Shared plans, connected user directories and cloud synchronisation are outside the current product scope.
+- A plan needs at least one bucket. When you remove a bucket, its tasks move to another one.
+- A name on a task is only words. Planner does not send that person a message.
+- Attached files can be up to 25 MB each.
 
 ## Related information
 
+- [Planner full guide](../../products/planner.html)
+- [Planner examples with pictures](../../examples/planner.html)
+- [File formats](../file-formats.html)
 - [Data and privacy](../data-and-privacy.html)
-- [Everyday Help: Planner](../../products/planner.html)

@@ -9,46 +9,48 @@ permalink: /technical/products/database.html
 
 # Database technical reference
 
-Database is Brightdesk's local structured-data workspace for tables, fields and records.
+Database keeps tables of records. Everything you make stays on your computer.
 
-## Field types
+## Kinds of field
 
-The current field types are:
+Text, long text, number, currency, date, email, web address, checkbox, choice list, linked record, attachment and calculated. A field can be required.
 
-- Text
-- Number
-- Date
-- Email
-- Web address
-- Checkbox
-- Choice list
+## Parts of a database
 
-Choice list fields use a set of named options. Field values are checked against the selected field type when a record is saved or updated.
+| Part | What it does |
+| --- | --- |
+| Table | Holds the records |
+| Query | Finds records by rules. Results are for reading. |
+| Crosstab | Puts sums where rows and columns meet |
+| SQL | `SELECT`, `INSERT`, `UPDATE` and `DELETE`. A change asks first, and **Undo** takes it back. |
+| Form | Shows one record at a time |
+| Report | Puts records on paper, in groups with totals |
+| Macro | Does several steps one after the other |
 
-## Record operations
+## Linked tables
 
-The workspace provides record search, sorting and CSV export.
+When a linked record is deleted, you choose what happens: do not allow it, empty the box, or delete the linked records too.
 
-- Search checks the values in all fields in the selected table. It is case-insensitive and matches part of a value.
-- Sorting uses the field selected by the user. Number fields sort numerically; other values use natural text ordering.
-- CSV export creates a separate file containing the table's field names and record values.
+## Files
 
-Two protected structures are important:
+|  | Kinds of file |
+| --- | --- |
+| Opens | `.csv`, `.tsv`, `.txt`, `.xlsx`, `.xlsm`, `.accdb` and `.mdb`, each as a new table |
+| Saves a copy as | PDF and CSV |
 
-- The final table is protected from deletion.
-- The system ID field cannot be changed or removed.
+To save a copy, choose **File**, then **Export**.
 
-## Deletion and data handling
+<figure><a class="step-picture" href="../../assets/images/guides/export-database.png"><img src="../../assets/images/guides/export-database.png" alt="The Export page in Database, with the kinds of file it can save" width="1200" height="780" loading="lazy"></a></figure>
 
-Removing a custom field also removes that field's value from every record in the table. The interface asks for confirmation before removing it. Export a CSV copy before removing a field when those values may be needed later.
+## Limits
 
-Deleting a table removes that table and its records. Check that you have selected the intended table before confirming its removal.
-
-## Data boundary
-
-Database data is stored on the device. CSV export produces a separate file; it does not create a shared or hosted database.
+- A database must keep at least one table. Deleting a table deletes its records.
+- From an Access file, only the tables are brought in. Forms, reports, links, pictures and files are not. The Access file is not changed.
+- Attached files can be up to 25 MB each.
 
 ## Related information
 
+- [Database full guide](../../products/database.html)
+- [Database examples with pictures](../../examples/database.html)
 - [File formats](../file-formats.html)
-- [Everyday Help: Database](../../products/database.html)
+- [Data and privacy](../data-and-privacy.html)
