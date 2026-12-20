@@ -175,3 +175,12 @@ test('directory landing pages use page headers and non-article wrappers', () => 
   assert.ok(layout.includes('portal_page_paths = "/index.html|/everyday/index.html|/simple/index.html|/examples/index.html"'));
   assert.ok(technicalLayout.includes("page.url == '/technical/index.html'"));
 });
+
+test('the side panel and the two search bars have their own names, and no table column is left unnamed', () => {
+  const side = fs.readFileSync(new URL('../docs/_includes/side.html', import.meta.url), 'utf8');
+  assert.match(side, /^<aside class="side-column[^>]* aria-label="Find help">/);
+  assert.ok(side.trimEnd().endsWith('</aside>'));
+  assert.ok(fs.readFileSync(new URL('../docs/index.md', import.meta.url), 'utf8').includes('id="home-search" label="Search all Brightdesk documentation"'));
+  const folder = new URL('../docs/technical/products/', import.meta.url);
+  for (const file of fs.readdirSync(folder)) assert.doesNotMatch(fs.readFileSync(new URL(file, folder), 'utf8'), /^\|\s*\|[^\n]*\n\|\s*-/m, file + ' has a table column without a name');
+});

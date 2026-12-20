@@ -32,7 +32,7 @@ Presenter View shows the current slide, the next slide, the time and your notes.
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | `.pptx`, `.ppt`, `.pps` and Brightdesk projects (`.bdesk`) |
 | Saves a copy as | PDF, PowerPoint (`.pptx`), handouts (`.docx`), pictures of the slides, MP4 video and animated GIF |

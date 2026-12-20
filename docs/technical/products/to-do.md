@@ -35,7 +35,7 @@ Type **Pay rent tomorrow at 5pm every month** and To Do fills in the date, the r
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | Nothing. Tasks are typed in To Do. |
 | Saves a copy as | PDF and the tasks as CSV |

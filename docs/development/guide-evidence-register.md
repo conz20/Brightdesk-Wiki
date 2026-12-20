@@ -534,3 +534,17 @@ Sheets, Decks, Forms, To Do and Database changed during the day. Their full guid
 | Workspace | `16655a7` |
 
 The products ran from source on Linux. In Forms, To Do and Database the shared Brightdesk Voice part was added from its own repository at the commit each product names. In Pages the first empty line was put in by script, because a new, empty document still does not take typing. All ten full guides stay at **Needs review**.
+
+## Later check, and ease of use — 20 December 2026
+
+The same five products changed again after that check. Their guides and examples were carried out once more from source on Linux. Every step worked and no picture needed replacing. The ten simple guide pictures and ten Export pictures were also retaken and still match.
+
+| Product | Source commit |
+| --- | --- |
+| Sheets | `f5df5df` |
+| Decks | `af281c3` |
+| To Do | `1865483` |
+| Forms | `f5e600f` |
+| Database | `c033649` |
+
+All 54 pages were checked with axe-core in light, dark and 390-pixel windows, with no problems left. On the full Pages guide every stop of the Tab key was on screen with a visible ring. No one has yet tried the website with a real screen reader.

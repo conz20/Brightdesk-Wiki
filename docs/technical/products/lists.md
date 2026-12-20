@@ -31,7 +31,7 @@ A reminder comes some days before a date, while Lists is open. One you missed co
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | `.csv`, `.tsv`, `.txt`, `.xlsx` and `.xlsm`, each as a new list |
 | Saves a copy as | PDF and CSV |

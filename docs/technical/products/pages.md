@@ -34,7 +34,7 @@ Tables, pictures, more than 150 shapes, charts, equations, text boxes, drawings,
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | `.docx`, `.md`, `.html` and Brightdesk projects (`.bdesk`) |
 | Saves a copy as | PDF, Word (`.docx`), OpenDocument (`.odt`), Rich Text (`.rtf`), Markdown (`.md`) and plain text (`.txt`) |

@@ -38,7 +38,7 @@ Column, stacked column, bar, line, area, pie, doughnut, scatter, and columns wit
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | `.xlsx`, `.xlsm`, `.xlsb`, `.ods`, `.csv`, `.tsv`, `.slk` and Brightdesk projects (`.bdesk`) |
 | Saves a copy as | PDF, Excel (`.xlsx`) and Brightdesk projects |
