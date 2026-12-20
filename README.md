@@ -50,22 +50,28 @@ The Brightdesk Help website may reflow so its pages remain readable in a narrow 
 
 Every page has the same ways to get around.
 
-**The bar across the top:**
+**The bar across the top:** a search bar, and an **All documentation** button that goes back to the home page.
 
-- Home
-- Simple guides
+**The list down the side:** all ten products, grouped by the kind of work they do. Each one opens out to show its own help pages. Below them are the topics shared by every product:
+
+- All simple guides
+- All examples
+- Start with the Suite
 - Install and update
 - Languages and spelling
 - Fix a problem
-- Technical reference
+- Technical overview
+- How it fits together
+- File formats
+- Data and privacy
 
-**The side column:** a search bar, an **All documentation** button that goes back to the home page, then all ten products, grouped by the kind of work they do. Each one opens out to show its own help pages. Longer pages also have an **On this page** list on wide screens.
+No menu is repeated. Longer pages also have an **On this page** list on wide screens.
 
 One search covers every page. It runs in the visitor's browser, and no account is needed.
 
 ## Current status
 
-- **Design:** white pages, or dark ones when the visitor's computer is set to dark, with a deep green-grey band and teal links. Each product keeps its own colour.
+- **Design:** white pages, or graphite ones when the visitor's computer is set to dark, with teal links. Each product keeps its own colour.
 - **Simple guides:** one for each product, with a picture, tried in the products running from source on Linux. Windows, macOS and installed copies are still to be tested.
 - **Full guides:** rewritten in December 2026 and carried out in the products running from source on Linux, with a picture for every task. They stay marked **Needs review** until they are checked in installed copies.
 - **Worked examples:** 116, each with real pictures.

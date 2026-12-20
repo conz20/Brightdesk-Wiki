@@ -23,13 +23,14 @@ test('the homepage and the list of all guides link to exactly the ten products',
   }
 });
 
-test('the bar across the top has Home and the five help sections on every page', () => {
+test('the bar across the top has only search and All documentation, so no menu is repeated', () => {
   for (const name of layouts) {
-    const nav = block(readWithIncludes(name), /<nav class="site-nav" aria-label="Main navigation">([\s\S]*?)<\/nav>/);
-    assert.deepEqual([...new Set(routes(nav))], [
-      '/index.html', '/simple/index.html', '/everyday/install-update.html', '/everyday/languages-and-spelling.html',
-      '/everyday/troubleshooting.html', '/technical/index.html'
-    ], name);
+    const bar = block(readWithIncludes(name), /<header class="site-header">([\s\S]*?)<\/header>/);
+    assert.deepEqual([...new Set(routes(bar))], ['/index.html'], name);
+    assert.doesNotMatch(bar, /<nav\b/, name);
+    const search = bar.indexOf('class="help-search"');
+    assert.ok(search > bar.indexOf('class="brand"') && bar.indexOf('class="all-docs"') > search, name);
+    assert.match(bar, /<span>All documentation<\/span><\/a>/, name);
   }
 });
 
@@ -40,7 +41,7 @@ test('one side list on every page reaches each product, its help pages and every
     for (const page of ['/products/', '/simple/', '/examples/', '/technical/products/']) assert.ok(links.includes(page + product + '.html'), page + product);
     assert.ok(side.includes("<details name=\"side-products\"{% if slug == '" + product + "'"), product + ' must open its own section');
   }
-  for (const page of ['/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html', ...technicalPages]) assert.ok(links.includes(page), page);
+  for (const page of ['/simple/index.html', '/customer-start-here.html', '/products/decks-slide-shows.html', ...technicalPages]) assert.ok(links.includes(page), page);
   for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include side.html %}'), name);
 });
 
@@ -57,12 +58,17 @@ test('every page ends with links to the help topics and references', () => {
   for (const name of layouts) assert.ok(read('docs/' + name).includes('{% include footer.html %}'), name);
 });
 
-test('search and the All documentation button come first in the side column of every page', () => {
+test('the side list is the only menu, and lists each help topic once', () => {
   const side = read('docs/_includes/side.html');
-  const search = side.indexOf('{% include search.html %}');
-  const all = side.indexOf('class="all-docs" href="{{ \'/index.html\'');
-  assert.ok(search > 0 && all > search && side.indexOf('<details class="side"') > all);
-  assert.match(side, /<\/svg>All documentation<\/a>/);
+  assert.ok(!side.includes('search.html') && !side.includes('all-docs'));
+  const shared = routes(side.slice(side.indexOf('<h2>For every product</h2>')));
+  const listed = shared.filter((page, at) => shared.indexOf(page) === at);
+  assert.deepEqual(listed, [
+    '/simple/index.html', '/examples/index.html', '/customer-start-here.html', '/everyday/install-update.html',
+    '/everyday/languages-and-spelling.html', '/everyday/troubleshooting.html', '/technical/index.html',
+    '/technical/system-overview.html', '/technical/file-formats.html', '/technical/data-and-privacy.html'
+  ]);
+  assert.equal(shared.length, listed.length);
 });
 
 test('the homepage gives every product its simple guide, examples, full guide and technical reference', () => {
