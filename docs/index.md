@@ -7,9 +7,12 @@ permalink: /index.html
 
 <header class="home-hero" aria-labelledby="home-title">
   <div class="home-hero-intro">
-    <h1 id="home-title">What are you working on?</h1>
-    <p>Find guides, examples and answers for every Brightdesk product.</p>
-    {% include search.html id="home-search" label="Search all Brightdesk documentation" hint="Try: letter, budget, PDF" %}
+    <h1 id="home-title">Learn Brightdesk, one job at a time.</h1>
+    <p>Clear guides and real examples for all ten products.</p>
+    <ul class="hero-actions">
+      <li><a class="hero-main" href="simple/index.html">Start with a simple guide</a></li>
+      <li><a href="examples/index.html">See real examples</a></li>
+    </ul>
   </div>
   <div class="home-desk" aria-hidden="true">
     <picture><source srcset="assets/images/windows/sheets-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="assets/images/windows/sheets.png" alt="Brightdesk Sheets with sample content" width="1440" height="920"></picture>
@@ -182,7 +185,6 @@ permalink: /index.html
     <p>Pick one and follow it step by step, with a picture of how it should look.</p>
     <ul>
       <li><a class="home-button" href="examples/index.html">See every example</a></li>
-      <li><a href="simple/index.html">New to computers? Try the simple guides</a></li>
     </ul>
   </div>
   <ul class="job-list">
