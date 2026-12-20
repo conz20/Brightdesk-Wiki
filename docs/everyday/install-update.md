@@ -12,6 +12,10 @@ Brightdesk Suite and the ten products each have their own installer. You can ins
 
 **Is there something to download?** Not yet. No Brightdesk installer has been released. This page shows how it will work, so you know what to expect.
 
+## Check your computer
+
+You need Windows 10, macOS 13 or a current 64-bit Linux, with at least 4 GB of memory. We recommend 8 GB. See [what your computer needs](../technical/system-overview.html#what-your-computer-needs) for the full list.
+
 ## Install Brightdesk
 
 1. Download the installer for Windows, Mac or Linux from the official Brightdesk page. Do not use a copy from anywhere else.

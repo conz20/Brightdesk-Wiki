@@ -229,3 +229,15 @@ test('both help areas explain the browser translation privacy boundary', () => {
     assert.match(layout, /Brightdesk Help does not run a separate translation service/);
   }
 });
+
+test('the system overview gives minimum and recommended requirements for each system, and what every product uses', () => {
+  const page = read('docs/technical/system-overview.md');
+  for (const system of ['Windows', 'Mac', 'Linux']) {
+    const part = page.slice(page.indexOf('### ' + system + '\n')).split('\n### ')[0];
+    assert.ok(part.includes('| Part | Minimum | Recommended |'), system);
+    for (const row of ['Processor', 'Memory (RAM)', 'Free space, one product', 'Screen']) assert.ok(part.includes('| ' + row + ' |'), system + ' ' + row);
+  }
+  const uses = page.slice(page.indexOf('### What each product uses'));
+  for (const name of ['Pages', 'Sheets', 'Decks', 'Notes', 'Database', 'Forms', 'Lists', 'Planner', 'To Do', 'Workspace', 'Brightdesk Suite']) assert.match(uses, new RegExp('^\\| ' + name + ' \\| [\\d.]+ GB \\| \\d+ MB \\|$', 'm'), name);
+  assert.ok(page.includes('have not been tried on a real Windows computer or Mac'), 'The page must say what has not been tested');
+});
