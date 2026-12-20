@@ -73,7 +73,7 @@ One search covers every page. It runs in the visitor's browser, and no account i
 
 - **Design:** white pages, or graphite ones when the visitor's computer is set to dark, with teal links. Each product keeps its own colour.
 - **Simple guides:** one for each product, with a picture, tried in the products running from source on Linux. Windows, macOS and installed copies are still to be tested.
-- **Full guides:** carried out again on 20 December 2026 in the newest products, run from source on Linux, with a picture for every task. They stay marked **Needs review** until they are checked in installed copies.
+- **Full guides:** carried out again on 21 December 2026 in the newest products, run from source on Linux, with a picture for every task. They stay marked **Needs review** until they are checked in installed copies.
 - **Worked examples:** 116, each with real pictures.
 - **Ease of use:** every page was checked by an automated accessibility tool (axe) in light, dark and narrow windows, and walked through with the Tab key. One warning is left, about the side panel, and it is a false alarm: the Tab key reaches every link there. A person using a screen reader has not tried it yet.
 - **Product pictures:** real, but taken from source on Linux. They are not verified screenshots of installed copies.
