@@ -72,6 +72,25 @@ test('the homepage gives every product its simple guide, examples, full guide an
   }
 });
 
+test('the homepage groups the ten products like the side list, with a dock of every product', () => {
+  const home = read('docs/index.md');
+  const dock = block(home, /<nav class="home-dock" aria-label="Pick a product">([\s\S]*?)<\/nav>/);
+  assert.deepEqual([...dock.matchAll(/href="products\/([a-z-]+)\.html"/g)].map(match => match[1]).sort(), [...products].sort());
+  const directory = block(home, /<section class="home-directory"[^>]*>([\s\S]*?)<\/section>/);
+  const groups = [...directory.matchAll(/<h3>([^<]+)<\/h3>\s*<ul class="shelf shelf-(\d)">([\s\S]*?)\n {2}<\/ul>/g)];
+  assert.deepEqual(groups.map(group => group[1]), ['Create and share', 'Work with information', 'Plan and organise']);
+  for (const [, title, size, cards] of groups) assert.equal(cards.match(/class="product-card /g).length, Number(size), title);
+});
+
+test('every real job on the homepage opens an example that exists', () => {
+  const jobs = [...read('docs/index.md').matchAll(/href="examples\/([a-z-]+)\.html#([a-z0-9-]+)"/g)];
+  assert.equal(jobs.length, 8);
+  for (const [, product, anchor] of jobs) {
+    const headings = [...read('docs/examples/' + product + '.md').matchAll(/^## (.+)$/gm)].map(match => match[1].toLowerCase().replace(/[^a-z0-9 -]/g, '').replaceAll(' ', '-'));
+    assert.ok(headings.includes(anchor), product + '#' + anchor);
+  }
+});
+
 test('the side list groups the ten products by the kind of work they do', () => {
   const side = read('docs/_includes/side.html');
   const titles = [...side.matchAll(/<h2>([^<]+)<\/h2>/g)].map(match => match[1]);
