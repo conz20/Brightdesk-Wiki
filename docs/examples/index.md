@@ -23,6 +23,9 @@ permalink: /examples/index.html
       <li><a href="pages.html#put-a-name-at-the-top-of-every-page">Put a name at the top of every page</a></li>
       <li><a href="pages.html#see-how-many-words-you-have">See how many words you have</a></li>
       <li><a href="pages.html#show-what-you-changed">Show what you changed</a></li>
+      <li><a href="pages.html#put-a-chart-in-a-document">Put a chart in a document</a></li>
+      <li><a href="pages.html#write-in-two-columns">Write in two columns</a></li>
+      <li><a href="pages.html#make-an-envelope">Make an envelope</a></li>
     </ul>
   </li>
   <li class="c-decks">
@@ -37,6 +40,9 @@ permalink: /examples/index.html
       <li><a href="decks.html#see-all-your-slides-at-once">See all your slides at once</a></li>
       <li><a href="decks.html#number-your-slides">Number your slides</a></li>
       <li><a href="decks.html#draw-a-shape">Draw a shape</a></li>
+      <li><a href="decks.html#turn-a-list-into-a-timeline">Turn a list into a timeline</a></li>
+      <li><a href="decks.html#make-something-appear-when-you-click">Make something appear when you click</a></li>
+      <li><a href="decks.html#see-your-notes-while-you-present">See your notes while you present</a></li>
     </ul>
   </li>
   <li class="c-notes">
@@ -50,6 +56,9 @@ permalink: /examples/index.html
       <li><a href="notes.html#make-a-small-chart">Make a small chart</a></li>
       <li><a href="notes.html#change-the-paper">Change the paper</a></li>
       <li><a href="notes.html#keep-an-older-version">Keep an older version</a></li>
+      <li><a href="notes.html#remember-to-do-something-tomorrow">Remember to do something tomorrow</a></li>
+      <li><a href="notes.html#jump-from-one-page-to-another">Jump from one page to another</a></li>
+      <li><a href="notes.html#write-a-sum-the-way-it-looks-on-paper">Write a sum the way it looks on paper</a></li>
     </ul>
   </li>
   <li class="c-sheets">
@@ -65,6 +74,9 @@ permalink: /examples/index.html
       <li><a href="sheets.html#show-prices-as-dollars">Show prices as dollars</a></li>
       <li><a href="sheets.html#show-only-some-rows">Show only some rows</a></li>
       <li><a href="sheets.html#keep-the-headings-in-view">Keep the headings in view</a></li>
+      <li><a href="sheets.html#make-a-list-you-can-tick">Make a list you can tick</a></li>
+      <li><a href="sheets.html#let-sheets-decide-between-two-answers">Let Sheets decide between two answers</a></li>
+      <li><a href="sheets.html#look-up-a-price">Look up a price</a></li>
     </ul>
   </li>
   <li class="c-database">
@@ -78,6 +90,9 @@ permalink: /examples/index.html
       <li><a href="database.html#put-records-in-order">Put records in order</a></li>
       <li><a href="database.html#ask-a-question-with-a-query">Ask a question with a query</a></li>
       <li><a href="database.html#keep-two-kinds-of-things">Keep two kinds of things</a></li>
+      <li><a href="database.html#let-database-do-the-multiplying">Let Database do the multiplying</a></li>
+      <li><a href="database.html#add-up-a-whole-column">Add up a whole column</a></li>
+      <li><a href="database.html#change-every-record-at-once">Change every record at once</a></li>
     </ul>
   </li>
   <li class="c-forms">
@@ -91,6 +106,9 @@ permalink: /examples/index.html
       <li><a href="forms.html#let-people-choose-more-than-one-answer">Let people choose more than one answer</a></li>
       <li><a href="forms.html#ask-for-a-date">Ask for a date</a></li>
       <li><a href="forms.html#split-a-long-form-into-parts">Split a long form into parts</a></li>
+      <li><a href="forms.html#make-a-quiz-that-marks-itself">Make a quiz that marks itself</a></li>
+      <li><a href="forms.html#ask-people-to-put-things-in-order">Ask people to put things in order</a></li>
+      <li><a href="forms.html#find-out-if-people-would-recommend-you">Find out if people would recommend you</a></li>
     </ul>
   </li>
   <li class="c-lists">
@@ -104,6 +122,9 @@ permalink: /examples/index.html
       <li><a href="lists.html#change-lots-of-items-quickly">Change lots of items quickly</a></li>
       <li><a href="lists.html#plan-an-event-with-a-ready-made-list">Plan an event with a ready-made list</a></li>
       <li><a href="lists.html#colour-the-items-that-need-attention">Colour the items that need attention</a></li>
+      <li><a href="lists.html#move-work-along-a-board">Move work along a board</a></li>
+      <li><a href="lists.html#let-lists-work-out-what-your-stock-is-worth">Let Lists work out what your stock is worth</a></li>
+      <li><a href="lists.html#get-a-reminder-before-a-date">Get a reminder before a date</a></li>
     </ul>
   </li>
   <li class="c-planner">
@@ -118,6 +139,9 @@ permalink: /examples/index.html
       <li><a href="planner.html#show-only-the-urgent-tasks">Show only the urgent tasks</a></li>
       <li><a href="planner.html#finish-a-task">Finish a task</a></li>
       <li><a href="planner.html#find-a-task">Find a task</a></li>
+      <li><a href="planner.html#plan-a-house-move">Plan a house move</a></li>
+      <li><a href="planner.html#break-a-task-into-small-steps">Break a task into small steps</a></li>
+      <li><a href="planner.html#make-one-task-wait-for-another">Make one task wait for another</a></li>
     </ul>
   </li>
   <li class="c-to-do">
@@ -132,6 +156,9 @@ permalink: /examples/index.html
       <li><a href="to-do.html#make-a-task-come-back">Make a task come back</a></li>
       <li><a href="to-do.html#find-a-task">Find a task</a></li>
       <li><a href="to-do.html#look-back-at-what-you-finished">Look back at what you finished</a></li>
+      <li><a href="to-do.html#type-the-day-along-with-the-job">Type the day along with the job</a></li>
+      <li><a href="to-do.html#show-which-jobs-matter-more">Show which jobs matter more</a></li>
+      <li><a href="to-do.html#keep-lists-together-in-a-group">Keep lists together in a group</a></li>
     </ul>
   </li>
   <li class="c-workspace">
@@ -145,6 +172,9 @@ permalink: /examples/index.html
       <li><a href="workspace.html#make-something-stand-out">Make something stand out</a></li>
       <li><a href="workspace.html#put-one-page-inside-another">Put one page inside another</a></li>
       <li><a href="workspace.html#see-everything-on-one-screen">See everything on one screen</a></li>
+      <li><a href="workspace.html#let-people-vote-on-an-idea">Let people vote on an idea</a></li>
+      <li><a href="workspace.html#show-how-far-along-a-job-is">Show how far along a job is</a></li>
+      <li><a href="workspace.html#sort-ideas-on-a-board">Sort ideas on a board</a></li>
     </ul>
   </li>
 </ul>

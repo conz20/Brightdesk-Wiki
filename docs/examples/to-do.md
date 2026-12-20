@@ -1,7 +1,7 @@
 ---
 layout: default
 title: To Do examples
-description: 9 worked examples for Brightdesk To Do, with a picture of each important step.
+description: 12 worked examples for Brightdesk To Do, with a picture of each important step.
 permalink: /examples/to-do.html
 ---
 
@@ -122,5 +122,44 @@ Nice to see, and useful if you ticked something by mistake.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Click the circle again to put a task back on your list.</p>
+
+## Type the day along with the job
+
+To Do understands dates and times as you type.
+
+<ol>
+  <li><p>Click <strong>Add a task</strong>. Type the job and when it is due, such as <strong>Pay rent tomorrow at 5pm every month</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-10-1.png"><img src="../assets/images/examples/to-do-10-1.png" alt="A task being typed in To Do, with the date, reminder and repeat it understood" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Check what To Do understood, then press <strong>Enter</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-10-2.png"><img src="../assets/images/examples/to-do-10-2.png" alt="A task in To Do with its date, its reminder and its repeat" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The task has its date, its reminder and its repeat. Choose <strong>Keep as words</strong> if you only wanted the words.</p>
+
+## Show which jobs matter more
+
+A priority helps you choose what to do first.
+
+<ol>
+  <li><p>Add a few jobs.</p></li>
+  <li><p>Click a job to open its details.</p></li>
+  <li><p>Under <strong>Priority</strong>, choose <strong>High</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-11-1.png"><img src="../assets/images/examples/to-do-11-1.png" alt="The details of a job in To Do with its priority set to High" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The job is marked, so it stands out in your list.</p>
+
+## Keep lists together in a group
+
+Useful when you have a lot of lists.
+
+<ol>
+  <li><p>Choose <strong>New group</strong>. Type a name and choose <strong>Create</strong>.</p></li>
+  <li><p>Choose <strong>New list</strong> and make a list or two.</p></li>
+  <li><p>Drag each list onto the group.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-12-1.png"><img src="../assets/images/examples/to-do-12-1.png" alt="Two lists inside a group called Home in To Do" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Click the group to fold it away, and again to open it.</p>
 
 Need more detail? [Open the full To Do guide](../products/to-do.html), or [see examples for another product](index.html).

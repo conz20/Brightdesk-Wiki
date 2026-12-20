@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Sheets examples
-description: 10 worked examples for Brightdesk Sheets, with a picture of each important step.
+description: 13 worked examples for Brightdesk Sheets, with a picture of each important step.
 permalink: /examples/sheets.html
 ---
 
@@ -142,5 +142,46 @@ In a long sheet, the top row can stay put while you scroll.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Your headings stay at the top while the rest moves.</p>
+
+## Make a list you can tick
+
+Tick boxes are handy for jobs, guests or things to pack.
+
+<ol>
+  <li><p>Type your list with a heading at the top. Leave the next column empty.</p></li>
+  <li><p>Select the empty cells beside your list.</p></li>
+  <li><p>Open the <strong>Insert</strong> tab and choose <strong>Tick box</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-11-1.png"><img src="../assets/images/examples/sheets-11-1.png" alt="Five empty tick boxes beside a packing list in Sheets" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click a box to tick it.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-11-2.png"><img src="../assets/images/examples/sheets-11-2.png" alt="A packing list in Sheets with two things ticked" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A tick for each thing you have done. Click again to take it away.</p>
+
+## Let Sheets decide between two answers
+
+The IF function checks something, then writes one answer or the other.
+
+<ol>
+  <li><p>Choose the <strong>+</strong> at the bottom for a new sheet. Type some names and numbers.</p></li>
+  <li><p>Click C2. Type <strong>=IF(B2&gt;=5,"Send a card","Not yet")</strong> and press <strong>Enter</strong>.</p></li>
+  <li><p>Select C2 and the cells under it. On the <strong>Home</strong> tab, choose <strong>Fill down</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-12-1.png"><img src="../assets/images/examples/sheets-12-1.png" alt="A list in Sheets that says who gets a thank you card" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> An answer for every row. Change a number and the answer changes too.</p>
+
+## Look up a price
+
+XLOOKUP finds a word in one column and gives you what is beside it.
+
+<ol>
+  <li><p>Choose the <strong>+</strong> for a new sheet. Type your price list.</p></li>
+  <li><p>Type the name you want to look up in D2.</p></li>
+  <li><p>Click E2. Type <strong>=XLOOKUP(D2,A2:A5,B2:B5)</strong> and press <strong>Enter</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-13-1.png"><img src="../assets/images/examples/sheets-13-1.png" alt="A price list in Sheets, with the price of lavender looked up beside it" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The price is <strong>9</strong>. Type another plant in D2 and the price follows.</p>
 
 Need more detail? [Open the full Sheets guide](../products/sheets.html), or [see examples for another product](index.html).

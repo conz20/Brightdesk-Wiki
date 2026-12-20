@@ -17,7 +17,7 @@ Use Planner to turn a project into tasks, then see who is doing what and by when
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Planner examples](../examples/planner.html). There are 9.
+For whole jobs from start to finish, open the [Planner examples](../examples/planner.html). There are 12.
 
 ## Getting started
 
@@ -101,6 +101,8 @@ Its tasks are kept and moved to another remaining bucket. A plan needs one bucke
 ## Troubleshooting and common questions
 
 **What happens to the tasks when I remove a bucket?** They are moved to another remaining bucket. Nothing is lost.
+
+**Why is a checklist step there twice?** In the version checked for this guide, pressing **Enter** added the step two times. Press **Tab** instead. To remove the extra one, choose the cross beside it.
 
 **Can a task repeat?** Yes. Open the task and choose how often it repeats. Finishing one makes the next.
 

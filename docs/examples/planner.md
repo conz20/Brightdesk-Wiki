@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Planner examples
-description: 9 worked examples for Brightdesk Planner, with a picture of each important step.
+description: 12 worked examples for Brightdesk Planner, with a picture of each important step.
 permalink: /examples/planner.html
 ---
 
@@ -118,5 +118,46 @@ Search looks through the whole plan.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Only the tasks that match. Clear the box to see the rest.</p>
+
+## Plan a house move
+
+Start from a ready-made plan, so you do not forget anything.
+
+<ol>
+  <li><p>Choose <strong>New plan</strong> and pick <strong>Moving house</strong>.</p></li>
+  <li><p>Type a name and choose the first day.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-10-1.png"><img src="../assets/images/examples/planner-10-1.png" alt="The New plan box in Planner with Moving house picked and a first day chosen" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Create</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-10-2.png"><img src="../assets/images/examples/planner-10-2.png" alt="A ready-made plan for moving house in Planner" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Every job already has a date, counted from your first day. Change anything you like.</p>
+
+## Break a task into small steps
+
+A checklist inside a task shows how far along you are.
+
+<ol>
+  <li><p>Click a task to open its details.</p></li>
+  <li><p>Under <strong>Checklist</strong>, type a step and press <strong>Tab</strong>. Click the box again for the next step.</p></li>
+  <li><p>Tick each step when it is done.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-11-1.png"><img src="../assets/images/examples/planner-11-1.png" alt="A task in Planner with a checklist of three steps and one ticked" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The card shows how many steps are done.</p>
+
+## Make one task wait for another
+
+Some jobs cannot start until something else is finished.
+
+<ol>
+  <li><p>Click the task that has to wait.</p></li>
+  <li><p>Under <strong>Waits for</strong>, choose the one that comes first.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-12-1.png"><img src="../assets/images/examples/planner-12-1.png" alt="A task in Planner that waits for Pack the boxes" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Timeline</strong>, then <strong>Months</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/planner-12-2.png"><img src="../assets/images/examples/planner-12-2.png" alt="The Timeline in Planner, with lines between the tasks that wait" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A line joins the two tasks. If the first one moves, the second one moves with it.</p>
 
 Need more detail? [Open the full Planner guide](../products/planner.html), or [see examples for another product](index.html).

@@ -60,7 +60,7 @@
           {% include tabs.html slug=product now="simple" %}
           {% elsif product != "" and page.url contains '/examples/' %}
           {% include tabs.html slug=product now="examples" %}
-          {% include contents.html html=content limit=10 %}
+          {% include contents.html html=content limit=14 %}
           {% elsif product != "" %}
           {% include tabs.html slug=product now="full" %}
           {% include contents.html html=content limit=4 %}

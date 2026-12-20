@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Pages examples
-description: 9 worked examples for Brightdesk Pages, with a picture of each important step.
+description: 12 worked examples for Brightdesk Pages, with a picture of each important step.
 permalink: /examples/pages.html
 ---
 
@@ -128,5 +128,48 @@ Track changes lets someone else see each edit and say yes or no to it.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> New words are marked. Choose <strong>Accept</strong> to keep a change or <strong>Reject</strong> to take it out.</p>
+
+## Put a chart in a document
+
+A chart shows at a glance what a row of numbers is saying.
+
+<ol>
+  <li><p>Type a few words to go with your chart. Press <strong>Enter</strong> for a new line.</p></li>
+  <li><p>Open the <strong>Insert</strong> tab and choose <strong>Chart</strong>.</p></li>
+  <li><p>Type a title. Put your words in the first column and your numbers beside them.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-10-1.png"><img src="../assets/images/examples/pages-10-1.png" alt="The chart box in Pages, filled in with four months of numbers" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Add</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-10-2.png"><img src="../assets/images/examples/pages-10-2.png" alt="A column chart in a Pages document" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A chart in your document. Double-click it to change the numbers.</p>
+
+## Write in two columns
+
+Good for a newsletter or a program.
+
+<ol>
+  <li><p>Type or open your document.</p></li>
+  <li><p>Open the <strong>Layout</strong> tab and choose <strong>Columns</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-11-1.png"><img src="../assets/images/examples/pages-11-1.png" alt="The Columns choices in Pages: One, Two and Three" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Two</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-11-2.png"><img src="../assets/images/examples/pages-11-2.png" alt="A Pages document set in two columns" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your words run down the left side first, then the right.</p>
+
+## Make an envelope
+
+Pages sets up the page at the real size of the envelope.
+
+<ol>
+  <li><p>Open the <strong>Mailings</strong> tab and choose <strong>Envelopes</strong>.</p></li>
+  <li><p>Choose the size of your envelope. Type who it is going to, and your own address if you want it.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-12-1.png"><img src="../assets/images/examples/pages-12-1.png" alt="The Envelopes box in Pages with two addresses typed in" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Make envelope</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/pages-12-2.png"><img src="../assets/images/examples/pages-12-2.png" alt="A finished envelope in Pages with both addresses in place" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The envelope opens as a new document, ready to print. Your other document is kept under <strong>File</strong>, <strong>Open</strong>.</p>
 
 Need more detail? [Open the full Pages guide](../products/pages.html), or [see examples for another product](index.html).

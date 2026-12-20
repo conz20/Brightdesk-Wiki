@@ -46,6 +46,7 @@ To save a copy, choose **File**, then **Export**.
 - A plan needs at least one bucket. When you remove a bucket, its tasks move to another one.
 - A name on a task is only words. Planner does not send that person a message.
 - Attached files can be up to 25 MB each.
+- In the version checked in December 2026, pressing **Enter** added a checklist step twice. **Tab** adds it once.
 
 ## Related information
 
