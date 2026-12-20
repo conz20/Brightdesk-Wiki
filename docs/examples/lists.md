@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Lists examples
-description: 8 worked examples for Brightdesk Lists, with a picture of each important step.
+description: 11 worked examples for Brightdesk Lists, with a picture of each important step.
 permalink: /examples/lists.html
 ---
 
@@ -108,5 +108,45 @@ A colour rule works by itself, so you spot things sooner.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> This list already has a rule for things you need to buy. Choose <strong>Add a colour rule</strong> to make your own.</p>
+
+## Move work along a board
+
+Cards in columns show what is waiting, what has started and what is done.
+
+<ol>
+  <li><p>Choose <strong>New list</strong>, then <strong>Empty list</strong>. Type a name and choose <strong>Create list</strong>.</p></li>
+  <li><p>Add a few items. Choose a <strong>Status</strong> for each one.</p></li>
+  <li><p>Choose <strong>Board</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/lists-9-1.png"><img src="../assets/images/examples/lists-9-1.png" alt="Four garden jobs on a board in Lists, in three columns" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A card for each item. Drag a card to another column when things change.</p>
+
+## Let Lists work out what your stock is worth
+
+This ready-made list does the sums for you.
+
+<ol>
+  <li><p>Choose <strong>New list</strong>, then <strong>Stock and supplies</strong>. Choose <strong>Create list</strong>.</p></li>
+  <li><p>Choose <strong>Add new item</strong>. Type the product, how many you have and the price of one.</p>
+    <a class="step-picture" href="../assets/images/examples/lists-10-1.png"><img src="../assets/images/examples/lists-10-1.png" alt="A new item in the Stock and supplies list in Lists" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Save</strong>. Add more items the same way.</p>
+    <a class="step-picture" href="../assets/images/examples/lists-10-2.png"><img src="../assets/images/examples/lists-10-2.png" alt="A stock list in Lists that works out what each item is worth" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The <strong>Worth</strong> column multiplies for you, and <strong>Buy more</strong> tells you what is running low.</p>
+
+## Get a reminder before a date
+
+Handy for bills, birthdays and events.
+
+<ol>
+  <li><p>Open a list that has a date in it, such as <strong>Garden jobs</strong>.</p></li>
+  <li><p>Choose <strong>Reminders</strong>, then <strong>Add a reminder</strong>.</p></li>
+  <li><p>Choose the date column, how many days before and what time.</p>
+    <a class="step-picture" href="../assets/images/examples/lists-11-1.png"><img src="../assets/images/examples/lists-11-1.png" alt="A reminder in Lists, set for two days before the due date at 9 am" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A message comes up on this computer while Lists is open. If you miss one, it comes the next time you open Lists.</p>
 
 Need more detail? [Open the full Lists guide](../products/lists.html), or [see examples for another product](index.html).

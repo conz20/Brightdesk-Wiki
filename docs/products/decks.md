@@ -17,7 +17,7 @@ Use Decks to make slides for a talk, a lesson or a meeting, then present them.
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Decks examples](../examples/decks.html). There are 9.
+For whole jobs from start to finish, open the [Decks examples](../examples/decks.html). There are 12.
 
 ## Getting started
 

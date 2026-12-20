@@ -17,7 +17,7 @@ Use Workspace to keep the notes, lists and plans for a project together on pages
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Workspace examples](../examples/workspace.html). There are 8.
+For whole jobs from start to finish, open the [Workspace examples](../examples/workspace.html). There are 11.
 
 ## Getting started
 

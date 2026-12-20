@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Workspace examples
-description: 8 worked examples for Brightdesk Workspace, with a picture of each important step.
+description: 11 worked examples for Brightdesk Workspace, with a picture of each important step.
 permalink: /examples/workspace.html
 ---
 
@@ -109,5 +109,44 @@ Home shows your pages and workspaces together.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Click any page to open it.</p>
+
+## Let people vote on an idea
+
+Put the good and bad sides next to each other, then count the votes.
+
+<ol>
+  <li><p>Choose <strong>New page</strong>. Type a name and choose <strong>Create page</strong>.</p></li>
+  <li><p>Choose <strong>Voting table</strong>. Type each idea, and what is good and bad about it.</p></li>
+  <li><p>Type a name beside <strong>Vote as</strong>, then click the thumb on an idea. Do it again for each person.</p>
+    <a class="step-picture" href="../assets/images/examples/workspace-9-1.png"><img src="../assets/images/examples/workspace-9-1.png" alt="A voting table in Workspace where Fruit trees leads with two votes" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The idea with the most votes is marked.</p>
+
+## Show how far along a job is
+
+A progress tracker fills up a bar as tasks are finished.
+
+<ol>
+  <li><p>Choose <strong>New page</strong> and give it a name.</p></li>
+  <li><p>Choose <strong>Progress tracker</strong>. Type each task, who is doing it and when.</p></li>
+  <li><p>Choose how far each task is.</p>
+    <a class="step-picture" href="../assets/images/examples/workspace-10-1.png"><img src="../assets/images/examples/workspace-10-1.png" alt="A progress tracker in Workspace with one of three tasks done" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The bar shows how much is done, so everyone can see it at once.</p>
+
+## Sort ideas on a board
+
+A board is good for things that move from one stage to the next.
+
+<ol>
+  <li><p>Choose <strong>New page</strong> and give it a name.</p></li>
+  <li><p>Choose <strong>Board</strong>. Type on the first card.</p></li>
+  <li><p>Choose <strong>Add a card</strong> for the next one, in any column.</p>
+    <a class="step-picture" href="../assets/images/examples/workspace-11-1.png"><img src="../assets/images/examples/workspace-11-1.png" alt="A board in Workspace with four cards in three columns" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Drag a card to another column, or use the arrows on it.</p>
 
 Need more detail? [Open the full Workspace guide](../products/workspace.html), or [see examples for another product](index.html).

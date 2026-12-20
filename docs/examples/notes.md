@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Notes examples
-description: 8 worked examples for Brightdesk Notes, with a picture of each important step.
+description: 11 worked examples for Brightdesk Notes, with a picture of each important step.
 permalink: /examples/notes.html
 ---
 
@@ -117,5 +117,48 @@ Save a version before a big change, so you can go back.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Each version has its date and time.</p>
+
+## Remember to do something tomorrow
+
+A **Follow up** tag puts a date on a line.
+
+<ol>
+  <li><p>Give your note a name. Click underneath and type what you must not forget.</p></li>
+  <li><p>On the <strong>Home</strong> tab, choose <strong>Follow up</strong>, then <strong>Tomorrow</strong>.</p></li>
+  <li><p>Choose <strong>Find tags</strong> to see everything you have marked.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-9-1.png"><img src="../assets/images/examples/notes-9-1.png" alt="A follow up for tomorrow in Notes, also listed under Find tags" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The line shows the date. <strong>Find tags</strong> gathers every line like it, from all your notebooks.</p>
+
+## Jump from one page to another
+
+A page link saves you looking for a page you use a lot.
+
+<ol>
+  <li><p>Choose <strong>Add page</strong> and give the new page a name.</p></li>
+  <li><p>Open the <strong>Insert</strong> tab and choose <strong>Page link</strong>.</p></li>
+  <li><p>Type the exact name of the page you want to reach.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-10-1.png"><img src="../assets/images/examples/notes-10-1.png" alt="The page link box in Notes with the name of another page typed in" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>OK</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-10-2.png"><img src="../assets/images/examples/notes-10-2.png" alt="A note in Notes with a link to another page" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Click the link to go straight to that page.</p>
+
+## Write a sum the way it looks on paper
+
+Useful for school work, recipes and measurements.
+
+<ol>
+  <li><p>Choose <strong>Add page</strong> and give it a name.</p></li>
+  <li><p>Open the <strong>Insert</strong> tab and choose <strong>Equation</strong>.</p></li>
+  <li><p>Type your sum, or use the buttons, such as <strong>Fraction</strong> and <strong>Pi</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-11-1.png"><img src="../assets/images/examples/notes-11-1.png" alt="The equation box in Notes with a sum typed in, and buttons for fractions and signs" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Insert equation</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-11-2.png"><img src="../assets/images/examples/notes-11-2.png" alt="A neat equation on a page in Notes" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Your sum sits neatly on the page.</p>
 
 Need more detail? [Open the full Notes guide](../products/notes.html), or [see examples for another product](index.html).

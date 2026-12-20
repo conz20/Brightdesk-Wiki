@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Database examples
-description: 8 worked examples for Brightdesk Database, with a picture of each important step.
+description: 11 worked examples for Brightdesk Database, with a picture of each important step.
 permalink: /examples/database.html
 ---
 
@@ -115,5 +115,48 @@ Use one table for each kind of thing, such as plants and people.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Both tables are in the list on the left. Click one to open it.</p>
+
+## Let Database do the multiplying
+
+A calculated field works itself out from the others.
+
+<ol>
+  <li><p>Open the <strong>Table Fields</strong> tab and choose <strong>New field</strong>. Make a field for each fact, such as <strong>Plant</strong>, <strong>Price</strong> and <strong>Amount</strong>.</p></li>
+  <li><p>On the <strong>Home</strong> tab, choose <strong>New record</strong> and add a few records.</p></li>
+  <li><p>Open <strong>Table Fields</strong> and choose <strong>Calculated field</strong>. Type a name and a sum, such as <strong>[Price]*[Amount]</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-9-1.png"><img src="../assets/images/examples/database-9-1.png" alt="The Calculated field box in Database with a sum typed in" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Add field</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-9-2.png"><img src="../assets/images/examples/database-9-2.png" alt="A table in Database with a Worth column that works itself out" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A new column with the answer for every record. It changes when you change a price or an amount.</p>
+
+## Add up a whole column
+
+A total row sits under your records.
+
+<ol>
+  <li><p>Open the <strong>Home</strong> tab and choose <strong>Totals</strong>.</p></li>
+  <li><p>In the new row at the bottom, click under the column you want to add up.</p>
+    <a class="step-picture" href="../assets/images/examples/database-10-1.png"><img src="../assets/images/examples/database-10-1.png" alt="The choices for a total in Database, with Sum, Average and Count" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Sum</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-10-2.png"><img src="../assets/images/examples/database-10-2.png" alt="A table in Database with the total amount, 41, underneath" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The total is <strong>41</strong>. It stays right when you add more records.</p>
+
+## Change every record at once
+
+Saves time when a price goes up or a name changes.
+
+<ol>
+  <li><p>Open the <strong>Home</strong> tab and choose <strong>Change many</strong>.</p></li>
+  <li><p>Choose the field, then what to do. Type the new value.</p>
+    <a class="step-picture" href="../assets/images/examples/database-11-1.png"><img src="../assets/images/examples/database-11-1.png" alt="The Change many box in Database, set to make every price 5" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Change</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-11-2.png"><img src="../assets/images/examples/database-11-2.png" alt="A table in Database where every price is now 5" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> Every record on show is changed. Choose <strong>Undo</strong> if you did not mean to.</p>
 
 Need more detail? [Open the full Database guide](../products/database.html), or [see examples for another product](index.html).

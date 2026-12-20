@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Forms examples
-description: 8 worked examples for Brightdesk Forms, with a picture of each important step.
+description: 11 worked examples for Brightdesk Forms, with a picture of each important step.
 permalink: /examples/forms.html
 ---
 
@@ -108,5 +108,48 @@ Short parts feel quicker to fill in.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Questions you add now go in the new part.</p>
+
+## Make a quiz that marks itself
+
+Start from a ready-made quiz and change the words.
+
+<ol>
+  <li><p>Choose <strong>New form</strong>. Type a name and pick <strong>Quiz</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-9-1.png"><img src="../assets/images/examples/forms-9-1.png" alt="The New form box in Forms with Quiz picked" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Create</strong>.</p></li>
+  <li><p>Click a question to change its words, its points and its right answer.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-9-2.png"><img src="../assets/images/examples/forms-9-2.png" alt="A quiz question in Forms with its points and right answer" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> People see their marks straight after they finish.</p>
+
+## Ask people to put things in order
+
+A **Ranking** question shows what matters most to people.
+
+<ol>
+  <li><p>Choose <strong>New form</strong>, type a name and choose <strong>Create</strong>.</p></li>
+  <li><p>Choose <strong>Ranking</strong>. Type your question, then each thing to put in order. Press <strong>Enter</strong> after each one.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-10-1.png"><img src="../assets/images/examples/forms-10-1.png" alt="A ranking question in Forms with three things to put in order" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Preview</strong> to try it.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-10-2.png"><img src="../assets/images/examples/forms-10-2.png" alt="A ranking question in Preview, with arrows to move each thing" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> People move each thing up or down until the order is right.</p>
+
+## Find out if people would recommend you
+
+A **Net Promoter Score** question asks for a number from 0 to 10.
+
+<ol>
+  <li><p>Choose <strong>New form</strong>, type a name and choose <strong>Create</strong>.</p></li>
+  <li><p>Choose <strong>Net Promoter Score</strong> and type your question.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-11-1.png"><img src="../assets/images/examples/forms-11-1.png" alt="A Net Promoter Score question in Forms" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Preview</strong>, pick a number and choose <strong>Submit</strong>. Do it once for each person.</p></li>
+  <li><p>Choose <strong>Responses</strong> to see your score.</p>
+    <a class="step-picture" href="../assets/images/examples/forms-11-2.png"><img src="../assets/images/examples/forms-11-2.png" alt="The score from three answers on the Responses page in Forms" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A score from -100 to 100. The higher it is, the happier people are.</p>
 
 Need more detail? [Open the full Forms guide](../products/forms.html), or [see examples for another product](index.html).

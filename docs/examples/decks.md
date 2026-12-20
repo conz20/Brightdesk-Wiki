@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Decks examples
-description: 9 worked examples for Brightdesk Decks, with a picture of each important step.
+description: 12 worked examples for Brightdesk Decks, with a picture of each important step.
 permalink: /examples/decks.html
 ---
 
@@ -127,5 +127,46 @@ Use a shape to point something out or brighten up a slide.
 </ol>
 
 <p class="result"><strong>What you should see:</strong> Drag the shape to move it. Change its size on the right.</p>
+
+## Turn a list into a timeline
+
+Decks draws the diagram. You only type the words.
+
+<ol>
+  <li><p>Add a slide and give it a title.</p></li>
+  <li><p>Open the <strong>Insert</strong> tab, choose <strong>Diagram</strong>, then <strong>Timeline</strong>.</p></li>
+  <li><p>Type one line for each part.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-10-1.png"><img src="../assets/images/examples/decks-10-1.png" alt="The Diagram box in Decks with four lines typed in" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Choose <strong>Put on the slide</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-10-2.png"><img src="../assets/images/examples/decks-10-2.png" alt="A timeline with four steps on a slide in Decks" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A tidy timeline in the colours of your slides.</p>
+
+## Make something appear when you click
+
+Keep a surprise until you are ready to show it.
+
+<ol>
+  <li><p>Add a slide. Open the <strong>Insert</strong> tab and add something, such as a <strong>Star</strong>.</p></li>
+  <li><p>With the star still selected, open the <strong>Animations</strong> tab and choose <strong>Fly in</strong>.</p></li>
+  <li><p>Choose <strong>Animation pane</strong> to see what will move, and in which order.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-11-1.png"><img src="../assets/images/examples/decks-11-1.png" alt="The Animation pane in Decks with one star set to fly in" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> In your slide show, the star stays hidden until you click.</p>
+
+## See your notes while you present
+
+Presenter View is a second window that only you see.
+
+<ol>
+  <li><p>Click a slide. Type what you want to remember in the box underneath.</p></li>
+  <li><p>Open the <strong>Slide Show</strong> tab and choose <strong>From this slide</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-12-1.png"><img src="../assets/images/examples/decks-12-1.png" alt="Presenter View in Decks, with the slide, the next slide and your notes" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Press <strong>Esc</strong> when you have finished.</p></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> You see your notes, the time and the next slide. Everyone else sees only the slide.</p>
 
 Need more detail? [Open the full Decks guide](../products/decks.html), or [see examples for another product](index.html).

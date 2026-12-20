@@ -43,7 +43,7 @@ The Workspace repository's current README, committed `src/index.html`, `src/work
 
 ## Release boundary
 
-This register is maintainer-only. The public-output allowlist is 54 HTML pages, 262 local assets and one `_headers` policy file (317 files total). This includes the Help homepage, Everyday Help, the simple guides, the example pages, Suite guide, shared topic guides, ten product guides, the Decks slide-show guide and Technical Documentation. Do not publish repository source links, build notes, this register or other maintainer documents.
+This register is maintainer-only. The public-output allowlist is 54 HTML pages, 309 local assets and one `_headers` policy file (364 files total). This includes the Help homepage, Everyday Help, the simple guides, the example pages, Suite guide, shared topic guides, ten product guides, the Decks slide-show guide and Technical Documentation. Do not publish repository source links, build notes, this register or other maintainer documents.
 
 
 ## Source review update — 13 November 2026
@@ -162,7 +162,7 @@ A source-level structure check was completed across all ten current customer pro
 
 ## Worked examples — 20 December 2026
 
-The 86 examples in `docs/examples/` were carried out from start to finish by a script that clicks and types in each product. The pages were written from the same steps, so a step that did not work could not be published. Each picture is an unedited capture of the product window at 1200 by 780, with made-up content.
+The first 86 examples in `docs/examples/` were carried out from start to finish by a script that clicks and types in each product. The pages were written from the same steps, so a step that did not work could not be published. Each picture is an unedited capture of the product window at 1200 by 780, with made-up content.
 
 The products ran from source, version 0.1.0, on Linux. Windows, macOS and installed copies were not tested. Like the twenty product pictures, these are **not** verified screenshots of an installed product. The owner approved publishing them as Linux pictures on 20 December 2026. All ten full guides stay at **Needs review**.
 
@@ -314,7 +314,7 @@ The ten simple guides were carried out the same way, at the same commits.
 
 **Notes.** **To Do** boxes could not be ticked. The guide says so.
 
-**Sheets.** On the **Home** tab, the **Insert** menu in the **Cells** group did not open (`ReferenceError: frame is not defined`), and **Delete** uses the same code. The guide gives the keyboard shortcuts. Remove that note once the product is fixed.
+**Sheets.** On the **Home** tab, the **Insert** menu in the **Cells** group did not open (`ReferenceError: frame is not defined`), and **Delete** failed the same way. Both were tried again at commit `8068ac0` and still failed. The guide gives the keyboard shortcuts. Remove that note once the product is fixed.
 
 The common questions and feature boundaries come from each product's README and source, not from the scripted run.
 
@@ -446,3 +446,72 @@ The ten product references and the file formats page named features the products
 | `export-sheets.png` | `0677ba91fc8717715b174c2ca9496fce24a7357c7d3bb65112a1058944d39708` |
 | `export-to-do.png` | `226febad81b8b0965cc0b49659957e0533fbd5bfbd774b5a76ba197be692143e` |
 | `export-workspace.png` | `f462a983c78dcde50ccfce04388dd377f57321402af37b3d59d25cf6619ef012` |
+
+## Thirty more examples — 20 December 2026
+
+Three more examples for each product, 116 in all. They were carried out the same way as the first 86, from `main` source on Linux. Earlier examples and pictures were not changed.
+
+**Pages.** The first empty line was put in by script, as for the full guide. **Planner.** Pressing **Enter** in the checklist box adds the step twice, because the box also reports a change when it is redrawn. The example uses **Tab**, and the Planner guide says why. Remove that note once the product is fixed.
+
+| Product | Source commit |
+| --- | --- |
+| Pages | `1ffb4bc` |
+| Decks | `b325550` |
+| Notes | `454ea94` |
+| Sheets | `8068ac0` |
+| Database | `0cdf5b7` |
+| Forms | `d2f79fd` |
+| Lists | `30268c7` |
+| Planner | `99b5180` |
+| To Do | `09171ad` |
+| Workspace | `16655a7` |
+
+| Example picture | SHA-256 |
+| --- | --- |
+| `pages-10-1.png` | `11a56e4def76aa07af5688e8ecc1f579de27390a6886d9e438184dc642a31d27` |
+| `pages-10-2.png` | `d2da02e3482b94d310a4805d5351600015ebac93caedc42d33c194c006285251` |
+| `pages-11-1.png` | `afdd139f8f6318a90d2f32b602f708892ce971b76bfd1eafc3aeb0348273fccd` |
+| `pages-11-2.png` | `0dcb7d6356a3c64c51fc2be4f2c70ad5ca3a3f6b18524d228d267437d27f0711` |
+| `pages-12-1.png` | `5d5061944f99969fb3331085014b5bb52c63362a9a15e43661117f9c5d4bfb58` |
+| `pages-12-2.png` | `50f6382700196a27c4d1ff20d680bcae2a1d78c8f56779c84d67a0189360b17c` |
+| `decks-10-1.png` | `ae56698e08f734f4294eb7f4a8a673cb79eb3f20c2a7d62254f80ed348f984a0` |
+| `decks-10-2.png` | `982a44d1f129ec2c1460a7f0117fb62cfeee4975162a1920d6dd68694e34ae17` |
+| `decks-11-1.png` | `79094f9fd12eda15ba1926b83c30d4250c580da02a082b4963a63f91a9e4de70` |
+| `decks-12-1.png` | `17bc5b55d05df9e2d920e9a86f58add8210dcb0f4ba30283f5bd2658bce34502` |
+| `notes-9-1.png` | `c25ef3b7b3a2d74272c48c09d2ee3385acbafdd681e727c8c8f3ff74d7455d8a` |
+| `notes-10-1.png` | `32341152ea7d9acb83b1c8087ce56619616f68cd59657a14c634c47e3488c587` |
+| `notes-10-2.png` | `c5ddb5f93f96f80ea32f044634bc40c31c8a64f8c7d82bfc75b09a23e0f87f9f` |
+| `notes-11-1.png` | `908a8c44f333267dc346035787e6d00b8002f6e15b781a732c11903644b632ab` |
+| `notes-11-2.png` | `767c098c39c619448540e2a098ef8665770e6e83d8092a064ef7e9d5e6e07b57` |
+| `sheets-11-1.png` | `0c95e19b8d5e0db293c896dbd7e43e3c4c906599212de9b2ecb0e109a8ece665` |
+| `sheets-11-2.png` | `6501aa76a4746825e219103785600887caa3e37c7e7327d3ee237589e9247410` |
+| `sheets-12-1.png` | `dca2d2a3c59504d2942c87d2c6c3428b8cfcc9ba817ceee82d5fb85e00335e7f` |
+| `sheets-13-1.png` | `09595a9f7f0eb2d23071c5ee4cc4a3640d4170b10e03996fdaac553e637d9466` |
+| `database-9-1.png` | `b82d5e8e20477b04144be529cfe2dcc9acedd36d4aed44fcd7b721d066fa557c` |
+| `database-9-2.png` | `3ad5443c0e3383b7e0c5d0df8794ced1b8b7d19dd6fdd4e2ea3f558f8ed5ee60` |
+| `database-10-1.png` | `a5996fcaed15490ccd6c1e6b710adbe82f1e3a8afb47d3eebbabfe3135a8ca36` |
+| `database-10-2.png` | `4980a948e9c71c478351ec9bb5d591380b544936141da47455aae5bdb8ed1483` |
+| `database-11-1.png` | `1136ba9c9c86ccf60e0f4b5da8ad92a8237a13c47562e16827beef9fb9f48be9` |
+| `database-11-2.png` | `b195a32b96973a818073a46763a06c1a525654bbbb14d06614141b06c3c4b5d9` |
+| `forms-9-1.png` | `6ccb7bb79c493b2e4e4d29a2b9ef2d54684456ae4691b19ac102a549a6a8f7a5` |
+| `forms-9-2.png` | `b5b0b6864c0c207079efd7f09bd5c0a7bda53d295bd382da2b29912fa5126b31` |
+| `forms-10-1.png` | `0992746c8f591e42ce3c9226c57e8b31d3f51028f4e6ec323d9211927f2c72b6` |
+| `forms-10-2.png` | `cd531f1fe92b57e18abf64ff81e034fd3d56069f93e4f4d4373e84b871a19970` |
+| `forms-11-1.png` | `6cf96b320dc7f8393533e7c55520315dd53e618d238d063f631632f1fffdb9ca` |
+| `forms-11-2.png` | `cae7ff987b4f4e2d1669e209e917027fa448826095fdf5adf70c7d7a17d39973` |
+| `lists-9-1.png` | `dabe6a8955b56b4105798d439dd53644ac7e439b5922463baa8ea460b8e40872` |
+| `lists-10-1.png` | `21e8c66371efc006f04fa88716073b538a4779ca7a7ee88106c354272d005dde` |
+| `lists-10-2.png` | `1da9d2d7b4705f385cb01f2c9d2efbd50125cc8bce2d87cfb00a31d75e79890b` |
+| `lists-11-1.png` | `db141ea468e260e505a6e49b5327e3fbc4b5ca5b2db3c0e1b2fc89b8576fba49` |
+| `planner-10-1.png` | `84bf62dfc596cca2c32ce270c61e6600caf29080740ba757a79b9e0ebfbd350b` |
+| `planner-10-2.png` | `bb79b511d34664525919f6bb0b0def6280a3f0f41b7347b79adb0aac12878ff7` |
+| `planner-11-1.png` | `1757aeae85aae3865b59ccb2bd653d4b81bcb6f0b3e571604f5c3fd915dee996` |
+| `planner-12-1.png` | `fe210794ae9189d899c1cbe9af53ebeca19a4163bba1910e26f4f660d03dc982` |
+| `planner-12-2.png` | `d57359e41966c83afd867b58e7ec6f69f1d684e1092889544d635433f240e106` |
+| `to-do-10-1.png` | `37b2af5f332d8e6b0b4245f854ab7253f67a6038f54756bb7cf7b30ca6301406` |
+| `to-do-10-2.png` | `5c83a5a27c47f8be89b6781b546c2f463615f57a758902411eef6d91992b5679` |
+| `to-do-11-1.png` | `c165e43ae25f9b4e95b2dcd3ba6e0128055f95bfc23a501316e54ba05c10102e` |
+| `to-do-12-1.png` | `f82ade41a9445c26319949b3a7866b39a1aea284c762d44167ec32ae3824722d` |
+| `workspace-9-1.png` | `7037b0233cb900825471048c66e77d520ba592d92a5c58e0bb77b31b55c80b18` |
+| `workspace-10-1.png` | `addbc60f2bbed30844564728b7dc1496991de55d0fdbcb4cceed0fdb49738097` |
+| `workspace-11-1.png` | `939699c1a743428b3f9bac3823e7a6d196afcd6da2ffb32b032861db1a6bd303` |
