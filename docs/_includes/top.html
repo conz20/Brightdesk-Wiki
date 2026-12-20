@@ -5,13 +5,7 @@
       <img class="brand-mark" src="{{ '/favicon.svg' | relative_url }}" alt="" width="36" height="36">
       <span>Brightdesk <span class="brand-light">Help</span></span>
     </a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="{{ '/index.html' | relative_url }}"{% if page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a>
-      <a href="{{ '/simple/index.html' | relative_url }}"{% if page.url contains '/simple/' %} aria-current="true"{% endif %}>Simple guides</a>
-      <a href="{{ '/everyday/install-update.html' | relative_url }}"{% if page.url == '/everyday/install-update.html' %} aria-current="page"{% endif %}>Install and update</a>
-      <a href="{{ '/everyday/languages-and-spelling.html' | relative_url }}"{% if page.url == '/everyday/languages-and-spelling.html' %} aria-current="page"{% endif %}>Languages and spelling</a>
-      <a href="{{ '/everyday/troubleshooting.html' | relative_url }}"{% if page.url == '/everyday/troubleshooting.html' %} aria-current="page"{% endif %}>Fix a problem</a>
-      <a href="{{ '/technical/index.html' | relative_url }}"{% if page.url contains '/technical/' %} aria-current="true"{% endif %}>Technical reference</a>
-    </nav>
+    {% include search.html %}
+    <a class="all-docs" href="{{ '/index.html' | relative_url }}"{% if page.url == '/index.html' %} aria-current="page"{% endif %}><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="5.5" height="5.5" rx="1.5"/><rect x="11.5" y="3" width="5.5" height="5.5" rx="1.5"/><rect x="3" y="11.5" width="5.5" height="5.5" rx="1.5"/><rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1.5"/></svg><span>All documentation</span></a>
   </div>
 </header>

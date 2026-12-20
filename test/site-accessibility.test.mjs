@@ -41,7 +41,7 @@ const layout = readWithIncludes('_layouts/default.html');
 test('help layout exposes navigation, skip link and social metadata', () => {
   assert.match(layout, /<html lang="en-AU">/);
   assert.match(layout, /<a class="skip-link" href="#main">Skip to content<\/a>/);
-  assert.match(layout, /<nav class="site-nav" aria-label="Main navigation">/);
+  assert.match(layout, /<nav aria-label="Products and topics">/);
   assert.match(layout, /<main id="main" class="main-content/);
   assert.ok(layout.includes("main-content-home"), 'Homepage layout must apply its dedicated width and content styling');
   assert.ok(layout.includes("Brightdesk Help Centre | Brightdesk Suite Guides"), "Homepage browser and social title must describe the Help centre");
@@ -126,7 +126,7 @@ const technicalLayout = readWithIncludes('_layouts/technical.html');
 test('technical reference layout provides the same keyboard and screen-reader essentials', () => {
   assert.match(technicalLayout, /<html lang="en-AU">/);
   assert.ok(technicalLayout.includes('<a class="skip-link" href="#main">Skip to content</a>'));
-  assert.match(technicalLayout, /<nav class="site-nav" aria-label="Main navigation">/);
+  assert.match(technicalLayout, /<nav aria-label="Products and topics">/);
   assert.match(technicalLayout, /<main id="main" class="technical-layout">/);
   assert.match(technicalLayout, /<summary>Products and topics</);
   assert.match(technicalLayout, /<nav aria-label="Products and topics">/);
@@ -180,7 +180,7 @@ test('the side panel has a name, the home page has no search bar of its own, and
   const side = fs.readFileSync(new URL('../docs/_includes/side.html', import.meta.url), 'utf8');
   assert.match(side, /^<aside class="side-column[^>]* aria-label="Find help">/);
   assert.ok(side.trimEnd().endsWith('</aside>'));
-  assert.ok(side.includes('{% include search.html %}'));
+  assert.ok(fs.readFileSync(new URL('../docs/_includes/top.html', import.meta.url), 'utf8').includes('{% include search.html %}'));
   assert.ok(!fs.readFileSync(new URL('../docs/index.md', import.meta.url), 'utf8').includes('search.html'));
   const folder = new URL('../docs/technical/products/', import.meta.url);
   for (const file of fs.readdirSync(folder)) assert.doesNotMatch(fs.readFileSync(new URL(file, folder), 'utf8'), /^\|\s*\|[^\n]*\n\|\s*-/m, file + ' has a table column without a name');

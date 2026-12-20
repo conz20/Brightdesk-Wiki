@@ -7,7 +7,7 @@
 
 ## Current direction — 20 December 2026
 
-The owner replaced the navy direction below. The current design uses white pages, graphite text, a deep green-grey band and teal links. A bar across the top has five sections: simple guides, install and update, languages and spelling, fix a problem, and technical reference. The home page leads with all ten product icons, then a picture of each product. One side list, the same on every page, opens out to show the help pages for each product. The owner pointed to craft.wiki for direction; only the ideas were used, not its artwork, words or layout. Search covers all public help pages and labels each result by type. Where the older sections below differ, this one applies. Publication still needs the owner's approval.
+The owner replaced the navy direction below. The current design uses white pages, graphite text and teal links, or graphite pages on a dark computer. The bar across the top has only the search bar and the All documentation button. The side list is the only menu, so no link is repeated. The home page leads with all ten product icons, then a picture of each product. One side list, the same on every page, opens out to show the help pages for each product. The owner pointed to craft.wiki for direction; only the ideas were used, not its artwork, words or layout. Search covers all public help pages and labels each result by type. Where the older sections below differ, this one applies. Publication still needs the owner's approval.
 
 ## Why this work is required
 
