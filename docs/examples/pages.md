@@ -14,6 +14,8 @@ Follow along step by step. Each picture shows what you should see.
 
 The pictures show Pages on Linux, so yours may look a little different. Click a picture to see it bigger.
 
+If nothing shows when you type in a new document, see [why a new document may not take typing](../products/pages.html#troubleshooting-and-common-questions).
+
 ## Write a newsletter with headings
 
 Headings make a long page easy to read, and Pages uses them to build an outline for you.

@@ -68,12 +68,12 @@
             <picture><source srcset="../assets/images/windows/{{ product }}-dark.png" media="(prefers-color-scheme: dark)"><img class="window-picture" src="../assets/images/windows/{{ product }}.png" alt="{{ page.title | escape }} with sample content" width="1440" height="920" loading="lazy"></picture>
             <figcaption>{{ page.title | escape }} with sample content, shown on Linux.</figcaption>
           </figure>
-          <p class="guide-status">Guide status: {{ page.status | escape }}. {% if page.checked %}Steps checked on Linux in {{ page.checked | escape }}.{% else %}Some steps may not match the current version yet. The <a href="../simple/{{ product }}.html">simple guide</a> was checked more recently.{% endif %}</p>
+          <p class="guide-status">{% if page.checked %}Steps checked on Linux in {{ page.checked | escape }}.{% else %}Some steps may not match the current version yet. The <a href="../simple/{{ product }}.html">simple guide</a> was checked more recently.{% endif %}</p>
           {% else %}
           {% include contents.html html=content limit=8 %}
-          {% if page.status %}<p class="guide-status">Guide status: {{ page.status | escape }}.</p>{% endif %}
           {% endif %}
           {{ content | remove_first: opening_tag }}
+          {% if product == "" and page.status %}<p class="guide-status">{% if page.status == 'Source-confirmed' %}Source-confirmed: checked against how Brightdesk works now, but not yet in an installed copy.{% else %}{{ page.status | escape }}: these steps still have to be checked in an installed copy.{% endif %}</p>{% endif %}
           {% include pager.html %}
           </article>
           {% endif %}

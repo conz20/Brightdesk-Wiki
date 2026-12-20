@@ -133,32 +133,32 @@ A source-level structure check was completed across all ten current customer pro
 
 **Notes.** After naming a new page, the first click on another page did not open it; the second did. The simple guide mentions this.
 
-**Full guides that no longer match the product.** Forms, Lists, Planner, Database, Workspace and Sheets name controls that have since changed. They need rewriting.
+**Full guides.** All ten were rewritten later the same day. See “Full guides rewritten” below.
 
-**Product pictures.** The twenty files in `docs/assets/images/windows/` are exact copies of the light and dark pictures in [Brightdesk-Assets](https://github.com/conz20/Brightdesk-Assets/blob/main/docs/app-screens.md). They show version 0.1.0 running from source on Linux, with made-up content. They are **not** verified screenshots of an installed product. They go beyond the screenshot gate in `assets/screenshots/README.md`, so the owner must approve them before this design is published.
+**Product pictures.** The twenty files in `docs/assets/images/windows/` were retaken on the afternoon of 20 December 2026, because the products had gained new buttons since the first set. They are unedited captures of version 0.1.0 running from source on Linux, with made-up content, and are no longer copies of the pictures in Brightdesk-Assets. They are **not** verified screenshots of an installed product. The owner approved publishing Linux pictures on 20 December 2026.
 
 | Product | Source commit | SHA-256 |
 | --- | --- | --- |
-| Pages | `19b4830fa6a43dba0253417755001c13fdaabee2` | `7f79a5f95501731d25dafd42a4e071891cdfdde6c5b6304249a86b72e2785728` |
-| Sheets | `f1dbd3d4ffce40ddb74f9419abdb5d812e6da745` | `f52c0e514a6f667e6770ff6e2dca477bee0bc418a0edb2eb91c83d4db7ec8afe` |
-| Decks | `ba4db1250c3b275e128538ada86ee76df8982719` | `dd9dff362c8c0ade4b3dcbb662bdf3e63ad2ebce2e236f459101aa3102cc4651` |
-| Notes | `788b5a0ca8689224d387f3bfb1346a94d5e9378d` | `78ceda73b23afcac03ca561ee67ff3a7c813ab2354cf3db8089482bb2133d819` |
-| Database | `0fdb1d0adb32771d5f1d2234fba95f282253f0d2` | `98992063a6943f796695cc9cba322fe4de1428820387ca6c9d5fc6faecfc841d` |
-| Forms | `283c9245fb349e87c0b56849ac9683403382e3b3` | `a874130d34a7ee0d7ff900eaf5be6ec4b7ec8ab956aecd0151d12ebe6731b8e6` |
-| Lists | `bf74239cb73f609f298c164c0f6258ebc88570f0` | `3982df1b8c0de7648d655e550b722c6acba1bc23383a67a51e5eb52ba0a280cb` |
-| Planner | `2477a1e61329557d5cb7b560884a54bb75b123db` | `d48905afc82faea27970a6903098d546d9678d2d8baecf1de337f317fe2535b8` |
-| To Do | `0a09a35d20d0f696b65af2b79062928797cb39bb` | `021824d16b56ab8f76c23b0d2480aa510709bfc7c113316252050277d80b9987` |
-| Workspace | `0fd1dae8484be60cca9e50592fcaaa4ef7adbc1d` | `2e662d7f22b70459dc74c47557e9542533de9e4f32cef594011f8ce802a99590` |
-| Pages (dark) | `19b4830fa6a43dba0253417755001c13fdaabee2` | `e874928b786193420f074466ccbc54f62fe9f3c05b7c8e0b041267b671070b09` |
-| Sheets (dark) | `be8576b2fa6791fd3908a1daffb5c84efec2630b` | `1cf015ddc763202e393d43cdeb2f78aefd6770594a0f58a07f3e6554eba4d9d7` |
-| Decks (dark) | `ba4db1250c3b275e128538ada86ee76df8982719` | `f92d4a2b67900a4c27712aceaba8b398aa02924aaf62fcc00434b547da7323b9` |
-| Notes (dark) | `788b5a0ca8689224d387f3bfb1346a94d5e9378d` | `d4573341216eabdc7c9b4eb82f7bf715bc0e3f30f24faa12c28622abc1e8a510` |
-| Database (dark) | `0fdb1d0adb32771d5f1d2234fba95f282253f0d2` | `8da5042bcd104f34595e901a1fe5c18027dc09801bcd27e167f3119eb855684d` |
-| Forms (dark) | `283c9245fb349e87c0b56849ac9683403382e3b3` | `9fe31d7b7c9887551782313a33e2abd1c541af0e9057c9fbb960050cf1026a15` |
-| Lists (dark) | `bf74239cb73f609f298c164c0f6258ebc88570f0` | `3b6577733c4d980e23095b49e1292fce44b5de67b3bbe9133648c0cc374fd081` |
-| Planner (dark) | `2477a1e61329557d5cb7b560884a54bb75b123db` | `5863079cdf2bfd3ee2250ca132348a4eae51302dd10e893ce0ef74093dd1bf97` |
-| To Do (dark) | `0a09a35d20d0f696b65af2b79062928797cb39bb` | `f080d50a8f0282e9028f4bbeb072d9656f0a99f6321646e1a1b20ecbd12b4612` |
-| Workspace (dark) | `0fd1dae8484be60cca9e50592fcaaa4ef7adbc1d` | `5b0c8fe28dbab408bed38c16caca9636181ad1189f976b826e8cee16dc12e097` |
+| Pages | `1ffb4bc8537005709d10753e865c99a821df93c9` | `aca15b8ab3437f66b4e1a1c0548d632b8bc5f79abda78691e2b310877be16a96` |
+| Sheets | `8068ac014e3d4bb882fbf73feff54990ba129e4f` | `3e1ba8e329e2ecdb063d943eb31da21d70d3b1626ac29520aaefe4088335318e` |
+| Decks | `b325550c22483bdade744e8589e08d3030bb2f8e` | `f11bbfe309dc86dc777a06538d77f661010d7fa07f0c01a1d3b4b33857eee895` |
+| Notes | `454ea94c9fe3387ad0657751b15affdfd39d2641` | `fa82e7cd43e63b37992763ca7618bcb9c8117781cc2e58665e65dd7e29f1e548` |
+| Database | `b90895a99ca1fb83d5c3c3bba3430e7343a7fc78` | `c1b6342867766a34af7cba6ede0a0ff3a248e23ad388ec29b4d29c94796cb3ec` |
+| Forms | `bf971c4680433fe19c6be291256bf3688ed1cbc2` | `a636845b015c10430c53c462aa2cf9cc386fb2144c127a795f5083ecf8717eaa` |
+| Lists | `30268c740f96d43040e2c4380e9a4cdcd3427889` | `94218a0801097cd6085fd452b177449043b32c40dd8a0c1c9182b939e5d68a46` |
+| Planner | `99b51801906d9b186922fd948498c6d63563cd28` | `b8317b19cb6392f0011d6f977f60bdc86cab6e9b53a45a984a0917aae61ee249` |
+| To Do | `7f0f3a00e9a1bd2437005693b4edc22fefbe7d24` | `a607cded5def868ebdcf464076343779d7f16e3517b23b7d5df78094868a7285` |
+| Workspace | `16655a72a44b40c7b9cb61232ad91475fec307e8` | `37456c39b733e00a78c200df1b680c105ae0c397a021f1f9ec7e7814e81375a9` |
+| Pages (dark) | `1ffb4bc8537005709d10753e865c99a821df93c9` | `b2ec8032e0baf05cc6ef67cc05ad180b1fa537c7625ff7129728be79cc22d506` |
+| Sheets (dark) | `8068ac014e3d4bb882fbf73feff54990ba129e4f` | `a88e58c26a7fb8710e1e3e833cd8302f6bf0c0a3dc97282de4e18844b8c9075b` |
+| Decks (dark) | `b325550c22483bdade744e8589e08d3030bb2f8e` | `1054655be7ad1b3be2812e32a0013df2a7b555d6ca7f83bf9d55641cce882331` |
+| Notes (dark) | `454ea94c9fe3387ad0657751b15affdfd39d2641` | `b17aa0815231b3917b50c8beb2ac903bb74acc7c7b392255cdc6335aba60a345` |
+| Database (dark) | `b90895a99ca1fb83d5c3c3bba3430e7343a7fc78` | `352fe9a61653912b5c49fa3bf15de43fbb4aa6b949662244ea8b4ef765ff0ddb` |
+| Forms (dark) | `bf971c4680433fe19c6be291256bf3688ed1cbc2` | `d1cfacb1b6e7c873c4113d49b3dac51e38eea6f303e36b73589c1db85da47e8e` |
+| Lists (dark) | `30268c740f96d43040e2c4380e9a4cdcd3427889` | `8f1fe2d6c355672bc753828df84147e2a7ef9a5f522b15bc8c61b3aa657d5388` |
+| Planner (dark) | `99b51801906d9b186922fd948498c6d63563cd28` | `de41a5350a5f9642be3da6df9de849aea35c1dccd143f1cf10d18cda093f8d0a` |
+| To Do (dark) | `7f0f3a00e9a1bd2437005693b4edc22fefbe7d24` | `fb897cf648e10d428f4c30bb576140003b1d18343efa141c508556ba303abc13` |
+| Workspace (dark) | `16655a72a44b40c7b9cb61232ad91475fec307e8` | `879d523a61f81dfa9fb90bbd3de4c493d84036097b05fc8d0e18ba6651a365c0` |
 
 ## Worked examples — 20 December 2026
 
@@ -183,55 +183,55 @@ The products ran from source, version 0.1.0, on Linux. Windows, macOS and instal
 
 | Example picture | SHA-256 |
 | --- | --- |
-| `pages-1-1.png` | `11c44e866a177178618ddab56afc9c6d4af2121a80d3425748b22ce6c35deaca` |
+| `pages-1-1.png` | `c5bfedae80155c94a9571e10dc83406448fe7e7013e4c9dada7efecaea14ae83` |
 | `pages-2-1.png` | `40dc442da021af95c329d243b40a2f6b45537d61e732ab2fed04329ddc07ff5c` |
 | `pages-2-2.png` | `aa3d1b9a66244fd8eff20e176b06cc71dc37a134073b9404f2e1a04230487dbf` |
-| `pages-3-1.png` | `243903c9b2e60d8b319a4602239b754637dc62db3f426a9273018a901e7a8c5c` |
-| `pages-4-1.png` | `5c85cb73c574f36cabe242985b3d1f91df6e471a4a2447d063ea20f7d21077b6` |
-| `pages-5-1.png` | `56be55ff978351b17faf4b1418db58e155847a60e309469a54b41e353bff1256` |
-| `pages-5-2.png` | `24c27a14e8d7df188790717b7c09994b8a47d8f5739b875632ac93f8ba2ba3ab` |
+| `pages-3-1.png` | `4b2db8614de002e5461efdde020449ca98f27763bd23247df159d493e412e902` |
+| `pages-4-1.png` | `e84410c09eef3b9b12ec34b5ea8d1a24c0cf6b2237b77d8d305b96b988af445d` |
+| `pages-5-1.png` | `5eaede37947befd52cf2431121500ddd6990286e512027b87d09a631f5fe6496` |
+| `pages-5-2.png` | `36b7f130c5749d7633e81342b49486c2a5d11812614e1478fdc22251c971206e` |
 | `pages-6-1.png` | `893fe9b013fab681491cc66c52a6914535d9e7ef1cb7e044b81a3db6d9d2fffb` |
 | `pages-6-2.png` | `bf209baa8aa4032df7d01012fb1bdeafa46980ab43fb592e959129297f71fbfa` |
 | `pages-7-1.png` | `fffce5f9d63f5a8aff0ec3861aa3fa0bf9499ebc818e8a98c43a32644764658d` |
 | `pages-7-2.png` | `e08ac81561738d3729e0574dd342f0a83c37ef8df443bebd6b5d6d305aac0f18` |
-| `pages-8-1.png` | `1980f79762c61fb3203b18735ed8055661952a08f45cceead4b2dba29bd63995` |
-| `pages-9-1.png` | `3c8e20a730094d031ee9ea2f178df2f335898258ca787f6e6b3d9df4a9dcef47` |
-| `decks-1-1.png` | `aed294d78970d6261adf09a734871be9a20fae561e38a5c963763885476047e5` |
-| `decks-1-2.png` | `3aa58e49706bd763e749211388b7f1e11b516a695d9ce5a7b61df047a92d66b9` |
-| `decks-2-1.png` | `69b5562550aa65efea7bfcc15e172c94459247a252ef73e96929b9b687ef7a11` |
-| `decks-3-1.png` | `23f54b161f2f1f6ee468c7f121066552887fee0de1345456c6324a5cd7360121` |
-| `decks-3-2.png` | `a9ef37a94d02353d263eaad8535e6a06a1f6d54194d72b1ca0d2aae941cf17c4` |
-| `decks-4-1.png` | `991bcfc089ed556e5473bd4f86e39e49bf7ddead9c997d82e08e2ae875d1dea1` |
-| `decks-5-1.png` | `cff1376d23d07223cec32a335b0ca70cca65db064659ad572c88adf82cf7cf72` |
-| `decks-5-2.png` | `b68b9313a0b8a5119f6cbd561bdf633cce2f80a3075e07bccd62eeed51a38dd3` |
-| `decks-6-1.png` | `f8f8de7c92331e0db10d38e7956a79dbb314366bc01198ae9f01203dddc94861` |
-| `decks-7-1.png` | `3222e3e35a079a75413ae0cbd34ca7b75ee92e182e3542887d3fe35f6f7c302f` |
-| `decks-8-1.png` | `ed2fd6408f16bf487c71aa2d9bdedf43781197de3b723066417c1911e65f59a1` |
-| `decks-8-2.png` | `f0c1c0b58c73c13fca68c581229c41eb7f48b6f008378ebf65737ebf9c6dfdae` |
-| `decks-9-1.png` | `46899828e52d3ec73ceaf8ce96822739c71e6c27131c30c42410733eb7bf6119` |
-| `notes-1-1.png` | `3671308213277682aa2641779da7825191653bc9a364042332a8ed4442c72991` |
-| `notes-2-1.png` | `d8979e560e99ee02be0549abef779dacf5df133c269aa67956be1ececd82deca` |
-| `notes-2-2.png` | `98d30e6eeac5c06e660c8b9b831cbc43fe5a36c3c534650390f8c16f11b67619` |
-| `notes-3-1.png` | `7e5d3bbd5a7aff7ba70589fe418a53820d32a60b8dc5b3c0f7ba50db6cfdcd4b` |
-| `notes-4-1.png` | `519b40ed86954c07af174777f1c12c7a6fa11c66a32df34305056f73efbda24a` |
+| `pages-8-1.png` | `4c42cff0f7490bb84d61aecc54aa17b22d2387e21af9400fb5ba1ebcf28c5097` |
+| `pages-9-1.png` | `4af456c7713a9d939d08212095237ca96db31c5a5de74b806cdf5442ee91ad9e` |
+| `decks-1-1.png` | `338f34060cb6f0272958d13df3df05509f9279a7b43369b940a2a7c46871fbcf` |
+| `decks-1-2.png` | `3c18f65d08b3f265704b10aa3af04f87334be4c9222579902fa9cbb67dea06a3` |
+| `decks-2-1.png` | `641aa3c855ce107b99aef3549e0983f579be3f46baebfacd82c20e70f86b8d70` |
+| `decks-3-1.png` | `fff23cb7ae20c95d910f0a4e2f52bc9d087069a630a4cc2687a802732e418412` |
+| `decks-3-2.png` | `5dcd44c694deae6a8c2c4e2246ed9f59a7ecc3706028148862144d64db0b84c6` |
+| `decks-4-1.png` | `a7f714a2715643229ca1aa44c2a50dd2efccf557d43f09bf02e302978dec70c5` |
+| `decks-5-1.png` | `2e58be381cb523383888eee7b7f838fd2797fcef192b6404b0a30f2fcaa4f8e2` |
+| `decks-5-2.png` | `ce760f5e643717416e96103f744fc20a454b61a48c31b16d4d5df2f19a62eece` |
+| `decks-6-1.png` | `991e2ea43c9becd8709293ff1c332109526aa6ebefcc1bc6d06c3f71b819fa75` |
+| `decks-7-1.png` | `9675dbe84113087ba98c498b8286b5e91f9a6c53e8387d2305e0547270bc1e94` |
+| `decks-8-1.png` | `a358546e88e1c1883094bc18948c1f61fedac94968ca16c2ff7b9d070058d362` |
+| `decks-8-2.png` | `c3031fdfffdc2d41d737480ee49d9e4233ad7cf74d8ea92b8c7b346fb331ad2d` |
+| `decks-9-1.png` | `be97c5739ebb8bbc22cf41ddace4bbecc9244707f23ab2ed53174ec7ca63003d` |
+| `notes-1-1.png` | `d8b7310423de5dbea080a7dd961c35f252fedccfb6c2492955d5fea7fab3cc4a` |
+| `notes-2-1.png` | `926056dc91629807a56ee67c32d0ebb5cd96167a3e5df72464bd6e4fc8113b21` |
+| `notes-2-2.png` | `8fccd0dbf1543ef58df0201f90eaa91f94894c215a7d236ed3a690ee8e342b83` |
+| `notes-3-1.png` | `0900d6cf98f4bb433c6b96db0e9abaa9765c9a8f9b67b9bb1c7d4dc408909ecd` |
+| `notes-4-1.png` | `72cf396d8c47f29882fbf41f8033630c13f30e659e29538f5bc3518a22e0fa35` |
 | `notes-5-1.png` | `8367c9334a7f0dadcca07adfecbeecb3d01f3c831da61655976717cc0d0dfe72` |
-| `notes-6-1.png` | `67997681629e77ae018cd0a4857013a59423c371588895e3d5118e9a65eaac01` |
-| `notes-6-2.png` | `8369f5c45aa719007171bb2d33c9d531d0eabfc5760f856ad248a292a8d67e97` |
+| `notes-6-1.png` | `99e0eda26749ba0aff1c7264f02fe6c9c8bf76b9d9f309f2d57e1aeec5bbb65a` |
+| `notes-6-2.png` | `91f19b4bfd644e0bc56a8223f3778cfde1448697256f31560a21bf6c86f1b41f` |
 | `notes-7-1.png` | `01227088c75fe4061502b6a267b35b2966efa646a7153398ca053441a5e01c27` |
-| `notes-8-1.png` | `d41d553ca8d5c1e2d6123bad3ec5b73273c673279756244a8d8909b53947a629` |
+| `notes-8-1.png` | `6114ebb110af7cd78c06032d2401441cc87bbad5e2b8aa4d4f8d3e3aec375c13` |
 | `sheets-1-1.png` | `49fa471e84e389d386910e4df522e74736a36f1b67df0cb0fb972b5e7792cef5` |
 | `sheets-2-1.png` | `ac191aef7fb27e583baec0e5a91842cbc8e4eb0f89a13c6458a119fd40b398bd` |
-| `sheets-3-1.png` | `220cebc093935b4c813bf82a0f613ed9dd103212269036aa0ab4a35b8f143809` |
-| `sheets-3-2.png` | `7932b5cff2a5997821d402a46c3260f912e587ede739c25a1f7756de232f30e9` |
+| `sheets-3-1.png` | `b20391ddb4e7475a2e1f58a4cdb3848a01868fe50dbf8ce04ec95fd9e78a859c` |
+| `sheets-3-2.png` | `ec38e0f149512efedd04c8dffa010c868cc8a5592a6f2425c07440181acbd028` |
 | `sheets-4-1.png` | `4ab3da140a2e8c3247e95c59ce5df80a584c957c3df7443a04ce18dad2797947` |
 | `sheets-4-2.png` | `a3afc662a7705662b3e8aead1bfd23709ceb4656f8dc69f0fe87a9d6c46ee7fd` |
-| `sheets-5-1.png` | `1c17b530887a1e6ba47d17fa87ac60fa0beb3c24e653055b7a004bf63e7875a9` |
-| `sheets-6-1.png` | `75fdd47e3ce5937df5fd4dc8fb9f92d494bc8816a9768a11b826f850d44d9b7e` |
-| `sheets-7-1.png` | `361c423845079b26fe1f2c9225b04e1ff9c8e65d64428cce1c744cae3b34a646` |
+| `sheets-5-1.png` | `4b7375626b171ec5f832865b22875aa0f6bb5ba359d2911485e23c786fbb5aa8` |
+| `sheets-6-1.png` | `69935efdbc659646ab06d4200b962ed4c53d2f17eca32ffe9ca23b9b248f3204` |
+| `sheets-7-1.png` | `0264ca0274a831daec49f14f76379950f718b8938de5ce2f74f59af518bf4240` |
 | `sheets-8-1.png` | `754de3e78715bfa4e63350520739dd802d00f374a3b6458bf13369d7ad2c4838` |
-| `sheets-9-1.png` | `0414cdb909d9bbd5ca52616fb207b20b7516718b63c2f82dc8671b6d6a23bdb1` |
-| `sheets-9-2.png` | `2b97e06639eaf38e7267ea21459a2a9cfe5dc0a569ef5c727a652cd55ae0cca0` |
-| `sheets-10-1.png` | `09da006b8e69179f6c94b13cd19ea93307b23567027b09c7b64c16ed309c8372` |
+| `sheets-9-1.png` | `a072fc51c9a3d18d6630a575a84d8c2aa485062e410d7724d1c3de855a4318cf` |
+| `sheets-9-2.png` | `82103b948345ebd44ed64252f37a70b2f8ab58048712bc5544d20661f1df1b44` |
+| `sheets-10-1.png` | `0b57aa7a6b45a3eb8774c1286b10a77d95796954aaeb2865e7f6c683d0558cfe` |
 | `database-1-1.png` | `799502086f938a37cbc90ebdba92a4606cb54f5797113328dd61cc975af02f79` |
 | `database-2-1.png` | `13ee8de52d846738fe80ea80b2823a11bcc7a305fcf5afc6b5d71710f8d48d96` |
 | `database-2-2.png` | `187a32dd96120b9597c933a6ac9340133255dd412369d447f799a61bfb764ee6` |
@@ -242,16 +242,16 @@ The products ran from source, version 0.1.0, on Linux. Windows, macOS and instal
 | `database-7-1.png` | `aa46ede9b4f05f8a4867d8ff9fd3c663a7ba932b794535f6189d3ddf7c3ac043` |
 | `database-7-2.png` | `833a017bf219ec83f68383dc8195a07b3442b1151a153b46620f02d67b90939c` |
 | `database-7-3.png` | `75a5bbc6f07a42abd0e643e218103fcd283be09bf571ac3bcadedc973e2ce60a` |
-| `database-8-1.png` | `dde1a25f629c0a3fb2ae7d8e73ffc9678e3e5cacce25cf3e17dba5eb66e5266c` |
-| `forms-1-1.png` | `90fa211f3802f5653af82f1bfd7d43b3ee46e2a50b7d6ae16b64069077da4c4f` |
-| `forms-2-1.png` | `bcb224837dbf4b5272c3610fe76506684ea6ff7e85d23100a3b6fdd29c7cbfb5` |
-| `forms-2-2.png` | `5eae22c8ef876d986fd1dcd5ab9ed5c840e3a9dd5c0e436dd72298d990f0e373` |
-| `forms-3-1.png` | `d71b0ffbf49eebe03932233c2a5781ab8e3a5d6a05a87c1dfc6ceb6a34373989` |
-| `forms-4-1.png` | `d68925dfc564a8bb70d4282ee96956027a4889178491efc0fb24b190ea341aa4` |
-| `forms-5-1.png` | `c6c2be843ed15530309524526757e755748c1db301cfe9909c7ed404e38b9e2f` |
-| `forms-6-1.png` | `6cc116bae875da857793c4dabfe99509b5e6b04badfe225dca5ed251260c6fda` |
-| `forms-7-1.png` | `bc4c372fccb0087279d8734b94f4ae6dd942d5ed73c21e6a547c7770e87b5f9e` |
-| `forms-8-1.png` | `a42e21dfcaec19df1776e94ffa78985180b0bb26453bde30a1e479cfd5ba363c` |
+| `database-8-1.png` | `a169c05d0e0c224bd6aae583d2040c1a74a5cac0acf275c7f62971f0d393377f` |
+| `forms-1-1.png` | `de0c18b0d1d74d0ac468c4da5f8987c7c5de01b87a1f82757ac7394159422576` |
+| `forms-2-1.png` | `b1ec93f929a132c395ae2777afc5dc0e8357decf9b1a2a44b5af4c67aee37897` |
+| `forms-2-2.png` | `16244e167d05172d26f962cf5bf5637c9483d958a844c65abb16ab903a63f9b0` |
+| `forms-3-1.png` | `a2baaa90208813933dca0f7f03bea8c0221167ac268fe7e1131e7ae1d3726087` |
+| `forms-4-1.png` | `43e73e0fb1a9b7cc191bfc67fb569f6e00e709791c857aff8b85a47604ac35f9` |
+| `forms-5-1.png` | `dd5402c7631d5d71113d5191b04c3608fbc0d75627f28141bac576a95fd76ef2` |
+| `forms-6-1.png` | `846410d0c46f6a649d339502b2cef822d869b64bef827dec64bf84d9208d901e` |
+| `forms-7-1.png` | `0c21dc9ea23a780cab866b5719b414200d1941415b3263f2ac3469ddca793df2` |
+| `forms-8-1.png` | `860613e8ff1b3e0d4389ce84ebddbbc99bf5a2d34cd629ced35e84a50786f943` |
 | `lists-1-1.png` | `19f13a177d3b0d844f97a0d5d9423f8d4f4123879e3449dbd3ac5498530c13c3` |
 | `lists-2-1.png` | `cbc4e848aceeae5ff417f6eeed10db6b710da2384728dcd71b0a15ea2d5767c7` |
 | `lists-2-2.png` | `48f61aceefe24b7313426f7adc09e32b18b1e0d7def9964d676f4e2d92d9abab` |
@@ -261,34 +261,34 @@ The products ran from source, version 0.1.0, on Linux. Windows, macOS and instal
 | `lists-6-1.png` | `badc42cd972945370219ee230d6ba62ed050a042427fc42fd622a22eb1c41fe4` |
 | `lists-7-1.png` | `e184aa3c8e91c653461786af159c6421fbea417444b06a44ec54a0cf2a61f546` |
 | `lists-8-1.png` | `fc313744d164ce66a3e8862e4f1764a8d015c13cc9bbc835cc56d42e72b2ef1b` |
-| `planner-1-1.png` | `8916ecd898d74373dc20d4026b725c615ccfd804358a85a4441c318706842c7c` |
-| `planner-2-1.png` | `4787e2f8f661ef8c512d31875ad2044e346262f4852e546d77e7d764c691fbeb` |
-| `planner-2-2.png` | `80d1650ef1dedcc0ed17156c1373b020ec4eda40a931716c98a94cde5a8eac97` |
-| `planner-3-1.png` | `b87c6d1af20d12d61c23cab1b29240f77fc3f76c5ff7c6c3230a890dea5ddaf4` |
-| `planner-4-1.png` | `248f871e6dca9d6a8fdac2fa2ae2e9421c306e950ea1a1fd5f75ec8712230942` |
-| `planner-5-1.png` | `bb161695256a05de22f093a4418cc9be3ab899d664cf750338269d01af833a75` |
-| `planner-6-1.png` | `a95b7b74f2cf09d19bf344dcf0f97f5b2018ed7dfd6d08f784e6a5917a82ab83` |
-| `planner-7-1.png` | `be7648325c905f631d034f47b9e42c5bdccffbe87186e4aa5b93f977e3f86113` |
-| `planner-8-1.png` | `459b47d184ef6ee764f7ac0886deb278bfe260f2cc7e4144d7285a2f23b51412` |
-| `planner-9-1.png` | `8ae266f38c2686dfaa2e8d9b6fcedebdf2c90615dae2bf6fb84c5bacd15e14c5` |
-| `to-do-1-1.png` | `71e7baf1b927f3ae66b9251d876f90be3c69c9108b78a02e23fa0c55dc76007f` |
-| `to-do-2-1.png` | `c7cd6d90b024d2d9644467fb9a9eb07053e01ddc44cf636fd7c5c6d6d94e463a` |
-| `to-do-3-1.png` | `d1246ba83e13d6519147cb0b8cd67065050b8cfcaf2cee9b9b4d0cedecc7f216` |
-| `to-do-4-1.png` | `50a8a5c995e9b8207cd38f6bd366d82311ade25819d80e8fb80044407368a092` |
-| `to-do-4-2.png` | `7ad9928f4aa4e1fc57ebc9407061f7b449c21fffa6e39278a7d5463187541c3d` |
-| `to-do-5-1.png` | `d3eff14db90dc410989971d7a8a6d1a2570c4c67edc0b9b3623e81f14e44ae70` |
-| `to-do-6-1.png` | `2cdf033aa67eb17b6ac1e4958cc22e684a0c564028ce9a69b03eac976325c725` |
-| `to-do-7-1.png` | `0d43715ad75f46ee0cc8b940911e4c06f482e575d3f0f019012efae11bcc92e7` |
-| `to-do-8-1.png` | `caa424716e9ebbf0eacccc1655b2223179f48abb317c9af8c77a0c3d3904a1b9` |
-| `to-do-9-1.png` | `610ac0623c358a6ffda8f077695321dacfdc760c4624b721aec44d9dd3991e04` |
+| `planner-1-1.png` | `4eabd4d8bcdc5b7ec624762b5546821e751d11d82b3bf74d65589b5c70a7893e` |
+| `planner-2-1.png` | `e8ae185d46347a27dfb0eb8868759c1162865c1ce1d751bcb0862c8f814bf202` |
+| `planner-2-2.png` | `7d549b0797ca471287cebe5e5ba6ed4d44765a757b423b3b5c7cd85b9ee7b7e5` |
+| `planner-3-1.png` | `d2072dcd07f8432ce543fef9706fb5cbdc22d715920eb590980720ff3ae2d207` |
+| `planner-4-1.png` | `a1876a4a5e83cb0265651b4df1619489a13e7b982b680c2954279ffdba31a702` |
+| `planner-5-1.png` | `df40eb0688a7bbbd6c93d2086fc3ec0ed6db8a0293393d8b56fcc69d4d896e0a` |
+| `planner-6-1.png` | `68332ecc61e84c8585743d9f7c9d1e96651e5fbc4a6ee7b8c52e616d936b8bbe` |
+| `planner-7-1.png` | `aec5aa14856d9799ad4e1e463320e5c93c948112264b8b926336b436b2f6afce` |
+| `planner-8-1.png` | `6c99beb7a484f5b1508c9134c95e714aa3d943270f52567bae69c994f606da33` |
+| `planner-9-1.png` | `6fc4b8097c7375c687155b2711bc3ac27406cdbe8a06691d2fd3c45a411da921` |
+| `to-do-1-1.png` | `34f94886479fe84f156ce4d3aa6bb900249fb57ad43b46c80644be2163cd1235` |
+| `to-do-2-1.png` | `b38b2fb9f92098a1bd30021064190789512669c02e3ac048adcd019bf77e0c51` |
+| `to-do-3-1.png` | `55e121ace25651529ea4812852758604abc2c320c30b04342f3e0791d0485f86` |
+| `to-do-4-1.png` | `dd574bbba275035ed6e7153cac3aa55c1f03c5efb9be4a47666e4b267b068575` |
+| `to-do-4-2.png` | `06cc0a345cc11fff8698e5b42923e26ea0a4e863c88c8fe505dab15aa11300bb` |
+| `to-do-5-1.png` | `cc711a0d701e1bb477e4da5ff7950fac42e4686c02f747320be89c89883c2e40` |
+| `to-do-6-1.png` | `3c3bfdccb1e4c297b1de2be486dfd75c6dbc6f03781e542a272c784ccd8d70be` |
+| `to-do-7-1.png` | `556080f238fcbcbe534c2f15077b79a86c08b250c067d1a27b69e2711a9bb3a2` |
+| `to-do-8-1.png` | `5314d96c627b50412605efc87f1acda58cccc88f0b2fa568acf41332e9007c5d` |
+| `to-do-9-1.png` | `b89448d67b9b5add168ad15f460d394287bf41578aa8ec4744844b4598db5bff` |
 | `workspace-1-1.png` | `0dd1a8828955d7ebdb7381e88459a849c2191670ee79cd9bf9080341863037a3` |
-| `workspace-1-2.png` | `6c12efee864fc74c0057432fb28f00169ac73baa1c1aa068d3a591039adade7e` |
-| `workspace-2-1.png` | `f12db2af1ca6295095ea9bd708b73bbf1139cd7b06170055a560983c35f4de4b` |
-| `workspace-3-1.png` | `6cd8473119b6ab6369c8e1578500c3f3749a33c4ac36a19f9d98321238d69738` |
-| `workspace-4-1.png` | `e0cd275f804a21f414c613f6b708f335fbeb54da43542a9ec711da792ff4df0b` |
-| `workspace-5-1.png` | `0e4c75f359c028fe325dc1d9bd7eb3ef0709aa0dbbdc809b17ae7a836aa1d4c8` |
-| `workspace-6-1.png` | `6a3638bc0ea0a2f70c7982e4db877a3c3c87a1815db5f7e6b610c65a5bae1644` |
-| `workspace-7-1.png` | `347c14cb49e16366b311a9a4a64ffd4ad4716a9a22af008b2cf018c722088ceb` |
+| `workspace-1-2.png` | `ba693a1868e2a377f5ff49f9471552504dc1c9b016d3be6f3838f764969dbf3f` |
+| `workspace-2-1.png` | `89c624c26e6673a2d61e0c30df2f82426e39cdb91abbfbae74dbaac87329da78` |
+| `workspace-3-1.png` | `07742a4302041d32dec6bde7d67a869aca43d2a051f79c9e50fceb50fd9d13dc` |
+| `workspace-4-1.png` | `dd8e88ae9fd905155d6cd6d2ac5b69373714176568064b724a6e4f10be5fc32a` |
+| `workspace-5-1.png` | `05dc7582c68793cd5299c138bd937390e1331faa76fd2ff8fdc2264d6ca1e56f` |
+| `workspace-6-1.png` | `5f5dbc0547918d7f066ea5db938c1d8935e8ad2a01dbacb56a7b7cfae3647fc6` |
+| `workspace-7-1.png` | `eef9a248bd9cbf38181a17169dcd5db8eca84bcc1e6689771213d3d489edbb9d` |
 | `workspace-8-1.png` | `728313f3776aeadfb52a3af4f577e786a35872ce2d05717df963884211146774` |
 
 ## Full guides rewritten — 20 December 2026
@@ -339,7 +339,7 @@ Each picture is a capture of the product window at 1200 by 780 with made-up cont
 | `database-9.png` | `875cc597a898f929b8d4e7d984eb638e63f453a5d21c2972481153cfd7c1e3dd` |
 | `decks-1.png` | `338f34060cb6f0272958d13df3df05509f9279a7b43369b940a2a7c46871fbcf` |
 | `decks-2.png` | `412bd337a2682e8f48a6927f34d6fb2a5d1ccab3ecaef031b4be16424937d1be` |
-| `decks-3.png` | `6f6e9e7730c54218360402cffe19b6a7dbdba206f06e6fdf6173916260271f75` |
+| `decks-3.png` | `2fe7b87f97aa4f1a40efe60f75751de05b132460079664ef1b0923002d73a582` |
 | `decks-4.png` | `119d1bee6286229442588ad13b5e4e8de25d52a2b5223fe8b41563dd71b90ddd` |
 | `decks-5.png` | `a59e1c0d0a73581693617e2ed602dc4d9824f431a460a7f02f4c7b85a51000d6` |
 | `decks-6.png` | `6ec646a1df5f06099cec91da359eba51c1dcc5bb64f93dcce684153ef0b43868` |
@@ -388,11 +388,11 @@ Each picture is a capture of the product window at 1200 by 780 with made-up cont
 | `planner-7.png` | `fb569896f4f4cb41db85a5b94e06d3dc5c8cfcd4a001e79b2f9c81ecc9f7898a` |
 | `sheets-1.png` | `2f262fade7b5a52c1abaf802058299a5c88c851a0ae49c9799d445ff6d3833a3` |
 | `sheets-2.png` | `e01b30327b109b9d2ad8ff3b509bbe321a084786111c55d53f6e53d8d1bd500b` |
-| `sheets-3.png` | `2b132e2a58cd94c08bfac9e48c4935517564e040590299950530337b99892e21` |
+| `sheets-3.png` | `f54cda3baca7f75098f540afdae7ceeb067c34a58096cc9f8e115528966adb61` |
 | `sheets-4.png` | `aaf31cbd3e6ea827e2124a7503760fb736d2702406906c826353ed7418da4398` |
 | `sheets-5.png` | `05fb1d04cc47edd860ee9f1f789b0f0dc125fc06bda03d5245d96f351384e932` |
-| `sheets-6.png` | `9dc5f41dae5b7c70b47ad41524656ff51ee6d71020ba69bf886ce0891b3be88a` |
-| `sheets-7.png` | `62f39c5044601f12762d69789f11a244913a432584cc1eeaacd86bcadcbb0b30` |
+| `sheets-6.png` | `2e7f273d76367d7128bf56e0ab903e8a0bc47e600c8882f0ee09fb635b356f0b` |
+| `sheets-7.png` | `2878afc0918605c5dca2710eb30ad5e992c67630985119fd362f2b3fd12281d8` |
 | `sheets-8.png` | `d104ef89cea9570cf0aa77ad70085778d94797e535c066b08afd8b5ba3ed4509` |
 | `simple-database.png` | `c2a95d8f327c054f70a955365f12b85bcbdbbc65b2f4b03b675e07212750641b` |
 | `simple-decks.png` | `f4fc550bfabbd97eca725b4cb51de8ec0704324612dc0be320d64e245020b0d8` |
@@ -515,3 +515,22 @@ Three more examples for each product, 116 in all. They were carried out the same
 | `workspace-9-1.png` | `7037b0233cb900825471048c66e77d520ba592d92a5c58e0bb77b31b55c80b18` |
 | `workspace-10-1.png` | `addbc60f2bbed30844564728b7dc1496991de55d0fdbcb4cceed0fdb49738097` |
 | `workspace-11-1.png` | `939699c1a743428b3f9bac3823e7a6d196afcd6da2ffb32b032861db1a6bd303` |
+
+## Every guide and example carried out again — 20 December 2026, afternoon
+
+Sheets, Decks, Forms, To Do and Database changed during the day. Their full guides, simple guides and all examples were carried out again at the commits below. The first 86 examples were also carried out again in the other five products, whose source had not changed since their guides were checked. Every written step still worked. 77 guide and example pictures looked different, so they were replaced.
+
+| Product | Source commit |
+| --- | --- |
+| Pages | `1ffb4bc` |
+| Sheets | `8068ac0` |
+| Decks | `b325550` |
+| Notes | `454ea94` |
+| Database | `b90895a` |
+| Forms | `bf971c4` |
+| Lists | `30268c7` |
+| Planner | `99b5180` |
+| To Do | `7f0f3a0` |
+| Workspace | `16655a7` |
+
+The products ran from source on Linux. In Forms, To Do and Database the shared Brightdesk Voice part was added from its own repository at the commit each product names. In Pages the first empty line was put in by script, because a new, empty document still does not take typing. All ten full guides stay at **Needs review**.
