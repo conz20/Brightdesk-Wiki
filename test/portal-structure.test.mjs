@@ -174,7 +174,8 @@ test('every page shows the Brightdesk brand mark', () => {
   const technical = readWithIncludes(layouts[1]);
   for (const layout of [everyday, technical]) {
     assert.ok(layout.includes('src="{{ \'/favicon.svg\' | relative_url }}"'));
-    assert.ok(layout.includes('aria-label="Brightdesk Help home"'));
+    assert.ok(layout.includes('aria-label="Brightdesk Wiki home"'));
+    assert.ok(layout.includes('<span>Brightdesk <span class="brand-light">Wiki</span></span>'));
   }
   const favicon = read('docs/favicon.svg');
   assert.match(favicon, /four-panel Brightdesk symbol/);
