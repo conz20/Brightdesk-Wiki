@@ -1,6 +1,6 @@
 title: Brightdesk Help
 description: Public, read-only customer help for Brightdesk desktop products.
-url: "https://brightdesk-help.pages.dev"
+url: "https://brightdesk-wiki.pages.dev"
 baseurl: ""
 include:
   - _headers

@@ -29,7 +29,7 @@ test('Brightdesk Pages skill fixes the private project, free hostname, build, ru
     '54 HTML pages',
     '309 local assets',
     '364 files total',
-    'https://brightdesk-help.pages.dev/',
+    'https://brightdesk-wiki.pages.dev/',
     'Only select repositories',
     'Do not add paid plans',
     'does not require Cloudflare API credentials'

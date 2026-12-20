@@ -10,12 +10,12 @@ The source repository conz20/Brightdesk-Wiki remains private. The current PR #6 
 
 ## Owner authorisation and cost boundary
 
-- The owner approved Cloudflare Pages Free and chose the free project hostname as the canonical public Help address: **https://brightdesk-help.pages.dev/**.
+- The owner approved Cloudflare Pages Free and chose the free project hostname as the canonical public Help address: **https://brightdesk-wiki.pages.dev/**.
 - No paid custom domain, domain purchase, transfer, subscription, Cloudflare upgrade, DNS change or nameserver change is required or authorised.
 - Keep the source repository private. The public website is served from the Cloudflare Pages project hostname; the source repository is not made public.
 - Cloudflare successfully built and deployed pull-request previews for this private repository, including PR #6. This confirms that a Pages project and GitHub integration are active, but does not independently verify production settings or the exact deployed production commit.
 - Verify the GitHub App is scoped to **Only select repositories** with conz20/Brightdesk-Wiki as the only selected repository. Do not grant Cloudflare access to other Brightdesk repositories.
-- Keep the existing Pages project named **brightdesk-help**. Do not create a duplicate project.
+- On 20 December 2026 the owner asked for the address to say wiki. Cloudflare cannot change the hostname of a project, so a second project named **brightdesk-wiki** was made with the same settings. Keep the first project, **brightdesk-help**, so that older links still open. Do not create any more projects.
 - Do not configure a custom domain or change DNS/nameservers. The free `pages.dev` hostname is the approved customer-facing address.
 
 
@@ -23,13 +23,13 @@ Cloudflare Pages Free currently allows 500 builds per month and one concurrent b
 
 ## Cloudflare project configuration
 
-The existing Cloudflare Pages project is named **brightdesk-help**, as shown by successful PR preview deployment checks on 14 November 2026. Do not create a duplicate project. Verify the existing project's Git repository, production branch and build settings against the table below. Confirm its GitHub App access scope before production.
+The Cloudflare Pages project customers use is named **brightdesk-wiki**. The first project, **brightdesk-help**, builds the same source and only keeps older links working. Verify each project's Git repository, production branch and build settings against the table below. Confirm its GitHub App access scope before production.
 
 Use these exact settings:
 
 | Setting | Value |
 | --- | --- |
-| Project name | Choose an available name such as brightdesk-help; confirm the resulting pages.dev address before updating app links |
+| Project name | brightdesk-wiki |
 | Production branch | main |
 | Root directory | / (repository root) |
 | Build command | npm run build:cloudflare |
@@ -37,8 +37,8 @@ Use these exact settings:
 | Node.js version | .node-version sets 26.14.0 |
 | Ruby version | .ruby-version sets 4.0.10 |
 | Preview branch | **None** |
-| Customer-facing public address | `https://brightdesk-help.pages.dev/` (canonical free project hostname) |
-| Cloudflare Pages project hostname | `https://brightdesk-help.pages.dev/` (public customer Help address) |
+| Customer-facing public address | `https://brightdesk-wiki.pages.dev/` (canonical free project hostname) |
+| Cloudflare Pages project hostname | `https://brightdesk-wiki.pages.dev/` (public customer Help address) |
 | DNS / custom domain | Not required; do not change DNS or nameservers |
 
 Cloudflare's build image supports selecting Node.js and Ruby versions using the repository's .node-version and .ruby-version files. The Jekyll build reads the root Gemfile and the root _config.yml; the configured source is docs/ and the output is _site/.
@@ -117,13 +117,13 @@ Before relying on a result, confirm all three match: repository `conz20/Brightde
 
 ## Current publication status and release
 
-Cloudflare Pages Free is active for the project **brightdesk-help**. The canonical public customer Help address is **https://brightdesk-help.pages.dev/**. PR-specific preview URLs are review links and are not the canonical address.
+Cloudflare Pages Free is active for the project **brightdesk-wiki**. The canonical public customer Help address is **https://brightdesk-wiki.pages.dev/**. PR-specific preview URLs are review links and are not the canonical address.
 
 Before reporting the latest source as live:
 
 1. Confirm the Cloudflare GitHub App is scoped to **only** conz20/Brightdesk-Wiki.
 2. Confirm the production branch is `main`, the build command is `npm run build:cloudflare`, and the output directory is `_site`.
-3. Confirm the project hostname `https://brightdesk-help.pages.dev/` serves the production deployment over valid HTTPS.
+3. Confirm the project hostname `https://brightdesk-wiki.pages.dev/` serves the production deployment over valid HTTPS.
 4. Record the exact deployed commit SHA and compare it with the intended reviewed source commit.
 5. Open the homepage, Suite guide and all ten product guides. Check navigation, local search, local CSS, keyboard focus and narrow-screen layout.
 6. Keep the source repository private and the customer site static, read-only and free of tracking, analytics, external scripts, external fonts and external images.

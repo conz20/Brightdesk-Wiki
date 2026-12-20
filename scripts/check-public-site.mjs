@@ -221,14 +221,14 @@ function stripApprovedMetadataUrls(html) {
     /<script\b(?=[^>]*\btype=["']application\/ld\+json["'])[^>]*>[\s\S]*?<\/script>/gi,
     tag => tag
       .replace(/https:\/\/schema\.org/gi, '')
-      .replace(/https:\/\/brightdesk-help\.pages\.dev\//gi, '')
+      .replace(/https:\/\/brightdesk-wiki\.pages\.dev\//gi, '')
   );
   return withoutApprovedStructuredDataUrls.replace(/<(?:link|meta)\b[^>]*>/gi, tag => {
     const canonical = /<link\b/i.test(tag) && /\brel\s*=\s*(["'])canonical\1/i.test(tag);
     const openGraph = /<meta\b/i.test(tag) && /\bproperty\s*=\s*(["'])og:(?:url|image)\1/i.test(tag);
     const twitter = /<meta\b/i.test(tag) && /\bname\s*=\s*(["'])twitter:image\1/i.test(tag);
     if (!canonical && !openGraph && !twitter) return tag;
-    return tag.replace(/https:\/\/brightdesk-help\.pages\.dev(?=\/)/gi, '');
+    return tag.replace(/https:\/\/brightdesk-wiki\.pages\.dev(?=\/)/gi, '');
   });
 }
 
@@ -459,7 +459,7 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
         structuredData['@context'] !== 'https://schema.org' ||
         structuredData['@type'] !== 'WebSite' ||
         structuredData.name !== 'Brightdesk Help' ||
-        structuredData.url !== 'https://brightdesk-help.pages.dev/' ||
+        structuredData.url !== 'https://brightdesk-wiki.pages.dev/' ||
         structuredData.description !== 'Public, read-only customer help for Brightdesk desktop products.' ||
         structuredData.inLanguage !== 'en-AU') {
       fail(file + ' contains unapproved or non-first-party structured data');

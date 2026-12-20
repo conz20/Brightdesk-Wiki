@@ -7,11 +7,11 @@ Source repository for the separate Brightdesk customer Help website.
 
 ## Website address
 
-### [brightdesk-help.pages.dev](https://brightdesk-help.pages.dev/)
+### [brightdesk-wiki.pages.dev](https://brightdesk-wiki.pages.dev/)
 
 [![Website checks](https://github.com/conz20/Brightdesk-Wiki/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/conz20/Brightdesk-Wiki/actions/workflows/quality.yml?query=branch%3Amain)
 
-This is the permanent address, and the one to give customers. It stays the same when the design changes. It is hosted free on Cloudflare Pages, so no paid domain, subscription or DNS change is needed.
+This is the permanent address, and the one to give customers. It stays the same when the design changes. The first address, brightdesk-help, still opens the same website, so older links keep working. It is hosted free on Cloudflare Pages, so no paid domain, subscription or DNS change is needed.
 
 ### How it stays up to date
 
