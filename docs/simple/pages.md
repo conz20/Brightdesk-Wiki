@@ -20,7 +20,7 @@ Pages is for letters, notes and anything you would write on paper.
 
 <figure><a class="step-picture" href="../assets/images/guides/simple-pages.png"><img src="../assets/images/guides/simple-pages.png" alt="A short letter typed in Pages" width="1200" height="780" loading="lazy"></a></figure>
 
-**What you should see:** Your words are on the page. If nothing shows when you type, see [why a new document may not take typing](../products/pages.html#troubleshooting-and-common-questions).
+**What you should see:** Your words are on the page.
 {: .result }
 
 Ready for more? [Follow the Pages examples with pictures](../examples/pages.html), [open the full Pages guide](../products/pages.html), or [choose another simple guide](index.html).

@@ -28,7 +28,7 @@ For whole jobs from start to finish, open the [Pages examples](../examples/pages
 
 <figure><a class="step-picture" href="../assets/images/guides/pages-1.png"><img src="../assets/images/guides/pages-1.png" alt="A named document in Pages with a few lines typed in it" width="1200" height="780" loading="lazy"></a></figure>
 
-Pages saves on this computer as you go. If nothing shows when you type in a new document, see [Why can I not type in a new document?](#troubleshooting-and-common-questions).
+Pages saves on this computer as you go.
 
 ### Add a title and headings
 
@@ -125,11 +125,11 @@ Keep a **Brightdesk project** copy if you plan to carry on writing.
 
 **Why does my Word document look a little different?** Pages keeps most things, but not everything Word can do. Keep the original until you are happy with the copy.
 
-**Why can I not type in a new document?** In the version checked for this guide, a new, empty document did not take typing. It is a known fault, not something you did wrong.
+**Why can I not type in a new document?** If you have a copy of Pages from before 20 December 2026, a new, empty document may not take typing. Update Pages, then try again.
 
 ## Current feature boundaries
 
-Pages keeps everything on this computer. It does not do everything Word does, and it does not let several people write at once. A long paragraph or table is not split across two pages. In the version checked for this guide, a new, empty document did not take typing. For this guide, the first empty line was put in by script, and everything after it was typed.
+Pages keeps everything on this computer. It does not do everything Word does, and it does not let several people write at once. A long paragraph or table is not split across two pages.
 
 ## Guide status
 
