@@ -611,22 +611,14 @@ test('side-list icons may be decorative only inside a link that names the produc
   assert.throws(() => checkPublicSite({ siteRoot }), /meaningful alternative text/);
 });
 
-test('only the home page may have a second search field, and no other kind of field', t => {
-  const siteRoot = siteFixture(t);
-  const add = (name, field) => {
+test('no page may have a second search field', t => {
+  for (const name of ['index.html', 'products/pages.html']) {
+    const siteRoot = siteFixture(t);
+    assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
     const file = path.join(siteRoot, name);
-    const html = fs.readFileSync(file, 'utf8');
-    fs.writeFileSync(file, html.replace('</body>', field + '</body>'));
-    return () => fs.writeFileSync(file, html);
-  };
-  const undoHome = add('index.html', '<input id="home-search" type="search">');
-  assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
-  undoHome();
-  const undoText = add('index.html', '<input id="home-search" type="text">');
-  assert.throws(() => checkPublicSite({ siteRoot }), /approved read-only Help search field/);
-  undoText();
-  add('products/pages.html', '<input id="home-search" type="search">');
-  assert.throws(() => checkPublicSite({ siteRoot }), /approved read-only Help search field/);
+    fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace('</body>', '<input id="home-search" type="search"></body>'));
+    assert.throws(() => checkPublicSite({ siteRoot }), /approved read-only Help search field/, name);
+  }
 });
 
 test('a page that shows a guide picture of another product is rejected', t => {
