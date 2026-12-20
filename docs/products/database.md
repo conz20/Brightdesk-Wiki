@@ -143,4 +143,4 @@ Database keeps everything on this computer. It does not go online or let several
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Database technical reference](../technical/products/database.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

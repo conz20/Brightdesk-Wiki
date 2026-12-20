@@ -1,6 +1,6 @@
 # Brightdesk Wiki visual asset library
 
-This directory is the source-controlled visual library for the Brightdesk Help website.
+This directory is the source-controlled visual library for the Brightdesk Wiki website.
 
 ## Asset rules
 

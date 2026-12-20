@@ -79,4 +79,4 @@ There is no checked repair tool yet. Do not delete your project files to try to 
 - [Languages and spelling](languages-and-spelling.html)
 - [Troubleshooting](troubleshooting.html)
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

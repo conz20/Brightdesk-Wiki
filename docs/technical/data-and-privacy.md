@@ -1,7 +1,7 @@
 ---
 layout: technical
 title: Brightdesk data and privacy
-description: Customer data boundaries for Brightdesk desktop products and the separate Help website.
+description: Customer data boundaries for Brightdesk desktop products and the separate Wiki website.
 permalink: /technical/data-and-privacy.html
 ---
 
@@ -31,9 +31,9 @@ None of these sends your documents, your name or how you use Brightdesk. Dictati
 
 Each product reference lists what is deleted when you remove something.
 
-## Help website boundary
+## Wiki website boundary
 
-Brightdesk Help is one static, read-only website with simple guides, full guides and technical references. Search covers all of them and runs in your browser.
+Brightdesk Wiki is one static, read-only website with simple guides, full guides and technical references. Search covers all of them and runs in your browser.
 
 - Visitors do not create accounts or sign in.
 - The sites do not contain contact forms, comments, uploads or public editing.
@@ -42,7 +42,7 @@ Brightdesk Help is one static, read-only website with simple guides, full guides
 
 ## What this means
 
-Readers can consult the Help and technical reference pages without connecting their desktop work to the website. Opening a documentation link never launches or controls the installed Brightdesk products.
+Readers can consult the guides and technical reference pages without connecting their desktop work to the website. Opening a documentation link never launches or controls the installed Brightdesk products.
 
 ## Related references
 

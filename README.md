@@ -3,7 +3,7 @@
 > **Portfolio contract:** This repository follows the [Brightdesk Portfolio Charter](https://github.com/conz20/Brightdesk-suite/blob/main/docs/architecture/BRIGHTDESK_PORTFOLIO_CHARTER.md) alongside its repository-specific requirements.
 
 
-Source repository for the separate Brightdesk customer Help website.
+Source repository for the separate Brightdesk Wiki website, which helps customers use Brightdesk.
 
 ## Website address
 
@@ -23,7 +23,7 @@ The badge above shows whether the latest checks passed. The [list of changes](ht
 
 ## What Brightdesk Wiki covers
 
-Brightdesk Help supports the integrated Brightdesk Suite and exactly ten customer products:
+Brightdesk Wiki supports the integrated Brightdesk Suite and exactly ten customer products:
 
 1. Pages
 2. Sheets
@@ -44,7 +44,7 @@ Brightdesk-AI and shared engineering repositories are engineering tools, not cus
 
 There will be **no mobile application, mobile app version, Android release or iOS release** for the Suite or any of the ten products. Do not create mobile product projects, mobile build targets, mobile installers or mobile product guides.
 
-The Brightdesk Help website may reflow so its pages remain readable in a narrow browser window. That is responsive website presentation only; it does not mean Brightdesk software is available on phones or tablets.
+The Brightdesk Wiki website may reflow so its pages remain readable in a narrow browser window. That is responsive website presentation only; it does not mean Brightdesk software is available on phones or tablets.
 
 ## Wiki structure
 
@@ -73,9 +73,9 @@ One search covers every page. It runs in the visitor's browser, and no account i
 
 - **Design:** white pages, or graphite ones when the visitor's computer is set to dark, with teal links. Each product keeps its own colour.
 - **Simple guides:** one for each product, with a picture, tried in the products running from source on Linux. Windows, macOS and installed copies are still to be tested.
-- **Full guides:** rewritten in December 2026 and carried out in the products running from source on Linux, with a picture for every task. They stay marked **Needs review** until they are checked in installed copies.
+- **Full guides:** carried out again on 20 December 2026 in the newest products, run from source on Linux, with a picture for every task. They stay marked **Needs review** until they are checked in installed copies.
 - **Worked examples:** 116, each with real pictures.
-- **Ease of use:** every page was checked by an automated accessibility tool (axe) in light, dark and narrow windows. One warning is left, about the side panel, and it is a false alarm: the Tab key reaches every link there. A full guide was walked through with the Tab key. A person using a screen reader has not tried it yet.
+- **Ease of use:** every page was checked by an automated accessibility tool (axe) in light, dark and narrow windows, and walked through with the Tab key. One warning is left, about the side panel, and it is a false alarm: the Tab key reaches every link there. A person using a screen reader has not tried it yet.
 - **Product pictures:** real, but taken from source on Linux. They are not verified screenshots of installed copies.
 
 ## Wiki guide structure
@@ -86,7 +86,7 @@ New pages must pass the build and privacy checks before publication.
 
 ## Design and content
 
-Brightdesk Help must have an original, professional Brightdesk identity and a consistent visual system across the home page, guides, technical reference, search, navigation and article templates. Craft Wiki is an information-architecture reference only. Microsoft Fluent principles may inform clarity and accessibility. Do not copy either brand's logos, code, wording, assets or page designs.
+Brightdesk Wiki must have an original, professional Brightdesk identity and a consistent visual system across the home page, guides, technical reference, search, navigation and article templates. Craft Wiki is an information-architecture reference only. Microsoft Fluent principles may inform clarity and accessibility. Do not copy either brand's logos, code, wording, assets or page designs.
 
 Workflow illustrations are explanatory diagrams, not screenshots of running Brightdesk software. Genuine screenshots must be captured from current Windows, macOS and Linux desktop builds where those platforms are claimed, with product version, operating system and commit/build evidence recorded. Do not mark an untested workflow as verified.
 
@@ -105,14 +105,17 @@ Cloudflare Pages Free is the approved hosting route. Use the permanent address a
 ## Publication checklist
 
 - [x] Complete and approve the professional visual redesign across all public pages and shared components.
-- [ ] Review every public route on wide desktop and standard laptop screens; confirm narrow browser layouts remain readable as a website.
-- [ ] Capture genuine screenshots from current running desktop builds of the Suite and all ten products, with evidence recorded.
-- [ ] Verify every documented workflow on each desktop operating system it claims to support: Windows, macOS and Linux.
-- [ ] Complete keyboard, visible-focus, contrast and screen-reader review.
-- [ ] Pass exact-head automated tests, Markdown-link checks, Jekyll build and public-output privacy audit.
-- [ ] Verify the Cloudflare production deployment, HTTPS and deployed commit at the permanent customer address after each release.
+- [x] Review every public route on wide desktop and standard laptop screens; confirm narrow browser layouts remain readable as a website. *All 54 pages at five sizes, 20 December 2026.*
+- [x] Capture genuine screenshots of the Suite and all ten products, with evidence recorded. *On Linux, run from source, 20 December 2026.*
+- [x] Carry out every guide and example on Linux, run from source. *20 December 2026. The file windows in Notes were not covered.*
+- [ ] Carry out every guide in installed copies on Windows.
+- [ ] Carry out every guide in installed copies on macOS.
+- [ ] Carry out every guide in installed copies on Linux.
+- [x] Complete keyboard, visible-focus and contrast review. *All 54 pages, 20 December 2026.*
+- [ ] Have a person try the website with a screen reader.
+- [x] Pass exact-head automated tests, Markdown-link checks, Jekyll build and public-output privacy audit. *Runs on every change. The badge at the top shows the latest result.*
+- [x] Verify the Cloudflare production deployment, HTTPS and deployed commit at the permanent customer address after each release. *Last done 20 December 2026.*
 - [ ] Confirm with the owner whether this source repository should be public or private.
-
 
 ## Development runtime
 

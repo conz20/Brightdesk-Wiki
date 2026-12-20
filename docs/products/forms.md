@@ -87,7 +87,7 @@ Choices and short answers are marked for you. You mark long answers yourself in 
 
 <figure><a class="step-picture" href="../assets/images/guides/forms-6.png"><img src="../assets/images/guides/forms-6.png" alt="A form in Preview in Forms, filled in and ready to submit" width="1200" height="780" loading="lazy"></a></figure>
 
-The answers are saved on this device.
+The answers are saved on this device. Choose **Fill in again** for the next person.
 
 ### Look at the answers
 
@@ -121,4 +121,4 @@ Forms keeps everything on this computer. It does not publish forms online, make 
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Forms technical reference](../technical/products/forms.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

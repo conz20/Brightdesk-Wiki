@@ -1,4 +1,4 @@
-/* Brightdesk Help. One local stylesheet: no imports, remote files or embedded images. */
+/* Brightdesk Wiki. One local stylesheet: no imports, remote files or embedded images. */
 :root {
   color-scheme: light dark;
   --surface: #ffffff;
@@ -308,6 +308,7 @@ blockquote { margin: 20px 0; padding: 14px 20px; border-radius: 12px; background
   .side > summary, .side h2 { margin-inline: 0; padding-inline: 0; }
 }
 @media (max-width: 600px) {
+  .guide-tabs { flex-wrap: wrap; overflow-x: visible; }
   .all-docs { padding: 4px 12px; }
   .all-docs span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .footer-links { grid-template-columns: 1fr 1fr; }

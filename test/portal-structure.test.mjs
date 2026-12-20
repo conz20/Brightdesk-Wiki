@@ -233,7 +233,7 @@ test('both help areas explain the browser translation privacy boundary', () => {
     assert.match(layout, /Translation is provided by your browser or its provider, not Brightdesk/);
     assert.match(layout, /that provider may process page text/);
     assert.match(layout, /Check its translation and privacy settings before using the feature/);
-    assert.match(layout, /Brightdesk Help does not run a separate translation service/);
+    assert.match(layout, /Brightdesk Wiki does not run a separate translation service/);
   }
 });
 

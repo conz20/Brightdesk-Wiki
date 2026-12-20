@@ -77,7 +77,9 @@ test('Database and Lists guides warn when a table or list is deleted', () => {
   const lists = fs.readFileSync(path.join(productDirectory, 'lists.md'), 'utf8');
   assert.match(database, /remove that table and its records/i);
   assert.match(database, /must keep at least one table/i);
-  assert.match(lists, /remove the list and all its records/i);
+  assert.match(lists, /asks first/i);
+  assert.match(lists, /Recycle bin\*\* for 30 days/);
+  assert.match(lists, /choose \*\*Restore\*\*/i);
 });
 
 test('published product icons remain byte-for-byte copies of the canonical asset library', () => {

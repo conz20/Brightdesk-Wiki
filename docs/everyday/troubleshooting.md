@@ -51,4 +51,4 @@ Do not delete your project files. Do not choose **Remove** to try to mend a prod
 
 The [technical reference](../technical/index.html) covers file types, limits and where your work is kept.
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

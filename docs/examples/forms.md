@@ -145,7 +145,7 @@ A **Net Promoter Score** question asks for a number from 0 to 10.
   <li><p>Choose <strong>New form</strong>, type a name and choose <strong>Create</strong>.</p></li>
   <li><p>Choose <strong>Net Promoter Score</strong> and type your question.</p>
     <a class="step-picture" href="../assets/images/examples/forms-11-1.png"><img src="../assets/images/examples/forms-11-1.png" alt="A Net Promoter Score question in Forms" width="1200" height="780" loading="lazy"></a></li>
-  <li><p>Choose <strong>Preview</strong>, pick a number and choose <strong>Submit</strong>. Do it once for each person.</p></li>
+  <li><p>Choose <strong>Preview</strong>, pick a number and choose <strong>Submit</strong>. Choose <strong>Fill in again</strong> for the next person.</p></li>
   <li><p>Choose <strong>Responses</strong> to see your score.</p>
     <a class="step-picture" href="../assets/images/examples/forms-11-2.png"><img src="../assets/images/examples/forms-11-2.png" alt="The score from three answers on the Responses page in Forms" width="1200" height="780" loading="lazy"></a></li>
 </ol>

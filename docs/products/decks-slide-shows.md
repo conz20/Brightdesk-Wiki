@@ -55,4 +55,4 @@ The steps were checked in Decks running on Linux in December 2026, with one scre
 - [Decks examples with pictures](../examples/decks.html)
 - [Fix a problem](../everyday/troubleshooting.html)
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)

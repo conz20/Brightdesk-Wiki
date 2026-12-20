@@ -140,4 +140,4 @@ Decks keeps everything on this computer. It does not show slides online or let s
 
 For product behaviour, file handling and technical boundaries, see the [Brightdesk Decks technical reference](../technical/products/decks.html).
 
-[Back to Brightdesk Help](../index.html)
+[Back to Brightdesk Wiki](../index.html)
