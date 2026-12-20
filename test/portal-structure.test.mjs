@@ -82,6 +82,14 @@ test('the homepage groups the ten products like the side list, with a dock of ev
   for (const [, title, size, cards] of groups) assert.equal(cards.match(/class="product-card /g).length, Number(size), title);
 });
 
+test('nothing in the welcome area sits on top of the dock', () => {
+  const css = read('docs/assets/css/site.css');
+  const rule = selector => css.match(new RegExp('^\\' + selector + ' \\{([^}]*)\\}', 'm'))[1];
+  assert.doesNotMatch(rule('.home-hero-intro'), /z-index|position/);
+  assert.doesNotMatch(rule('.home-hero'), /overflow|z-index/);
+  assert.match(rule('.home-dock'), /z-index: 1;/);
+});
+
 test('every real job on the homepage opens an example that exists', () => {
   const jobs = [...read('docs/index.md').matchAll(/href="examples\/([a-z-]+)\.html#([a-z0-9-]+)"/g)];
   assert.equal(jobs.length, 8);
