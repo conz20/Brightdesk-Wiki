@@ -195,8 +195,8 @@ details[open] > summary > .arrow { transform: rotate(180deg); }
 
 /* Home page */
 .content-card-home { max-width: none; padding: 0; }
-.home-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px clamp(28px, 4vw, 60px); align-items: start; overflow: clip; overflow-clip-margin: 0px; padding: 0 0 0 clamp(18px, 4vw, 56px); background: var(--deep); color: #ffffff; }
-.home-hero-intro { position: relative; z-index: 2; padding: clamp(44px, 5.4vw, 80px) 0 112px; }
+.home-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px clamp(28px, 4vw, 60px); align-items: start; padding: 0 0 0 clamp(18px, 4vw, 56px); background: var(--deep); color: #ffffff; }
+.home-hero-intro { padding: clamp(44px, 5.4vw, 80px) 0 112px; }
 .home-hero h1 { margin: 0; font-size: clamp(2.5rem, 4.4vw, 3.6rem); line-height: 1.04; letter-spacing: -0.04em; }
 .home-hero p { margin: 14px 0 26px; font-size: 1.19rem; line-height: 1.5; }
 .home-hero .search-status { margin: 8px 0 0; font-size: 0.9375rem; }
@@ -205,7 +205,7 @@ details[open] > summary > .arrow { transform: rotate(180deg); }
 .home-hero .search-mark { left: 19px; top: 19px; }
 .home-hero .search-results { top: 64px; }
 .home-hero a:focus-visible, .home-hero input:focus-visible { outline-color: #ffcf70; }
-.home-desk { position: relative; align-self: stretch; min-height: 380px; }
+.home-desk { position: relative; align-self: stretch; min-height: 380px; overflow: clip; }
 .home-desk .window-picture { position: absolute; max-width: none; border: 0; border-radius: 12px; box-shadow: 0 18px 44px rgb(5 20 19 / 45%); }
 .home-desk picture:nth-child(1) .window-picture { top: 36px; left: 2%; width: 74%; }
 .home-desk picture:nth-child(2) .window-picture { top: 84px; left: 46%; width: 74%; }
