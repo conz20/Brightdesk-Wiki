@@ -7,7 +7,7 @@ const readme = read('README.md');
 
 test('the README gives the same website address the site is built for', () => {
   const address = read('_config.yml').match(/^url: "([^"]+)"$/m)[1];
-  assert.equal(address, 'https://brightdesk-help.pages.dev');
+  assert.equal(address, 'https://brightdesk-wiki.pages.dev');
   assert.ok(readme.includes('](' + address + '/)'), 'README must link to ' + address);
 });
 

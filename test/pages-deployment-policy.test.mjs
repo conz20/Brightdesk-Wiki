@@ -72,7 +72,7 @@ test('Cloudflare Git integration is restricted to the private Wiki repository an
 });
 
 test('customer Help address is the approved free Pages hostname and custom DNS is not required', () => {
-  assert.match(cloudflareGuide, /https:\/\/brightdesk-help\.pages\.dev\//);
+  assert.match(cloudflareGuide, /https:\/\/brightdesk-wiki\.pages\.dev\//);
   assert.match(cloudflareGuide, /canonical free project hostname|canonical public Help address/i);
   assert.match(cloudflareGuide, /No paid custom domain.*DNS change or nameserver change is required/i);
   assert.match(cloudflareGuide, /do not change DNS or nameservers/i);

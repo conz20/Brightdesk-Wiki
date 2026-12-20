@@ -10,7 +10,7 @@ A job that completes with no steps and `runner_id: 0` has not started. Do not de
 
 ## Independent Cloudflare Pages validation route
 
-The existing Pages project, `brightdesk-help`, uses the repository build command:
+The Pages project, `brightdesk-wiki`, uses the repository build command:
 
 ~~~sh
 npm run build:cloudflare

@@ -9,7 +9,7 @@ description: Use when setting up, configuring, deploying, or troubleshooting the
 
 This repository contains the private source for the separate Brightdesk customer Help website. Maintain it as an existing Cloudflare Pages static-site project. Do not migrate it to Workers, introduce Wrangler, or turn it into a customer product.
 
-The only approved customer URL is https://brightdesk-help.pages.dev/. This is Cloudflare Pages' free project hostname and the permanent customer address. PR preview addresses are review-only and never replace it. Do not add or advertise a paid .com custom domain.
+The only approved customer URL is https://brightdesk-wiki.pages.dev/. This is Cloudflare Pages' free project hostname and the permanent customer address. PR preview addresses are review-only and never replace it. Do not add or advertise a paid .com custom domain.
 
 The Help site is optional. It is not bundled with Brightdesk, not required for offline use, and must never receive customer documents or application data.
 
@@ -47,7 +47,7 @@ Cloudflare's GitHub App connection is separate from the Cloudflare API MCP token
 
 ## Domain and DNS safeguards
 
-- The approved customer address is **https://brightdesk-help.pages.dev/**, using Cloudflare's free project hostname.
+- The approved customer address is **https://brightdesk-wiki.pages.dev/**, using Cloudflare's free project hostname.
 - No custom domain purchase, paid registration, DNS record change, nameserver change or DNSSEC change is required or authorised. Never change nameservers, DNS records, DNSSEC or domain registration for this project.
 - Do not configure `help.brightdesk.com`, transfer or change domain registration, or migrate DNS.
 - A custom domain is outside the current project. Any future proposal would require a complete current DNS-zone export, a preservation plan and the owner's explicit approval of the exact change before any action.
@@ -66,7 +66,7 @@ A live-site claim requires:
 - The correct private Wiki repository connected.
 - Production branch main; verify the preview-branch setting against the owner's approved policy (target None).
 - A successful current build and the exact 56-file privacy audit.
-- The free project hostname https://brightdesk-help.pages.dev/ serving the verified production deployment over valid HTTPS.
+- The free project hostname https://brightdesk-wiki.pages.dev/ serving the verified production deployment over valid HTTPS.
 - The deployed commit SHA recorded.
 - The homepage, Suite guide, and all ten product guides checked on the approved free pages.dev URL.
 
