@@ -46,7 +46,7 @@ There will be **no mobile application, mobile app version, Android release or iO
 
 The Brightdesk Help website may reflow so its pages remain readable in a narrow browser window. That is responsive website presentation only; it does not mean Brightdesk software is available on phones or tablets.
 
-## Help structure
+## Wiki structure
 
 Every page has the same ways to get around.
 
