@@ -42,6 +42,7 @@ const EXAMPLE_PICTURES = {
   'to-do': ['1-1', '2-1', '3-1', '4-1', '4-2', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1', '12-1'],
   'workspace': ['1-1', '1-2', '2-1', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '11-1']
 };
+const HOME_EXAMPLES = ['pages-1-1', 'sheets-1-1', 'decks-1-1', 'forms-1-1', 'planner-4-1', 'to-do-1-1'].map(name => 'assets/images/examples/' + name + '.png');
 export const EXAMPLE_PICTURE_FILES = Object.entries(EXAMPLE_PICTURES).flatMap(([product, pictures]) => pictures.map(picture => 'assets/images/examples/' + product + '-' + picture + '.png'));
 // Pictures of each task in a full guide, the Suite pages and the slide-show page, then one for each simple guide and technical reference.
 const GUIDE_PICTURES = { pages: 9, decks: 9, notes: 9, sheets: 8, database: 9, forms: 7, lists: 8, planner: 7, 'to-do': 8, workspace: 8, suite: 8, 'slide-show': 1 };
@@ -389,10 +390,11 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
       const isApprovedBrandMark = isBrandMark(imageTag);
       const isHomeWindow = file === 'index.html' && className === 'window-picture' &&
         PRODUCTS.some(product => source === 'assets/images/windows/' + product + '.png');
+      const isHomeExample = file === 'index.html' && className === 'example-picture' && HOME_EXAMPLES.includes(source);
       const isExamplePicture = /^examples\/[a-z-]+\.html$/.test(file) &&
         source.startsWith('../assets/images/examples/' + file.slice('examples/'.length, -'.html'.length) + '-') &&
         EXAMPLE_PICTURE_FILES.includes(source.slice(3));
-      return !isProductIcon && !isApprovedBrandMark && !isSideIcon(imageTag) && !isHomeWindow && !isExamplePicture && !isGuidePicture(imageTag);
+      return !isProductIcon && !isApprovedBrandMark && !isSideIcon(imageTag) && !isHomeWindow && !isHomeExample && !isExamplePicture && !isGuidePicture(imageTag);
     })) {
       fail(file + ' contains an image outside the approved local Brightdesk brand and product-icon library');
     }
