@@ -21,7 +21,7 @@ This is the permanent address, and the one to give customers. It stays the same 
 
 The badge above shows whether the latest checks passed. The [list of changes](https://github.com/conz20/Brightdesk-Wiki/commits/main/) shows a tick or a cross beside each one, including the Cloudflare build.
 
-## What Brightdesk Help covers
+## What Brightdesk Wiki covers
 
 Brightdesk Help supports the integrated Brightdesk Suite and exactly ten customer products:
 
