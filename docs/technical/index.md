@@ -13,7 +13,7 @@ permalink: /technical/index.html
 <section aria-labelledby="system-reference-title">
   <h2 id="system-reference-title">System</h2>
   <ul class="link-list">
-      <li><a class="home-product-link" href="system-overview.html"><span><strong>System overview</strong><small>How the Suite and its products fit together</small></span></a></li>
+      <li><a class="home-product-link" href="system-overview.html"><span><strong>System overview</strong><small>What your computer needs, and how the Suite and its products fit together</small></span></a></li>
       <li><a class="home-product-link" href="file-formats.html"><span><strong>File formats</strong><small>What each product can open and export</small></span></a></li>
       <li><a class="home-product-link" href="data-and-privacy.html"><span><strong>Data and privacy</strong><small>What stays on your computer</small></span></a></li>
   </ul>

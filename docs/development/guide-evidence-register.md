@@ -552,3 +552,27 @@ All 54 pages were checked with axe-core in light, dark and 390-pixel windows, wi
 ## Typing in a new Pages document — 20 December 2026, evening
 
 Brightdesk-Pages pull request 352 was merged. At commit `50da423`, run from source on Linux, a new, empty document was clicked and typed in with no help from a script. Typing, a new line, emptying the page, typing again and undo all worked. The warnings on the customer pages were removed or now speak of older copies only. Earlier entries in this register describe the product as it was then.
+
+## System requirements — 20 December 2026
+
+- **Operating systems:** Electron 45 supports macOS 13 (Ventura) and later, Windows 10 and later, and Linux releases that Chromium and the distribution still support. See the [Electron 45 read-me](https://unpkg.com/electron@45.0.0/README.md).
+- **Processors:** every product builds Windows x64, universal macOS and Linux x64 installers (`scripts/build-app.js`).
+- **Space:** the size in MB of an unpacked Linux build made with electron-builder. The page rounds up to the next tenth of a gigabyte.
+- **Memory:** the highest total in MB for all of a product's processes while its first examples were carried out, with shared memory counted once. Ubuntu 24.04, 2 cores, no graphics card. The Suite was only opened.
+- **Not measured:** Windows, macOS, installed copies, large files, and any computer with only 4 GB of memory. The minimum and recommended amounts are advice, and the page says so.
+
+| Product | Source commit | Unpacked, MB | Highest memory, MB |
+| --- | --- | --- | --- |
+| Pages | `50da423` | 554 | 669 |
+| Sheets | `ce55d7f` | 518 | 667 |
+| Decks | `af281c3` | 521 | 443 |
+| Notes | `5fb9f30` | 673 | 438 |
+| Database | `d7ce032` | 518 | 433 |
+| Forms | `63910a3` | 517 | 444 |
+| Lists | `07b4406` | 502 | 445 |
+| Planner | `397da8a` | 516 | 456 |
+| To Do | `6849728` | 516 | 436 |
+| Workspace | `36a3083` | 516 | 428 |
+| Suite | `a148bf3` | 334 | 304 |
+
+The first 86 examples were carried out again at these commits. Every step worked. Some pictures no longer match and still have to be replaced.

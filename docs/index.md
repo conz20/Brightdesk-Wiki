@@ -201,7 +201,7 @@ permalink: /index.html
     <li><a href="everyday/troubleshooting.html"><strong>Fix a problem</strong><small>Safe first steps to try.</small></a></li>
     <li><a href="everyday/languages-and-spelling.html"><strong>Languages and spelling</strong><small>Change the menus or check spelling.</small></a></li>
     <li><a href="customer-start-here.html"><strong>Brightdesk Suite</strong><small>See how the products fit together.</small></a></li>
-    <li><a href="technical/index.html"><strong>Technical reference</strong><small>What each product can open and do.</small></a></li>
+    <li><a href="technical/system-overview.html#what-your-computer-needs"><strong>What your computer needs</strong><small>Minimum and recommended, for Windows, Mac and Linux.</small></a></li>
     <li><a href="technical/data-and-privacy.html"><strong>Data and privacy</strong><small>What stays on your computer.</small></a></li>
   </ul>
 </section>

@@ -1,7 +1,7 @@
 ---
 layout: technical
 title: Brightdesk system overview
-description: Product boundaries and the relationship between Brightdesk Suite and its ten local desktop workspaces.
+description: The computer you need for Brightdesk, with minimum and recommended system requirements, and how the Suite and its ten products fit together.
 permalink: /technical/system-overview.html
 ---
 
@@ -9,11 +9,83 @@ permalink: /technical/system-overview.html
 
 Brightdesk is ten products and a Suite. Each product is its own program, with its own installer, window and files. The Suite helps you install, open, update and remove them. It does not run a product inside itself, and the products work without it.
 
-## Supported operating systems
+## What your computer needs
 
-Brightdesk Suite and all ten customer products are desktop software for **Windows, macOS and Linux only**.
+Brightdesk runs on **Windows, Mac and Linux** computers. It does not run on phones or tablets.
 
-There is no mobile application, mobile app edition, Android release or iOS release for Brightdesk Suite or any of its ten products. Phones and tablets are not supported product platforms. A responsive Brightdesk Help webpage is only a website layout; it is not a mobile software release.
+**Minimum** means Brightdesk should open and work, with one or two products open. **Recommended** means it should stay quick with several open.
+
+### Windows
+
+| Part | Minimum | Recommended |
+| --- | --- | --- |
+| Windows version | Windows 10, 64-bit | Windows 11 |
+| Processor | 64-bit Intel or AMD, 2 cores | 64-bit Intel or AMD, 4 cores or more |
+| Memory (RAM) | 4 GB | 8 GB |
+| Free space, one product | 2 GB | 4 GB |
+| Free space, everything | 10 GB | 15 GB |
+| Screen | 1280 × 720 | 1920 × 1080 |
+
+There is no separate version for Windows computers with an Arm processor.
+
+### Mac
+
+| Part | Minimum | Recommended |
+| --- | --- | --- |
+| macOS version | macOS 13 Ventura | The newest macOS your Mac can run |
+| Processor | Intel, or Apple silicon (M1 or later) | Apple silicon (M1 or later) |
+| Memory (RAM) | 4 GB | 8 GB |
+| Free space, one product | 4 GB | 6 GB |
+| Free space, everything | 20 GB | 30 GB |
+| Screen | 1280 × 720 | 1920 × 1080 |
+
+A Mac needs more space because each product holds both the Intel and the Apple silicon version.
+
+### Linux
+
+| Part | Minimum | Recommended |
+| --- | --- | --- |
+| Linux version | A 64-bit Ubuntu, Debian or Fedora that still gets updates | Ubuntu 24.04 LTS or later |
+| Processor | 64-bit Intel or AMD, 2 cores | 64-bit Intel or AMD, 4 cores or more |
+| Memory (RAM) | 4 GB | 8 GB |
+| Free space, one product | 2 GB | 4 GB |
+| Free space, everything | 10 GB | 15 GB |
+| Screen | 1280 × 720 | 1920 × 1080 |
+
+Ubuntu and Debian can use the `.deb` installer. Fedora and others use the AppImage. There is no version for Arm processors.
+
+### What each product uses
+
+Every product runs on the same computers. Pages and Sheets use the most memory, and Notes takes the most space.
+
+| Product | Space once installed | Memory while working |
+| --- | --- | --- |
+| Pages | 0.6 GB | 670 MB |
+| Sheets | 0.6 GB | 670 MB |
+| Decks | 0.6 GB | 450 MB |
+| Notes | 0.7 GB | 450 MB |
+| Database | 0.6 GB | 450 MB |
+| Forms | 0.6 GB | 450 MB |
+| Lists | 0.6 GB | 450 MB |
+| Planner | 0.6 GB | 460 MB |
+| To Do | 0.6 GB | 450 MB |
+| Workspace | 0.6 GB | 450 MB |
+| Brightdesk Suite | 0.4 GB | 310 MB |
+
+With all ten products open at once, expect them to use about 5 GB of memory. If you work that way, choose a computer with 16 GB.
+
+### Other things to know
+
+- **Internet:** only to download Brightdesk, its updates and extras such as more languages. Your everyday work does not need it.
+- **Microphone:** only if you want to dictate. Dictation understands English.
+- **Printer:** only if you want to print on paper.
+- **Graphics card:** you do not need a special one.
+
+### How we worked this out
+
+The oldest Windows and macOS versions, and the kinds of processor, come from the software Brightdesk is built with and from how its installers are made. The space and memory in the product table were measured on Ubuntu 24.04 in December 2026, with small sample files. Bigger files use more. The other amounts are our advice, with room to spare.
+
+No Brightdesk installer has been released yet, and these amounts have not been tried on a real Windows computer or Mac. We will check them again before the first release.
 
 ## Product model
 
