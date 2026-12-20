@@ -1,37 +1,41 @@
 ---
 layout: default
-title: Troubleshooting Brightdesk
-description: Find the right product troubleshooting guide and take safe first steps when something is not working.
+title: Fix a problem
+description: Safe first steps when something is not working, then help for each Brightdesk product.
 status: Source-confirmed
 permalink: /everyday/troubleshooting.html
 ---
 
-# Troubleshooting Brightdesk
+# Fix a problem
 
-Start with the product or part of Brightdesk that is giving you trouble. Each product guide includes common questions and known boundaries.
+Try the safe steps first. Then choose the product that is giving you trouble.
 
-## Before you change anything
+## Safe first steps
 
-1. Read the message on screen and note which product is open.
-2. Save your current project when the product still allows you to do so.
-3. Check that you are using a supported file type.
-4. Use the matching product guide below.
-5. Do not delete project files, reset folders or choose **Remove** as a repair attempt.
+1. Read the message on the screen. Note which product is open.
+2. Save your work, if the product still lets you.
+3. Close the product and open it again.
+4. Try the job once more.
+5. If it still goes wrong, choose the product below.
+
+Do not delete your project files. Do not choose **Remove** to try to mend a product.
 
 ## Choose a product
 
-- [Pages — writing and document problems](../products/pages.html#troubleshooting-and-common-questions)
-- [Sheets — spreadsheet and formula problems](../products/sheets.html#troubleshooting-and-common-questions)
-- [Decks — slide and presentation problems](../products/decks.html#troubleshooting-and-common-questions)
-- [Notes — note and export problems](../products/notes.html#troubleshooting-and-common-questions)
-- [Database — table and record problems](../products/database.html#troubleshooting-and-common-questions)
-- [Forms — question and response problems](../products/forms.html#troubleshooting-and-common-questions)
-- [Lists — record and filter problems](../products/lists.html#troubleshooting-and-common-questions)
-- [Planner — plan and task problems](../products/planner.html#troubleshooting-and-common-questions)
-- [To Do — task and My Day problems](../products/to-do.html#troubleshooting-and-common-questions)
-- [Workspace — page and block problems](../products/workspace.html#troubleshooting-and-common-questions)
+<ul class="link-list">
+  <li><a class="home-product-link" href="../products/pages.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/pages.svg" alt="" width="44" height="44"><span><strong>Pages</strong><small>Writing and documents</small></span></a></li>
+  <li><a class="home-product-link" href="../products/sheets.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/sheets.svg" alt="" width="44" height="44"><span><strong>Sheets</strong><small>Spreadsheets and formulas</small></span></a></li>
+  <li><a class="home-product-link" href="../products/decks.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/decks.svg" alt="" width="44" height="44"><span><strong>Decks</strong><small>Slides and slide shows</small></span></a></li>
+  <li><a class="home-product-link" href="../products/notes.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/notes.svg" alt="" width="44" height="44"><span><strong>Notes</strong><small>Notes and exports</small></span></a></li>
+  <li><a class="home-product-link" href="../products/database.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/database.svg" alt="" width="44" height="44"><span><strong>Database</strong><small>Tables and records</small></span></a></li>
+  <li><a class="home-product-link" href="../products/forms.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/forms.svg" alt="" width="44" height="44"><span><strong>Forms</strong><small>Questions and answers</small></span></a></li>
+  <li><a class="home-product-link" href="../products/lists.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/lists.svg" alt="" width="44" height="44"><span><strong>Lists</strong><small>Records and filters</small></span></a></li>
+  <li><a class="home-product-link" href="../products/planner.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/planner.svg" alt="" width="44" height="44"><span><strong>Planner</strong><small>Plans and tasks</small></span></a></li>
+  <li><a class="home-product-link" href="../products/to-do.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/to-do.svg" alt="" width="44" height="44"><span><strong>To Do</strong><small>Tasks and My Day</small></span></a></li>
+  <li><a class="home-product-link" href="../products/workspace.html#troubleshooting-and-common-questions"><img class="home-product-icon" src="../assets/images/product-icons/workspace.svg" alt="" width="44" height="44"><span><strong>Workspace</strong><small>Pages and blocks</small></span></a></li>
+</ul>
 
-## Common Suite questions
+## Common questions
 
 **There is nothing to download or update.** No Brightdesk installer has been released yet. See [Install and update Brightdesk](install-update.html).
 
@@ -43,8 +47,8 @@ Start with the product or part of Brightdesk that is giving you trouble. Each pr
 
 **The Insert or Delete menu does not open in Sheets.** This is a known fault too. The [Sheets guide](../products/sheets.html#add-rows-and-columns) shows the keyboard shortcuts to use instead.
 
-## For deeper investigation
+## Need the technical detail?
 
-Technical readers can use the [Technical Documentation library](../technical/index.html) for product behaviour, file formats, data handling and documented feature boundaries. Each technical product reference links back to its plain-English guide.
+The [technical reference](../technical/index.html) covers file types, limits and where your work is kept.
 
 [Back to Brightdesk Help](../index.html)

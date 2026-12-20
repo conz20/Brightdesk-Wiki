@@ -57,7 +57,7 @@ A function is a ready-made sum, such as an average.
 
 <figure><a class="step-picture" href="../assets/images/guides/sheets-3.png"><img src="../assets/images/guides/sheets-3.png" alt="The list of functions in Sheets" width="1200" height="780" loading="lazy"></a></figure>
 
-There are 478 to choose from. **Sum**, **Average** and **Count numbers** have their own buttons on the same tab.
+There are almost 500 to choose from. **Sum**, **Average** and **Count numbers** have their own buttons on the same tab.
 
 ### Add rows and columns
 

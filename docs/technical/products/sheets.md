@@ -13,7 +13,7 @@ Sheets is the spreadsheet editor. Everything you make stays on your computer.
 
 ## Formulas
 
-A formula starts with `=`. There are 478 functions, including `SUM`, `AVERAGE`, `XLOOKUP`, `FILTER`, `SORT`, `UNIQUE`, `LET` and `LAMBDA`.
+A formula starts with `=`. There are almost 500 functions, including `SUM`, `AVERAGE`, `XLOOKUP`, `FILTER`, `SORT`, `UNIQUE`, `LET` and `LAMBDA`.
 
 | Write | Meaning |
 | --- | --- |

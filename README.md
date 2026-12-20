@@ -66,8 +66,9 @@ One search covers every page. It runs in the visitor's browser, and no account i
 ## Current status
 
 - **Design:** white pages, or dark ones when the visitor's computer is set to dark, with a deep green-grey band and teal links. Each product keeps its own colour.
-- **Simple guides:** tried in the products running from source on Linux. Windows, macOS and installed copies are still to be tested.
-- **Full guides:** marked **Needs review**. Some name buttons that have since changed and need rewriting.
+- **Simple guides:** one for each product, with a picture, tried in the products running from source on Linux. Windows, macOS and installed copies are still to be tested.
+- **Full guides:** rewritten in December 2026 and carried out in the products running from source on Linux, with a picture for every task. They stay marked **Needs review** until they are checked in installed copies.
+- **Worked examples:** 116, each with real pictures.
 - **Product pictures:** real, but taken from source on Linux. They are not verified screenshots of installed copies.
 
 ## Help guide structure
