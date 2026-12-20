@@ -15,7 +15,7 @@ The source repository conz20/Brightdesk-Wiki remains private. The current PR #6 
 - Keep the source repository private. The public website is served from the Cloudflare Pages project hostname; the source repository is not made public.
 - Cloudflare successfully built and deployed pull-request previews for this private repository, including PR #6. This confirms that a Pages project and GitHub integration are active, but does not independently verify production settings or the exact deployed production commit.
 - Verify the GitHub App is scoped to **Only select repositories** with conz20/Brightdesk-Wiki as the only selected repository. Do not grant Cloudflare access to other Brightdesk repositories.
-- On 20 December 2026 the owner asked for the address to say wiki. Cloudflare cannot change the hostname of a project, so a second project named **brightdesk-wiki** was made with the same settings. Keep the first project, **brightdesk-help**, so that older links still open. Do not create any more projects.
+- On 20 December 2026 the owner asked for the address to say wiki. Cloudflare cannot change the hostname of a project, so a new project named **brightdesk-wiki** was made with the same settings. The owner then asked for the first address to be removed. Do not link to it, use it or make it again. Do not create any more projects.
 - Do not configure a custom domain or change DNS/nameservers. The free `pages.dev` hostname is the approved customer-facing address.
 
 
@@ -23,7 +23,7 @@ Cloudflare Pages Free currently allows 500 builds per month and one concurrent b
 
 ## Cloudflare project configuration
 
-The Cloudflare Pages project customers use is named **brightdesk-wiki**. The first project, **brightdesk-help**, builds the same source and only keeps older links working. Verify each project's Git repository, production branch and build settings against the table below. Confirm its GitHub App access scope before production.
+The Cloudflare Pages project customers use is named **brightdesk-wiki**. Verify the project's Git repository, production branch and build settings against the table below. Confirm its GitHub App access scope before production.
 
 Use these exact settings:
 
