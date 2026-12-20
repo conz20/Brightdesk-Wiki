@@ -78,7 +78,7 @@ One search covers every page. It runs in the visitor's browser, and no account i
 - **Ease of use:** every page was checked by an automated accessibility tool (axe) in light, dark and narrow windows. One warning is left, about the side panel, and it is a false alarm: the Tab key reaches every link there. A full guide was walked through with the Tab key. A person using a screen reader has not tried it yet.
 - **Product pictures:** real, but taken from source on Linux. They are not verified screenshots of installed copies.
 
-## Help guide structure
+## Wiki guide structure
 
 Each product has a very short simple guide, worked examples with pictures, a full guide and a technical reference. Full guides cover an overview, getting started, workflows and troubleshooting. Shared guides cover installing and updating, languages and spelling, and fixing problems. Decks also has a focused slide-show guide.
 
