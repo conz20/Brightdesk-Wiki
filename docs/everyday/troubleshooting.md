@@ -33,11 +33,15 @@ Start with the product or part of Brightdesk that is giving you trouble. Each pr
 
 ## Common Suite questions
 
-**An installer or update is not available.** Read [Install and update Brightdesk](install-update.html). Live update delivery is not active or verified yet.
+**There is nothing to download or update.** No Brightdesk installer has been released yet. See [Install and update Brightdesk](install-update.html).
 
-**A spelling dictionary is missing.** Read [Languages and spelling](languages-and-spelling.html), then check the installed dictionary list and proofing-language status.
+**A spelling dictionary is missing.** The dictionaries are not ready yet. See [Languages and spelling](languages-and-spelling.html).
 
-**You cannot find a product workspace.** Open **Apps** in Brightdesk Suite and check whether the product is marked **Available to add** or **In your Suite**. See [Get started with Brightdesk Suite](../customer-start-here.html).
+**You cannot find a product.** Open **Home** in Brightdesk Suite. All ten products are there, and each card says whether it is installed. See [Get started with Brightdesk Suite](../customer-start-here.html).
+
+**Nothing shows when you type in a new Pages document.** This is a known fault. See the [Pages guide](../products/pages.html#troubleshooting-and-common-questions).
+
+**The Insert or Delete menu does not open in Sheets.** This is a known fault too. The [Sheets guide](../products/sheets.html#add-rows-and-columns) shows the keyboard shortcuts to use instead.
 
 ## For deeper investigation
 

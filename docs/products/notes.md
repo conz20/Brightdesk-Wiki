@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Notes
-description: Capture and export quick notes with Brightdesk Notes.
+description: Write notes, sort them into sections and find them again in Brightdesk Notes.
 status: Needs review
+checked: December 2026
 permalink: /products/notes.html
 ---
 
@@ -12,16 +13,31 @@ permalink: /products/notes.html
 
 ## Overview
 
-Use Notes to capture quick thoughts, reminders and short pieces of information.
+Use Notes to write things down, sort them into sections and find them again.
+
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [Notes examples](../examples/notes.html). There are 8.
 
 ## Getting started
 
 ### Write a note
 
-1. Open Brightdesk Notes. A new note starts with the title **Untitled note**.
-2. Select the title field and enter a name for the note.
-3. Click in the notes writing area and type.
-4. Your note text is saved on this device as you work.
+1. Click **Untitled note** at the top of the page and type a name.
+2. Click underneath and type.
+
+<figure><a class="step-picture" href="../assets/images/guides/notes-1.png"><img src="../assets/images/guides/notes-1.png" alt="A new note in Notes with a name and one line" width="1200" height="780" loading="lazy"></a></figure>
+
+Notes saves on this computer as you go.
+
+### Make it easy to read
+
+1. Click a line. On the **Home** tab, choose **Heading 1** or **Heading 2**.
+2. For a list, start a new line and choose **Normal**, then **Bullets**. Press **Enter** after each thing.
+
+<figure><a class="step-picture" href="../assets/images/guides/notes-2.png"><img src="../assets/images/guides/notes-2.png" alt="A note in Notes with a heading and a list" width="1200" height="780" loading="lazy"></a></figure>
+
+Press **Enter** twice to finish a list.
 
 ## Workflows
 
@@ -31,73 +47,92 @@ Use Notes to capture quick thoughts, reminders and short pieces of information.
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Add a date or simple checklist marker
+### Keep notes in sections
 
-1. Place the cursor in the note where you want the item.
-2. Open **Insert**.
-3. Choose **Date** to insert the current date.
-4. Choose **Divider** to add a visual separator.
-5. Choose **Checklist item** to insert an unchecked box marker.
+A notebook holds sections, and a section holds pages.
 
-These insertions add text to the note; they are not a separate task-management list.
+1. Choose the **+** beside **Sections** on the left.
+2. Type a name and choose **OK**.
+3. Choose **Add page** to put another page in it.
 
-### Export or clear a note
+<figure><a class="step-picture" href="../assets/images/guides/notes-3.png"><img src="../assets/images/guides/notes-3.png" alt="A section in Notes with two pages" width="1200" height="780" loading="lazy"></a></figure>
 
-1. Open **Home**.
-2. Choose **Export note** to export the current note.
-3. Choose the format offered by the export control. The product documentation lists Markdown and plain text.
-4. Choose **Clear note** only when you intend to remove the current note text, then confirm the prompt.
+Click a section to see its pages.
 
-### Language and spelling
+### Mark the things that matter
 
-Use the shared Brightdesk language and spelling tools where they are available in your installed version. The languages and dictionaries offered depend on what is installed and verified on your device.
+1. Click a line in your note.
+2. On the **Home** tab, choose **Important**, **Question** or **Follow up**.
+3. Choose **Find tags** to see everything you have marked.
 
-### Try this example: capture a quick idea
+<figure><a class="step-picture" href="../assets/images/guides/notes-4.png"><img src="../assets/images/guides/notes-4.png" alt="A line marked as important in Notes" width="1200" height="780" loading="lazy"></a></figure>
 
-1. Give the note the title **Weekend ideas**.
-2. Type a few lines about what you want to do.
-3. Choose **Insert → Date** to add today's date.
-4. Choose **Insert → Divider** to separate another thought.
-5. Choose **Insert → Checklist item** to add an unchecked marker.
+A small sign shows beside the line.
 
-**What you should have:** one short note with a date, a divider and a checklist marker. The marker is text in the note, not a separate task list.
-### More examples to try
+### Add a table, a date or a sound
 
-#### Keep a daily note
+1. Click where you want it. Open the **Insert** tab.
+2. Choose **Table**, **Date**, **Record sound** or another choice. For a table, type the size, such as **2x3**, and choose **Insert**.
 
-1. Create a note called **Daily notes**.
-2. Enter the date with **Insert → Date**.
-3. Write your main thoughts or a short record of the day.
-4. Add **Insert → Divider** between separate topics.
-5. Choose **Export note** when you need a Markdown or plain-text copy.
+<figure><a class="step-picture" href="../assets/images/guides/notes-5.png"><img src="../assets/images/guides/notes-5.png" alt="A small table in a note in Notes" width="1200" height="780" loading="lazy"></a></figure>
 
-**What you should have:** one note with a date and clearly separated sections.
+Click any box in a table to type in it.
 
-#### Make a simple packing reminder
+### Draw on a page
 
-1. Create a note called **Packing reminder**.
-2. Add one item per line, such as **Charger**, **Keys** and **Water bottle**.
-3. Place the cursor at the end of a line and use **Insert → Checklist item** where you want a box marker.
-4. Add any extra notes below the list.
-5. Export the note when you need a separate text copy.
+1. Choose **Add page** and give it a name.
+2. Open the **Draw** tab and choose **Pen** or **Highlighter**.
+3. Hold the mouse button down and draw.
 
-**What you should have:** a note containing a simple list and checklist markers. The markers are text in the note; they are not interactive tasks that can be completed in a task manager.
+<figure><a class="step-picture" href="../assets/images/guides/notes-6.png"><img src="../assets/images/guides/notes-6.png" alt="A garden plan drawn by hand in Notes" width="1200" height="780" loading="lazy"></a></figure>
+
+**Eraser** rubs out one line. **Clear ink** removes the whole drawing.
+
+### Find a note
+
+1. Click **Search all notebooks** at the top.
+2. Type a word you remember.
+3. Click a page in the list to open it.
+
+<figure><a class="step-picture" href="../assets/images/guides/notes-7.png"><img src="../assets/images/guides/notes-7.png" alt="A search in Notes for the word tap" width="1200" height="780" loading="lazy"></a></figure>
+
+Search looks in every notebook at once.
+
+### Go back to an older version
+
+1. Open the **History** tab. Choose **Save version** before a big change.
+2. Choose **Page versions** to see the ones you have kept.
+
+<figure><a class="step-picture" href="../assets/images/guides/notes-8.png"><img src="../assets/images/guides/notes-8.png" alt="The list of saved versions of a page in Notes" width="1200" height="780" loading="lazy"></a></figure>
+
+Pages you delete go to the **Recycle bin** on the same tab, so you can bring them back.
+
+### Bring in or save a copy
+
+1. Choose **File**, then **Open** to bring in a OneNote or Joplin notebook, or a text file.
+2. Choose **Export** to save a PDF, a text file or a copy for OneNote.
+
+<figure><a class="step-picture" href="../assets/images/guides/notes-9.png"><img src="../assets/images/guides/notes-9.png" alt="The choices for bringing in a notebook in Notes" width="1200" height="780" loading="lazy"></a></figure>
+
+The notebook you bring in is copied. The original is not changed.
 
 ## Troubleshooting and common questions
 
-**Can I use a Notes checklist as a task list?** The inserted checklist marker is text inside the note. Use Brightdesk To Do for personal tasks or Brightdesk Planner for project task boards.
+**I deleted a page by mistake. Can I get it back?** Yes. Open the **History** tab and choose **Recycle bin**.
 
-**How do I make a copy outside Notes?** Open **Home → Export note** and choose a format offered by the control, such as Markdown or plain text.
+**Can I lock my notes?** Yes. Open the **Review** tab and choose **Password**. Keep the password somewhere safe.
 
-**What happens when I choose Clear note?** It removes the current note text after confirmation. Use it only when you intend to clear that note.
+**Why can I not tick a To Do box?** In the version checked for this guide, **To Do** put an empty box in front of the words, but clicking it did nothing. Use Brightdesk To Do for jobs you want to tick off.
+
+**Can I open my OneNote notebook?** Yes, if it is a file on this computer. Choose **File**, **Open**, then **OneNote notebook**. Some things may not come across, so keep the original.
 
 ## Current feature boundaries
 
-The current Notes workflow is a quick-note editor. Notebook hierarchies, sections, linked pages, attachments and collaborative notebooks are not described as finished features.
+Notes keeps everything on this computer. It does not share notebooks online or let several people write at once. In the version checked for this guide, **To Do** boxes could not be ticked.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Notes interface and product documentation. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Notes running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover the file windows in “Bring in or save a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

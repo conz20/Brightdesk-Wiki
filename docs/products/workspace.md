@@ -15,7 +15,9 @@ permalink: /products/workspace.html
 
 Use Workspace to keep the notes, lists and plans for a project together on pages.
 
-Would you rather see it done? Open the [Workspace examples](../examples/workspace.html). There are 8, each with a picture of the finished result.
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [Workspace examples](../examples/workspace.html). There are 8.
 
 ## Getting started
 
@@ -25,12 +27,16 @@ Would you rather see it done? Open the [Workspace examples](../examples/workspac
 2. Type a name. Under **Start with**, keep **Blank page** or pick a ready-made one such as **Meeting notes**.
 3. Choose **Create page**.
 
+<figure><a class="step-picture" href="../assets/images/guides/workspace-1.png"><img src="../assets/images/guides/workspace-1.png" alt="The New page box in Workspace with a name typed in" width="1200" height="780" loading="lazy"></a></figure>
+
 Your page is in the **Pages** list on the left.
 
 ### Add something to a page
 
 1. Choose what to add: **Text**, **Heading**, **Checklist**, **Table**, **Picture** and more.
 2. Type your words.
+
+<figure><a class="step-picture" href="../assets/images/guides/workspace-2.png"><img src="../assets/images/guides/workspace-2.png" alt="A page in Workspace with one sentence on it" width="1200" height="780" loading="lazy"></a></figure>
 
 You can also type **/** at the start of a line to see the same choices.
 
@@ -48,12 +54,16 @@ You can also type **/** at the start of a line to see the same choices.
 2. Type a job and choose **Add item**.
 3. Click the box when the job is done.
 
+<figure><a class="step-picture" href="../assets/images/guides/workspace-3.png"><img src="../assets/images/guides/workspace-3.png" alt="A checklist in Workspace with one job ticked" width="1200" height="780" loading="lazy"></a></figure>
+
 Finished jobs are crossed out, so you can see what is left.
 
 ### Move or remove part of a page
 
 1. Point to the part you want.
 2. Use the small arrows beside it to move it, or the **×** to delete it.
+
+<figure><a class="step-picture" href="../assets/images/guides/workspace-4.png"><img src="../assets/images/guides/workspace-4.png" alt="The small buttons beside part of a page in Workspace" width="1200" height="780" loading="lazy"></a></figure>
 
 Choose **Undo** at the top if you change your mind.
 
@@ -62,11 +72,15 @@ Choose **Undo** at the top if you change your mind.
 1. Choose the **+** beside a page in the list on the left.
 2. Type a name and choose **Create page**.
 
+<figure><a class="step-picture" href="../assets/images/guides/workspace-5.png"><img src="../assets/images/guides/workspace-5.png" alt="A new page about to go inside another page in Workspace" width="1200" height="780" loading="lazy"></a></figure>
+
 The new page sits under the first one. The way back shows above its title.
 
 ### Find a page
 
 1. Type a word in **Find a page** at the top.
+
+<figure><a class="step-picture" href="../assets/images/guides/workspace-6.png"><img src="../assets/images/guides/workspace-6.png" alt="A search in Workspace that finds one page" width="1200" height="780" loading="lazy"></a></figure>
 
 The list shows the pages with that word in their name or on the page.
 
@@ -75,12 +89,16 @@ The list shows the pages with that word in their name or on the page.
 1. Choose **Personal** or **Business** at the top left.
 2. Choose the **+** beside the workspaces to make a new one.
 
+<figure><a class="step-picture" href="../assets/images/guides/workspace-7.png"><img src="../assets/images/guides/workspace-7.png" alt="The Personal and Business buttons in Workspace" width="1200" height="780" loading="lazy"></a></figure>
+
 A business workspace starts with areas for projects, clients, meetings and goals.
 
 ### Rename or delete a page or workspace
 
 1. Open the page. Choose **Rename** or **Delete** at the top.
 2. Choose whether you mean this page or the whole workspace.
+
+<figure><a class="step-picture" href="../assets/images/guides/workspace-8.png"><img src="../assets/images/guides/workspace-8.png" alt="The Delete choices for a page in Workspace" width="1200" height="780" loading="lazy"></a></figure>
 
 **Delete this page** removes the page and all its content, but keeps the pages inside it. **Delete this workspace** removes that workspace and all its pages. Workspace asks you first.
 
@@ -100,7 +118,7 @@ Workspace keeps everything on this computer. It does not share pages online or l
 
 ## Guide status
 
-**Needs review.** These steps were checked in Workspace running on Linux in December 2026. They still need to be checked in an installed copy on Windows, Mac and Linux.
+**Needs review.** These steps were checked in Workspace running on Linux in December 2026, and the pictures were taken at the same time. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

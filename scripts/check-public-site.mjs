@@ -43,6 +43,13 @@ const EXAMPLE_PICTURES = {
   'workspace': ['1-1', '1-2', '2-1', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1']
 };
 export const EXAMPLE_PICTURE_FILES = Object.entries(EXAMPLE_PICTURES).flatMap(([product, pictures]) => pictures.map(picture => 'assets/images/examples/' + product + '-' + picture + '.png'));
+// Pictures of each task in a full guide, the Suite pages and the slide-show page, then one for each simple guide.
+const GUIDE_PICTURES = { pages: 9, decks: 9, notes: 9, sheets: 8, database: 9, forms: 7, lists: 8, planner: 7, 'to-do': 8, workspace: 8, suite: 8, 'slide-show': 1 };
+export const GUIDE_PICTURE_FILES = [
+  ...Object.entries(GUIDE_PICTURES).flatMap(([name, count]) => Array.from({ length: count }, (_, index) => name + '-' + (index + 1))),
+  ...PRODUCTS.map(product => 'simple-' + product)
+].map(name => 'assets/images/guides/' + name + '.png');
+const SUITE_PICTURE_PAGES = ['customer-start-here.html', 'everyday/install-update.html', 'everyday/languages-and-spelling.html'];
 const BRAND_IMAGE_FILES = ['favicon.svg', 'assets/images/brightdesk-help-social.svg'];
 const APPROVED_SVG_FILES = [...PRODUCT_ICON_FILES, ...PRODUCT_WORKFLOW_FILES, ...BRAND_IMAGE_FILES];
 const REQUIRED_FILES = ['index.html','404.html','everyday/index.html','customer-start-here.html','assets/css/site.css','assets/js/search.js','_headers', ...BRAND_IMAGE_FILES, ...SHARED_HELP_PAGES]
@@ -51,6 +58,7 @@ const REQUIRED_FILES = ['index.html','404.html','everyday/index.html','customer-
   .concat(EXAMPLE_PAGES)
   .concat(TECHNICAL_PAGES)
   .concat(EXAMPLE_PICTURE_FILES)
+  .concat(GUIDE_PICTURE_FILES)
   .concat(PRODUCT_WINDOW_FILES)
   .concat(APPROVED_SVG_FILES);
 const ALLOWED_FILES = new Set(REQUIRED_FILES);
@@ -362,6 +370,16 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
     })) {
       fail(file + ' does not provide the required meaningful alternative text or a justified decorative-image alternative for each image');
     }
+    // A page may show only its own guide pictures.
+    const isGuidePicture = imageTag => {
+      const source = (imageAttribute(imageTag, 'src') || '').replace(/^\.\.\//, '');
+      if (!GUIDE_PICTURE_FILES.includes(source)) return false;
+      const name = source.slice('assets/images/guides/'.length, -'.png'.length);
+      if (SUITE_PICTURE_PAGES.includes(file)) return name.startsWith('suite-');
+      if (file === 'products/decks-slide-shows.html') return name.startsWith('slide-show-') || name.startsWith('decks-');
+      if (file.startsWith('simple/')) return name === 'simple-' + file.slice('simple/'.length, -'.html'.length);
+      return Boolean(productPage) && name.replace(/-\d+$/, '') === productPage[1];
+    };
     if (!productPage && imageTags.some(imageTag => {
       const source = imageAttribute(imageTag, 'src') || '';
       const className = imageAttribute(imageTag, 'class') || '';
@@ -372,14 +390,14 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
       const isExamplePicture = /^examples\/[a-z-]+\.html$/.test(file) &&
         source.startsWith('../assets/images/examples/' + file.slice('examples/'.length, -'.html'.length) + '-') &&
         EXAMPLE_PICTURE_FILES.includes(source.slice(3));
-      return !isProductIcon && !isApprovedBrandMark && !isSideIcon(imageTag) && !isHomeWindow && !isExamplePicture;
+      return !isProductIcon && !isApprovedBrandMark && !isSideIcon(imageTag) && !isHomeWindow && !isExamplePicture && !isGuidePicture(imageTag);
     })) {
       fail(file + ' contains an image outside the approved local Brightdesk brand and product-icon library');
     }
 
     if (productPage) {
       const product = productPage[1];
-      const productImageTags = imageTags.filter(imageTag => !isBrandMark(imageTag) && !isSideIcon(imageTag));
+      const productImageTags = imageTags.filter(imageTag => !isBrandMark(imageTag) && !isSideIcon(imageTag) && !isGuidePicture(imageTag));
       if (!PRODUCTS.includes(product) || productImageTags.length !== 3) {
         fail(file + ' must contain exactly one product icon, one product picture and one workflow diagram, separate from the shared navigation');
       }
@@ -456,7 +474,7 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
   for (const file of PRODUCT_WINDOW_FILES) {
     validatePicture(file, fs.readFileSync(path.join(rootDir, file)), 1440, 920);
   }
-  for (const file of EXAMPLE_PICTURE_FILES) {
+  for (const file of [...EXAMPLE_PICTURE_FILES, ...GUIDE_PICTURE_FILES]) {
     validatePicture(file, fs.readFileSync(path.join(rootDir, file)), 1200, 780);
   }
 

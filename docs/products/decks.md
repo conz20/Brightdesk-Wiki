@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk Decks
-description: Create slides, choose a theme and present with Brightdesk Decks.
+description: Make slides, add pictures and present a talk in Brightdesk Decks.
 status: Needs review
+checked: December 2026
 permalink: /products/decks.html
 ---
 
@@ -12,16 +13,33 @@ permalink: /products/decks.html
 
 ## Overview
 
-Use Decks to build and present a slide presentation.
+Use Decks to make slides for a talk, a lesson or a meeting, then present them.
+
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [Decks examples](../examples/decks.html). There are 9.
 
 ## Getting started
 
-### Edit the first slide
+### Write your first slide
 
-1. Open Brightdesk Decks. A new presentation starts with a slide.
-2. Select the slide title area and enter your title.
-3. Select the slide text area and enter your main points.
-4. Your edits are saved on this device as you work.
+1. Click **Click to add title** and type the name of your talk.
+2. Click the box underneath and type a line or two.
+3. Click the name at the top of the window and type a name for the whole talk.
+
+<figure><a class="step-picture" href="../assets/images/guides/decks-1.png"><img src="../assets/images/guides/decks-1.png" alt="The first slide of a talk in Decks" width="1200" height="780" loading="lazy"></a></figure>
+
+Decks saves on this computer as you go.
+
+### Add more slides
+
+1. On the **Home** tab, choose **New slide**.
+2. Type a title and one point on each line.
+3. Choose **Duplicate** to copy a slide, or **Delete** to remove one.
+
+<figure><a class="step-picture" href="../assets/images/guides/decks-2.png"><img src="../assets/images/guides/decks-2.png" alt="Three slides in Decks, listed down the left side" width="1200" height="780" loading="lazy"></a></figure>
+
+Your slides are listed down the left side. Click one to open it, or drag it to move it.
 
 ## Workflows
 
@@ -31,86 +49,92 @@ Use Decks to build and present a slide presentation.
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Add and organise slides
+### Choose a look
 
-1. Open **Home**.
-2. Choose **New slide** to add a slide.
-3. Choose **Duplicate** to make a copy of the current slide.
-4. Choose **Delete** to remove the current slide. A presentation must keep at least one slide.
-5. Use **Previous** and **Next** below the slide to move through the presentation.
+1. Open the **Design** tab.
+2. Choose **Midnight**, **Paper** or **Lavender**.
 
-You can also open **Insert** and choose **Title slide** or **Text slide** to add a slide with starter content.
+<figure><a class="step-picture" href="../assets/images/guides/decks-3.png"><img src="../assets/images/guides/decks-3.png" alt="A talk in Decks using the dark Midnight look" width="1200" height="780" loading="lazy"></a></figure>
 
-### Choose a theme
+Every slide changes together.
 
-1. Open **Design**.
-2. Choose **Lavender**, **Midnight** or **Paper**.
-3. Continue editing the slide content in the presentation workspace.
+### Add a picture, a shape or a chart
+
+1. Add a slide for it. Open the **Insert** tab.
+2. Choose what you want, such as **Pictures**, **Chart** or a shape.
+3. Drag it to move it. Drag a corner to make it bigger or smaller.
+
+<figure><a class="step-picture" href="../assets/images/guides/decks-4.png"><img src="../assets/images/guides/decks-4.png" alt="A star on a slide in Decks, with its choices on the right" width="1200" height="780" loading="lazy"></a></figure>
+
+Choices for the thing you clicked show on the right.
+
+### Make your slides move
+
+1. Open the **Transitions** tab. Choose how one slide changes to the next, such as **Fade**.
+2. Choose **Apply to every slide** to use it all the way through.
+3. To make one thing move, click it, open the **Animations** tab and choose **Appear** or **Fly in**.
+
+<figure><a class="step-picture" href="../assets/images/guides/decks-5.png"><img src="../assets/images/guides/decks-5.png" alt="The Transitions tab in Decks with Fade chosen" width="1200" height="780" loading="lazy"></a></figure>
+
+Choose **Preview** on the **Transitions** tab to see it first.
+
+### Look at all your slides
+
+1. Choose **Slide sorter** at the bottom of the window.
+2. Drag a slide to a new place.
+3. Choose **Normal view** to go back.
+
+<figure><a class="step-picture" href="../assets/images/guides/decks-6.png"><img src="../assets/images/guides/decks-6.png" alt="Every slide of a talk side by side in Decks" width="1200" height="780" loading="lazy"></a></figure>
+
+Your slides are in their new order.
+
+### Write notes for yourself
+
+1. Click a slide on the left.
+2. Click under the slide and type what you want to remember.
+
+<figure><a class="step-picture" href="../assets/images/guides/decks-7.png"><img src="../assets/images/guides/decks-7.png" alt="Notes typed under a slide in Decks" width="1200" height="780" loading="lazy"></a></figure>
+
+Notes are for you. People watching do not see them on the slide.
 
 ### Present your slides
 
-1. Select the slide where you want to begin.
-2. Open **Slide Show**.
-3. Choose **From current slide**.
-4. During the presentation, click or use the arrow keys to move between slides.
-5. Press **Esc** to leave presentation mode.
+1. Open the **Slide Show** tab.
+2. Choose **From beginning**, or **From this slide** to start at the slide you have open.
+3. Click, or press the arrow keys, to move on.
+4. Press **Esc** to finish.
 
-For a focused walkthrough, see [Present a slide show in Brightdesk Decks](decks-slide-shows.html).
+<figure><a class="step-picture" href="../assets/images/guides/decks-8.png"><img src="../assets/images/guides/decks-8.png" alt="The Slide Show tab in Decks, with From beginning" width="1200" height="780" loading="lazy"></a></figure>
 
-### Open, save and export
+For more help with this, see [Present a slide show in Brightdesk Decks](decks-slide-shows.html).
 
-- Choose **Save project** to save Brightdesk project data.
-- Choose **Open** to open supported presentation data.
-- Choose **Export** to see the output formats available in your installed version.
+### Save or send a copy
 
-The product documentation describes PowerPoint import and export. Check the presentation after transferring it, because some advanced PowerPoint objects and formatting may not be preserved.
+1. Choose **File**, then **Save as**.
+2. Choose a **Brightdesk project**, a **PowerPoint file** or a **PDF document**.
+3. Choose **Export** for handouts or pictures of your slides.
 
-### Try this example: make a three-slide presentation
+<figure><a class="step-picture" href="../assets/images/guides/decks-9.png"><img src="../assets/images/guides/decks-9.png" alt="The Save as choices in Decks" width="1200" height="780" loading="lazy"></a></figure>
 
-1. On the first slide, enter **My project** as the title.
-2. Choose **Home → New slide** to add a second slide. Add two short project points.
-3. Add a third slide and enter the next steps.
-4. Open **Design** and choose **Lavender**, **Midnight** or **Paper**.
-5. Open **Slide Show → From current slide** on the first slide.
-
-**What you should have:** a simple three-slide presentation that you can move through with the arrow keys.
-### More examples to try
-
-#### Give a project update
-
-1. Open a new presentation and enter **Project update** as the title on the first slide.
-2. Choose **Home → New slide** and list what has been completed.
-3. Add another slide for the next steps.
-4. Open **Design** and choose **Lavender**, **Midnight** or **Paper**.
-5. Select the first slide, then choose **Slide Show → From current slide**.
-
-**What you should have:** a short update that moves from the project title to completed work and next steps.
-
-#### Reuse a slide layout
-
-1. Create a slide with a title and a few points.
-2. Choose **Home → Duplicate**.
-3. Change the title and text on the copy.
-4. Repeat when you need another slide with a similar structure.
-5. Use **Previous** and **Next** below the slide to review the order.
-
-**What you should have:** several slides with a consistent starting layout. Check each copy so it contains the right information.
+Keep a **Brightdesk project** copy if you plan to change your talk later.
 
 ## Troubleshooting and common questions
 
-**How do I start presenting from a particular slide?** Select that slide first, then choose **Slide Show → From current slide**.
+**How do I start from a certain slide?** Click that slide on the left, then choose **Slide Show** and **From this slide**.
 
-**How do I leave presentation mode?** Press **Esc**.
+**How do I stop presenting?** Press **Esc**.
 
-**Will every PowerPoint effect look the same?** No. Advanced objects and formatting may not be preserved when transferring a presentation. Review the slides after opening or exporting a file.
+**Will my PowerPoint file look the same?** Most things are kept, but not every effect. Look through your slides after you open one, and keep the original.
+
+**Can I turn my talk into a video?** Yes. Open the **Slide Show** tab and choose **Save as video**. It is made on this computer.
 
 ## Current feature boundaries
 
-Decks provides a core slide-editing and presenting workflow. Advanced layouts, transitions, embedded media, animation and complete PowerPoint round-trip fidelity are not promised.
+Decks keeps everything on this computer. It does not show slides online or let several people work at once. Videos on a slide can be up to 24 MB. Not every PowerPoint effect is kept when you open or save a PowerPoint file.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current Decks interface and product documentation. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in Decks running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover dragging a slide in “Look at all your slides” or the file windows in “Save or send a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

@@ -15,7 +15,9 @@ permalink: /products/sheets.html
 
 Use Sheets to keep lists and numbers, work out totals and make charts.
 
-Would you rather see it done? Open the [Sheets examples](../examples/sheets.html). There are 10, each with a picture of the finished result.
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [Sheets examples](../examples/sheets.html). There are 10.
 
 ## Getting started
 
@@ -25,12 +27,16 @@ Would you rather see it done? Open the [Sheets examples](../examples/sheets.html
 2. Type a word or a number and press **Enter**.
 3. Click **Untitled spreadsheet** at the top and type a name.
 
+<figure><a class="step-picture" href="../assets/images/guides/sheets-1.png"><img src="../assets/images/guides/sheets-1.png" alt="A short list of costs typed into Sheets" width="1200" height="780" loading="lazy"></a></figure>
+
 Sheets saves on this computer as you go.
 
 ### Add up with a formula
 
 1. Click the cell where you want the answer. The selected cell reference, such as **B5**, shows beside the formula input.
 2. Type **=SUM(B2:B4)** and press **Enter**.
+
+<figure><a class="step-picture" href="../assets/images/guides/sheets-2.png"><img src="../assets/images/guides/sheets-2.png" alt="A total of 1430 in cell B5 in Sheets" width="1200" height="780" loading="lazy"></a></figure>
 
 The answer is **1430**. Every formula starts with an equals sign.
 
@@ -49,6 +55,8 @@ A function is a ready-made sum, such as an average.
 1. Open the **Formulas** tab and choose **Insert function**.
 2. Type what you want to do, then choose from the list.
 
+<figure><a class="step-picture" href="../assets/images/guides/sheets-3.png"><img src="../assets/images/guides/sheets-3.png" alt="The list of functions in Sheets" width="1200" height="780" loading="lazy"></a></figure>
+
 There are 478 to choose from. **Sum**, **Average** and **Count numbers** have their own buttons on the same tab.
 
 ### Add rows and columns
@@ -57,12 +65,16 @@ There are 478 to choose from. **Sum**, **Average** and **Count numbers** have th
 2. For a new row, press **Ctrl+Shift+=**. On a Mac, press **Command+Shift+=**.
 3. For a new column, press **Ctrl+Alt+=**. On a Mac, press **Command+Option+=**.
 
+<figure><a class="step-picture" href="../assets/images/guides/sheets-4.png"><img src="../assets/images/guides/sheets-4.png" alt="Cell A3 chosen in Sheets, ready for a new row above it" width="1200" height="780" loading="lazy"></a></figure>
+
 The new row goes above, and the new column goes to the left. Your formulas follow along, so totals stay right.
 
 ### Make it look right
 
 1. Select the cells.
 2. On the **Home** tab, choose **Bold**, a colour, a border, or the **$** button for money.
+
+<figure><a class="step-picture" href="../assets/images/guides/sheets-5.png"><img src="../assets/images/guides/sheets-5.png" alt="Bold headings in Sheets" width="1200" height="780" loading="lazy"></a></figure>
 
 Choose **Format as table** to colour a whole list in one go.
 
@@ -72,6 +84,8 @@ Choose **Format as table** to colour a whole list in one go.
 2. Open the **Data** tab. Choose **A to Z** or **Z to A** to sort.
 3. Choose **Filter** to show only some rows.
 
+<figure><a class="step-picture" href="../assets/images/guides/sheets-6.png"><img src="../assets/images/guides/sheets-6.png" alt="The Data tab in Sheets, with the sort and filter buttons" width="1200" height="780" loading="lazy"></a></figure>
+
 Each row stays together when you sort. Choose **Show all rows** to bring back rows you filtered out.
 
 ### Use more than one sheet
@@ -79,12 +93,16 @@ Each row stays together when you sort. Choose **Show all rows** to bring back ro
 1. Choose the **+** beside the sheet names at the bottom.
 2. Right-click a sheet name to rename, copy, colour, hide or delete it.
 
+<figure><a class="step-picture" href="../assets/images/guides/sheets-7.png"><img src="../assets/images/guides/sheets-7.png" alt="A second sheet added at the bottom of the window in Sheets" width="1200" height="780" loading="lazy"></a></figure>
+
 Drag a sheet name to move it.
 
 ### Open, save and send a copy
 
 1. Choose **File**, then **Open** to open a workbook or a CSV file.
 2. Choose **Save as** to keep a copy as a **Brightdesk project**, an **Excel workbook** or a **PDF document**.
+
+<figure><a class="step-picture" href="../assets/images/guides/sheets-8.png"><img src="../assets/images/guides/sheets-8.png" alt="The Save as choices in Sheets" width="1200" height="780" loading="lazy"></a></figure>
 
 Keep a **Brightdesk project** copy if you plan to carry on working on it.
 
@@ -104,7 +122,7 @@ Sheets keeps everything on this computer. It does not run Excel macros. An Excel
 
 ## Guide status
 
-**Needs review.** These steps were checked in Sheets running on Linux in December 2026. The check did not cover the file windows in “Open, save and send a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
+**Needs review.** These steps were checked in Sheets running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover the file windows in “Open, save and send a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

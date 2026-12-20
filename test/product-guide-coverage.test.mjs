@@ -62,9 +62,9 @@ test('customer guides explain destructive actions and protected minimums', () =>
   assert.match(workspace, /removes that workspace and all its pages/i);
 });
 
-test('Pages guide names the supported PDF export control', () => {
+test('Pages guide names the control that makes a PDF', () => {
   const source = fs.readFileSync(path.join(productDirectory, 'pages.md'), 'utf8');
-  assert.ok(source.includes('open **Home** and choose **PDF** in the **Export** group'));
+  assert.ok(source.includes('Choose **File**, then **Save as**, then **PDF document**.'));
 });
 
 test('Sheets guide distinguishes the selected cell reference from its formula input', () => {
@@ -122,6 +122,30 @@ test('every product has worked examples, and each picture matches its record', (
       }
     }
   }
+  assert.deepEqual([...used].sort(), fs.readdirSync(folder).sort(), 'every picture is used, and every used picture exists');
+  for (const picture of used) assert.ok(record.includes(createHash('sha256').update(fs.readFileSync(path.join(folder, picture))).digest('hex')), picture + ' must match its evidence record');
+});
+
+test('every task in a full guide and every simple guide has a picture that matches its record', () => {
+  const record = fs.readFileSync(path.join(root, 'docs', 'development', 'guide-evidence-register.md'), 'utf8');
+  const folder = path.join(root, 'docs', 'assets', 'images', 'guides');
+  const used = new Set();
+  const collect = (file, source) => {
+    const pictures = [...source.matchAll(/<figure><a class="step-picture" href="([^"]+)"><img src="([^"]+)" alt="([^"]+)" width="1200" height="780" loading="lazy"><\/a><\/figure>/g)];
+    for (const [, href, src, alt] of pictures) {
+      assert.equal(href, src, file);
+      assert.ok(alt.length > 15, file + ' needs a useful picture description');
+      used.add(path.basename(src));
+    }
+    return pictures.length;
+  };
+  for (const product of expected.keys()) {
+    const tasks = fs.readFileSync(path.join(productDirectory, product), 'utf8').split(/^### /m).slice(1);
+    assert.ok(tasks.length >= 7, product + ' needs at least seven tasks');
+    for (const task of tasks) assert.equal(collect(product, task), 1, product + ': ' + task.split('\n')[0] + ' needs one picture');
+    assert.equal(collect(product, fs.readFileSync(path.join(root, 'docs', 'simple', product), 'utf8')), 1, 'simple ' + product + ' needs one picture');
+  }
+  for (const file of ['customer-start-here.md', 'everyday/install-update.md', 'everyday/languages-and-spelling.md', 'products/decks-slide-shows.md']) assert.ok(collect(file, fs.readFileSync(path.join(root, 'docs', file), 'utf8')) >= 2, file + ' needs pictures');
   assert.deepEqual([...used].sort(), fs.readdirSync(folder).sort(), 'every picture is used, and every used picture exists');
   for (const picture of used) assert.ok(record.includes(createHash('sha256').update(fs.readFileSync(path.join(folder, picture))).digest('hex')), picture + ' must match its evidence record');
 });

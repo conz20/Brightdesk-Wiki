@@ -18,6 +18,8 @@ Forms is for asking questions and keeping the answers on this computer.
 4. Click **Preview**, type an answer and click **Submit**.
 5. Click **Responses**.
 
+<figure><a class="step-picture" href="../assets/images/guides/simple-forms.png"><img src="../assets/images/guides/simple-forms.png" alt="One answer on the Responses page in Forms" width="1200" height="780" loading="lazy"></a></figure>
+
 **What you should see:** The answer you typed is there. Forms stay on this computer. They are not put online.
 {: .result }
 

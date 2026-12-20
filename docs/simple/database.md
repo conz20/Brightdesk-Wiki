@@ -17,6 +17,8 @@ Database is for keeping the same details about lots of things, such as names and
 3. Click **New record** again.
 4. Type a person’s name and click **Add record**.
 
+<figure><a class="step-picture" href="../assets/images/guides/simple-database.png"><img src="../assets/images/guides/simple-database.png" alt="One name in a table in Database" width="1200" height="780" loading="lazy"></a></figure>
+
 **What you should see:** The name appears in your table. Click **New record** to add the next one.
 {: .result }
 

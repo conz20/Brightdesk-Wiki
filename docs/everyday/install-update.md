@@ -1,58 +1,78 @@
 ---
 layout: default
 title: Install and update Brightdesk
-description: Install Brightdesk Suite from an official release and understand the current update and repair status.
+description: Install Brightdesk Suite and its products, agree to the terms, and choose how updates work.
 status: Source-confirmed
 permalink: /everyday/install-update.html
 ---
 
 # Install and update Brightdesk
 
-This guide covers the Brightdesk Suite installer and the current update process. Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace are managed as product workspaces inside the Suite. Use the Suite's product controls to add or remove workspaces; do not look for a separate installer for each workspace.
+Brightdesk Suite and the ten products each have their own installer. You can install one, a few, or all of them.
 
-## Before you install
+**Is there something to download?** Not yet. No Brightdesk installer has been released. This page shows how it will work, so you know what to expect.
 
-1. Use only an official Brightdesk Suite installer published for your operating system.
-2. Install only a release that Brightdesk has marked as verified for your computer.
-3. Open the installer and follow the instructions shown by Windows, macOS or Linux.
-4. You do not need to install Node.js or use Terminal or Command Prompt to run Brightdesk.
-5. Read the Brightdesk Terms and Conditions when they appear.
+## Install Brightdesk
 
-Choose **Accept** or **Agree** to continue. Choosing **Decline** or **Disagree**, or closing the required agreement without accepting, prevents the product workspace from opening.
+1. Download the installer for Windows, Mac or Linux from the official Brightdesk page. Do not use a copy from anywhere else.
+2. Open it and follow the steps on your screen.
+3. The first time you open a product, read the Terms and Conditions.
+4. Tick the box and choose **Yes, I agree**.
 
-A configured installer format does not by itself mean that a verified download is available. Do not use an installer copied from an unofficial website or file-sharing service.
+<figure><a class="step-picture" href="../assets/images/guides/suite-8.png"><img src="../assets/images/guides/suite-8.png" alt="The Terms and Conditions a Brightdesk product shows the first time you open it" width="1200" height="780" loading="lazy"></a></figure>
 
-## Add or remove products after installation
+If you choose **No, I do not agree**, the product closes. There is nothing to pay, and no key, code or account.
 
-1. Open Brightdesk Suite.
-2. Select **Apps** in the left navigation.
-3. Find the product you want.
-4. Choose **Add to Suite** to make an available workspace part of your Suite.
-5. To remove a workspace from the Suite, choose **Remove from Suite** and read the confirmation message.
+## Add another product
 
-Removing a workspace from the Suite is not the same as deleting its local project files.
+1. Open Brightdesk Suite and stay on **Home**.
+2. Choose **Install** on the product you want.
+3. Its official page opens in your browser. Download the installer and run it.
 
-## Updates
+<figure><a class="step-picture" href="../assets/images/guides/suite-1.png"><img src="../assets/images/guides/suite-1.png" alt="The Install button on the Pages card in Brightdesk Suite" width="1200" height="780" loading="lazy"></a></figure>
 
-Brightdesk may show official update notices when they are available. The current Suite does not yet have a configured update-publishing provider, so live update delivery is **not active or verified**. Do not expect an update download or automatic update check to be available yet. Do not use a third-party update site.
+The Suite never runs a downloaded file by itself. You are always the one who opens the installer.
 
-## Repair and recovery
+## Update Brightdesk
 
-A repair procedure has not yet been verified for the current Brightdesk Suite release. Do not choose **Remove**, delete product folders or delete local project files as a repair attempt. Use only repair instructions supplied with an official Brightdesk release after that procedure has been checked for your operating system.
+The Suite looks for new versions each time it opens. If there is one, it asks you once.
+
+1. Choose the bell at the top right.
+2. Choose **Manual** or **Automatic**.
+3. To look straight away, choose **Check for updates now**.
+
+<figure><a class="step-picture" href="../assets/images/guides/suite-4.png"><img src="../assets/images/guides/suite-4.png" alt="The bell in Brightdesk Suite, with Manual, Automatic and Check for updates now" width="1200" height="780" loading="lazy"></a></figure>
+
+| Choice | What happens |
+| --- | --- |
+| **Manual** | The Suite tells you when an update is ready. Nothing changes until you choose **Update**. |
+| **Automatic** | The Suite updates itself when you close it. It still asks before it updates a product. |
+
+If you choose **Later**, the update waits in the bell. Looking for updates sends nothing about you or your work. Without internet, the Suite carries on as normal.
+
+## Remove a product
+
+1. In the Suite, choose the three dots on the product's card.
+2. Choose **Uninstall** and agree.
+
+Your files and documents stay on your computer. If you added an AppImage by hand on Linux, remove it by hand.
+
+## If something goes wrong
+
+There is no checked repair tool yet. Do not delete your project files to try to fix a problem. Start with [Troubleshooting](troubleshooting.html).
 
 ## Common questions
 
-**Do I install Pages, Sheets or Decks separately?** These are workspaces you add or remove inside Brightdesk Suite. Use the Suite's **Apps** area.
+**Do I need the Suite to use Pages or Sheets?** No. Each product works by itself.
 
-**Can I update Brightdesk right now?** Live update delivery is not active or verified yet.
+**Do I need the internet?** Only to download an installer, look for updates or get extras such as a language. Your everyday work needs no internet.
 
-**Where do I find the steps for a particular product?** Open [Everyday Help](index.html), choose one of the ten products, then follow its task guide.
+**Do I need to install anything else first?** No.
 
 ## Read next
 
 - [Get started with Brightdesk Suite](../customer-start-here.html)
 - [Languages and spelling](languages-and-spelling.html)
 - [Troubleshooting](troubleshooting.html)
-- [Technical Documentation](../technical/index.html)
 
 [Back to Brightdesk Help](../index.html)

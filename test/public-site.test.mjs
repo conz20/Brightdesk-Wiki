@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { checkPublicSite, EXAMPLE_PICTURE_FILES } from '../scripts/check-public-site.mjs';
+import { checkPublicSite, EXAMPLE_PICTURE_FILES, GUIDE_PICTURE_FILES } from '../scripts/check-public-site.mjs';
 
 const PRODUCTS = ['pages','sheets','decks','notes','database','forms','lists','planner','to-do','workspace'];
 const TECHNICAL_PAGES = [
@@ -64,7 +64,8 @@ function siteFixture(t) {
   fs.writeFileSync(path.join(rootDir, '404.html'), html);
   for (const page of ['everyday/install-update.html','everyday/languages-and-spelling.html','everyday/troubleshooting.html','products/decks-slide-shows.html']) fs.writeFileSync(path.join(rootDir, page), html);
   for (const page of [...SIMPLE_PAGES, ...EXAMPLE_PAGES]) fs.writeFileSync(path.join(rootDir, page), html);
-  for (const picture of EXAMPLE_PICTURE_FILES) fs.writeFileSync(path.join(rootDir, picture), pngOfSize(1200, 780));
+  fs.mkdirSync(path.join(rootDir, 'assets/images/guides'), { recursive: true });
+  for (const picture of [...EXAMPLE_PICTURE_FILES, ...GUIDE_PICTURE_FILES]) fs.writeFileSync(path.join(rootDir, picture), pngOfSize(1200, 780));
   for (const page of TECHNICAL_PAGES) fs.writeFileSync(path.join(rootDir, page), html);
   for (const product of PRODUCTS) {
     const label = PRODUCT_LABELS[product];
@@ -117,7 +118,7 @@ test('an example page can only show its own recorded pictures', t => {
 test('a complete static customer site passes the public-output gate', t => {
   const siteRoot = siteFixture(t);
   const result = checkPublicSite({ siteRoot });
-  assert.equal(result.files, 206);
+  assert.equal(result.files, 307);
   assert.equal(result.htmlPages, 54);
 });
 
@@ -626,4 +627,13 @@ test('only the home page may have a second search field, and no other kind of fi
   undoText();
   add('products/pages.html', '<input id="home-search" type="search">');
   assert.throws(() => checkPublicSite({ siteRoot }), /approved read-only Help search field/);
+});
+
+test('a page that shows a guide picture of another product is rejected', t => {
+  for (const [page, picture] of [['products/forms.html', 'lists-1'], ['simple/forms.html', 'simple-lists'], ['everyday/install-update.html', 'forms-1']]) {
+    const siteRoot = siteFixture(t);
+    const file = path.join(siteRoot, page);
+    fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace('</body>', '<img src="../assets/images/guides/' + picture + '.png" alt="A picture from another page"></body>'));
+    assert.throws(() => checkPublicSite({ siteRoot }), /Public Wiki check/, page);
+  }
 });

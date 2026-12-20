@@ -15,7 +15,9 @@ permalink: /products/database.html
 
 Use Database to keep a lot of facts in order, find them quickly, and print them neatly.
 
-Would you rather see it done? Open the [Database examples](../examples/database.html). There are 8, each with a picture of the finished result.
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [Database examples](../examples/database.html). There are 8.
 
 ## Getting started
 
@@ -23,6 +25,8 @@ Would you rather see it done? Open the [Database examples](../examples/database.
 
 1. Open the **Create** tab and choose **Table**.
 2. Type a name, such as **Plants**, and choose **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/database-1.png"><img src="../assets/images/guides/database-1.png" alt="The new table box in Database with a name typed in" width="1200" height="780" loading="lazy"></a></figure>
 
 Your table is in the list on the left. A new database also starts with an empty one called **Table1**.
 
@@ -35,6 +39,8 @@ A field is one fact about each thing, such as its name or price.
 3. Tick **Required field** if it must never be empty.
 4. Choose **Add field**.
 
+<figure><a class="step-picture" href="../assets/images/guides/database-2.png"><img src="../assets/images/guides/database-2.png" alt="The New field boxes in Database with a name typed in" width="1200" height="780" loading="lazy"></a></figure>
+
 Each field is a column. To change its name, kind or order later, choose **Design view** on the **Home** tab.
 
 ### Add and change records
@@ -44,6 +50,8 @@ A record is one row, such as one plant or one person.
 1. On the **Home** tab, choose **New record**.
 2. Fill in the boxes and choose **Add record**.
 3. To change something later, click it in the table and type.
+
+<figure><a class="step-picture" href="../assets/images/guides/database-3.png"><img src="../assets/images/guides/database-3.png" alt="Two records in a table in Database" width="1200" height="780" loading="lazy"></a></figure>
 
 Your changes are saved as you type.
 
@@ -61,6 +69,8 @@ Your changes are saved as you type.
 2. To change the order, choose a field under **Sort by** on the **Home** tab.
 3. Choose **Totals** to add things up at the bottom.
 
+<figure><a class="step-picture" href="../assets/images/guides/database-4.png"><img src="../assets/images/guides/database-4.png" alt="A search in Database that finds one of two records" width="1200" height="780" loading="lazy"></a></figure>
+
 Clear the search box to see every record again.
 
 ### Ask a question with a query
@@ -69,6 +79,8 @@ Clear the search box to see every record again.
 2. Choose the fields you want, then **Add a rule** to say what to look for.
 3. Choose **Run**.
 
+<figure><a class="step-picture" href="../assets/images/guides/database-5.png"><img src="../assets/images/guides/database-5.png" alt="A new query in Database, ready for its fields and rules" width="1200" height="780" loading="lazy"></a></figure>
+
 Queries are for reading. Change records in the table or a form.
 
 ### Make a form or a report
@@ -76,12 +88,16 @@ Queries are for reading. Change records in the table or a form.
 1. Click your table in the list on the left.
 2. Open the **Create** tab. Choose **Form** to fill in one record at a time, or **Report** for a page to print.
 
+<figure><a class="step-picture" href="../assets/images/guides/database-6.png"><img src="../assets/images/guides/database-6.png" alt="The Create tab in Database, with Form and Report" width="1200" height="780" loading="lazy"></a></figure>
+
 Both are kept in the list on the left and always show your latest records.
 
 ### Link two tables
 
 1. Open the **Database Tools** tab and choose **New link**.
 2. Choose the two tables that belong together, such as orders and customers.
+
+<figure><a class="step-picture" href="../assets/images/guides/database-7.png"><img src="../assets/images/guides/database-7.png" alt="The Database Tools tab in Database, with New link" width="1200" height="780" loading="lazy"></a></figure>
 
 Choose **Relationships** to see every table and link on a map.
 
@@ -91,6 +107,8 @@ Choose **Relationships** to see every table and link on a map.
 2. Choose **CSV, Excel or Access file** to bring in records as a new table.
 3. Choose **CSV file** to save a copy of the table you have open.
 
+<figure><a class="step-picture" href="../assets/images/guides/database-8.png"><img src="../assets/images/guides/database-8.png" alt="The External Data tab in Database" width="1200" height="780" loading="lazy"></a></figure>
+
 Database shows you the first records before it brings anything in.
 
 ### Remove a field or a table
@@ -98,6 +116,8 @@ Database shows you the first records before it brings anything in.
 1. Open the **Table Fields** tab.
 2. For a field, choose **All fields**, then **Remove** beside it.
 3. For a whole table, choose **Delete table**.
+
+<figure><a class="step-picture" href="../assets/images/guides/database-9.png"><img src="../assets/images/guides/database-9.png" alt="The Table Fields tab in Database, with All fields and Delete table" width="1200" height="780" loading="lazy"></a></figure>
 
 Database asks you first. **Delete table** will remove that table and its records, and Database must keep at least one table.
 
@@ -117,7 +137,7 @@ Database keeps everything on this computer. It does not go online or let several
 
 ## Guide status
 
-**Needs review.** These steps were checked in Database running on Linux in December 2026. The check did not cover the link choices in “Link two tables” or the file windows in “Bring in or save a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
+**Needs review.** These steps were checked in Database running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover the link choices in “Link two tables” or the file windows in “Bring in or save a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 

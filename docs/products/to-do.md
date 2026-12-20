@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Brightdesk To Do
-description: Add tasks, set priorities and organise your day with Brightdesk To Do.
+description: Keep track of jobs, dates, steps and lists in Brightdesk To Do.
 status: Needs review
+checked: December 2026
 permalink: /products/to-do.html
 ---
 
@@ -12,16 +13,33 @@ permalink: /products/to-do.html
 
 ## Overview
 
-Use To Do to keep track of personal tasks, due dates and priorities.
+Use To Do to keep track of the jobs you need to get done, and when.
+
+Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
+
+For whole jobs from start to finish, open the [To Do examples](../examples/to-do.html). There are 9.
 
 ## Getting started
 
 ### Add a task
 
-1. Open the **My Day** view or another task view.
-2. Enter a task name in **Add a task**.
-3. Choose **Add task**.
-4. When you add a task from **My Day**, it is automatically added to that view.
+1. Click **Add a task**, type a job and press **Enter**.
+2. You can type the day as well, such as **Pay rent tomorrow at 5pm every month**.
+3. Press **Enter** to add it.
+
+<figure><a class="step-picture" href="../assets/images/guides/to-do-1.png"><img src="../assets/images/guides/to-do-1.png" alt="A task typed with its day and time in To Do, and what To Do understood" width="1200" height="780" loading="lazy"></a></figure>
+
+To Do shows the day, the reminder and the repeat it understood before you add the task.
+
+### Add a date, a reminder or a note
+
+1. Click a task to open its details on the right.
+2. Choose a day under **Due date**. Under **Remind me**, choose a day and a time.
+3. Choose how often it repeats and how important it is. Type anything else under **Note**.
+
+<figure><a class="step-picture" href="../assets/images/guides/to-do-2.png"><img src="../assets/images/guides/to-do-2.png" alt="The details of a task in To Do with a due date chosen" width="1200" height="780" loading="lazy"></a></figure>
+
+The task shows its date in the list.
 
 ## Workflows
 
@@ -31,81 +49,80 @@ Use To Do to keep track of personal tasks, due dates and priorities.
 
 *Illustrative workflow, not a screenshot of the Brightdesk interface.*
 
-### Add details or edit a task
+### Break a job into steps
 
-1. Find the task you want to update.
-2. Choose **Edit** on its task card.
-3. Change the **Task title**, add **Task notes**, choose a **Due date** or set its **Priority** to Low, Normal or High.
-4. Choose **Save**. Choose **Cancel** to close the editor without saving those changes.
+1. With the task open, click **Add step**.
+2. Type a step and press **Enter**. Add as many as you like.
 
-### Organise your tasks
+<figure><a class="step-picture" href="../assets/images/guides/to-do-3.png"><img src="../assets/images/guides/to-do-3.png" alt="A task in To Do with three steps" width="1200" height="780" loading="lazy"></a></figure>
 
-- Choose **My Day** to see tasks added to today's list.
-- Choose **Important** to see tasks marked as important.
-- Choose **Planned** to see tasks that have a due date.
-- Choose **Tasks** to see unfinished tasks.
-- Choose **Completed** to review finished tasks.
-- Use **Search tasks and notes** to find a task.
-- Use the star control to **Mark as Important** or **Remove from Important**.
-- Use the plus/minus control to **Add to My Day** or **Remove from My Day**.
+Tick each step as you finish it.
 
-### Complete or restore a task
+### Choose what matters today
 
-Select the checkbox beside a task to mark it complete. Open **Completed** and select the checkbox again to restore it to the unfinished tasks.
+1. Choose **My Day** on the left. It starts empty every day.
+2. Click the star beside a job you must not forget.
+3. Choose **Suggestions** for jobs you may want to add today.
 
-Choose **Delete** only when you intend to remove a task.
+<figure><a class="step-picture" href="../assets/images/guides/to-do-4.png"><img src="../assets/images/guides/to-do-4.png" alt="My Day in To Do with one starred task" width="1200" height="780" loading="lazy"></a></figure>
 
-### Save your work
+**Important** gathers the starred jobs. **Planned** gathers everything with a date.
 
-Your task information is saved on this device as you work. Check the local-save status in the workspace.
+### Finish a task
 
-### Try this example: organise today's errands
+1. Click the circle beside the job.
+2. Choose **Completed** on the left to see what you have done.
 
-1. Open **My Day**.
-2. Add a task called **Pick up groceries**.
-3. Add another task called **Post the parcel**.
-4. Edit a task to add a due date or set its priority.
-5. Use the star control to mark the most important task.
-6. Select the checkbox when you finish a task.
+<figure><a class="step-picture" href="../assets/images/guides/to-do-5.png"><img src="../assets/images/guides/to-do-5.png" alt="The Completed list in To Do with one finished task" width="1200" height="780" loading="lazy"></a></figure>
 
-**What you should have:** a short daily task list with a priority and a completed item after you finish one.
-### More examples to try
+Click the circle again to put a job back on your list.
 
-#### Set up a day of errands
+### Make another list
 
-1. Open **My Day**.
-2. Add the tasks you want to complete today.
-3. Add notes or a due date to a task when useful.
-4. Use the star control to mark the most important task.
-5. Select the checkbox when a task is complete.
+1. Choose **New list**.
+2. Type a name, such as **Shopping**, and choose **Create**.
+3. Add your tasks to it.
 
-**What you should have:** a daily list with one highlighted task and a completed item.
+<figure><a class="step-picture" href="../assets/images/guides/to-do-6.png"><img src="../assets/images/guides/to-do-6.png" alt="A shopping list in To Do" width="1200" height="780" loading="lazy"></a></figure>
 
-#### Keep track of tasks with due dates
+Choose **New group** to keep lists that belong together in one place.
 
-1. Open **Tasks** and add a task.
-2. Choose **Edit** on its card.
-3. Set a **Due date** and choose a **Priority**.
-4. Save the changes.
-5. Open **Planned** to see tasks that have due dates.
+### Find a task
 
-**What you should have:** a task with a due date that appears in the **Planned** view.
+1. Choose **Tasks** on the left, which holds every unfinished job.
+2. Type a word in **Search tasks and notes** at the top.
+
+<figure><a class="step-picture" href="../assets/images/guides/to-do-7.png"><img src="../assets/images/guides/to-do-7.png" alt="A search in To Do for the word compost" width="1200" height="780" loading="lazy"></a></figure>
+
+Clear the box to see the whole list again.
+
+### Print or save a copy
+
+1. Choose **File**.
+2. Choose **Export**, then **PDF document** or **Tasks as CSV**. A CSV file opens in Sheets.
+3. Choose **Print** to see the list before you print it.
+
+<figure><a class="step-picture" href="../assets/images/guides/to-do-8.png"><img src="../assets/images/guides/to-do-8.png" alt="The Export choices in To Do" width="1200" height="780" loading="lazy"></a></figure>
+
+Your tasks stay in To Do. This is only a copy.
 
 ## Troubleshooting and common questions
 
-**Where did a task go after I completed it?** Open **Completed** to review finished tasks.
+**Where did my finished job go?** Choose **Completed** on the left. Click its circle to bring it back.
 
-**How do I restore a completed task?** Open **Completed** and select its checkbox again.
+**Why is My Day empty?** It starts fresh every day. Your jobs are still in **Tasks**. Choose **Suggestions** to add some to today.
 
-**Why isn't a task in My Day?** My Day shows tasks added to that view. Use the plus/minus control on the task to add or remove it from My Day.
+**Will I be reminded when To Do is closed?** Only if you turn it on. Open a task and tick **Also remind me when To Do is closed**.
+
+**What happens when I finish a job that repeats?** The next one is made for you.
 
 ## Current feature boundaries
 
-To Do currently supports personal local task lists. Operating-system notifications, recurring reminders, shared task lists, customer accounts and cloud sync are not included in the current stated scope.
+To Do keeps everything on this computer. It does not share lists online or copy them to your phone. Files on a task can be up to 25 MB each. It understands days typed in English.
 
 ## Guide status
 
-**Needs review.** These steps are based on the current To Do interface and source. They still need to be run from start to finish in a current installed desktop build before the guide can be approved for customers.
+**Needs review.** These steps were checked in To Do running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover waiting for a reminder in “Add a date, a reminder or a note” or the file windows and a real printer in “Print or save a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.
 
 ## Need the technical detail?
 
