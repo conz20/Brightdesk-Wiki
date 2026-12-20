@@ -43,7 +43,7 @@ The Workspace repository's current README, committed `src/index.html`, `src/work
 
 ## Release boundary
 
-This register is maintainer-only. The public-output allowlist is 54 HTML pages, 252 local assets and one `_headers` policy file (307 files total). This includes the Help homepage, Everyday Help, the simple guides, the example pages, Suite guide, shared topic guides, ten product guides, the Decks slide-show guide and Technical Documentation. Do not publish repository source links, build notes, this register or other maintainer documents.
+This register is maintainer-only. The public-output allowlist is 54 HTML pages, 262 local assets and one `_headers` policy file (317 files total). This includes the Help homepage, Everyday Help, the simple guides, the example pages, Suite guide, shared topic guides, ten product guides, the Decks slide-show guide and Technical Documentation. Do not publish repository source links, build notes, this register or other maintainer documents.
 
 
 ## Source review update — 13 November 2026
@@ -429,3 +429,20 @@ Each picture is a capture of the product window at 1200 by 780 with made-up cont
 | `workspace-6.png` | `583c38f1eb2edbcee155e1e58202b17f635f6de6f85451d31070cb305c48020d` |
 | `workspace-7.png` | `a67ade8a89b77c724670abf299de31a43f1219f2944c1df0d158c802d7d9fbf7` |
 | `workspace-8.png` | `98d45ad7f21239e3d2ea6c7262c6f2aced7afb997f2c370c45436228ccf9c156` |
+
+## Technical references rewritten — 20 December 2026
+
+The ten product references and the file formats page named features the products no longer have, and left out many they do. They were rewritten at the commits in the full-guide table. The kinds of file to save come from each product's Export page, which was opened on Linux. The kinds of file to open come from the product's file choices in source. Feature lists and limits come from each README. No file was opened or saved for this check.
+
+| Export picture | SHA-256 |
+| --- | --- |
+| `export-database.png` | `89d58c2f290eb83515febf15a4ab11ae0cd5d43aba3e5d5778449f4cb7efa94f` |
+| `export-decks.png` | `0967942b8d9f4f98f69db6c6b51386e674a6a04e6f8b0f4958c8944884a7fc0d` |
+| `export-forms.png` | `70af3a1f60e8ba4eb8c0c5361b3a529803a53a25cceeb322e842b41199311a1c` |
+| `export-lists.png` | `f7ba9248fff43b406c8bead5998b5ae422a56d3cbee59049eb418eddb01a36e2` |
+| `export-notes.png` | `be760ab8f976159a6ed0583d16ea8b601d909db8c6c204ff9f002ee7c956b264` |
+| `export-pages.png` | `9d1d064c6a04db7a8230e756ecdffffe3ff9dba94de1421e5aa1b752d645b4cd` |
+| `export-planner.png` | `eba6748919c607562d22f8a76f1f5dfcca4b80f693188bbd235c5dd63b65c851` |
+| `export-sheets.png` | `0677ba91fc8717715b174c2ca9496fce24a7357c7d3bb65112a1058944d39708` |
+| `export-to-do.png` | `226febad81b8b0965cc0b49659957e0533fbd5bfbd774b5a76ba197be692143e` |
+| `export-workspace.png` | `f462a983c78dcde50ccfce04388dd377f57321402af37b3d59d25cf6619ef012` |

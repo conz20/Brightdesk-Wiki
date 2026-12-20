@@ -17,7 +17,19 @@ Brightdesk is designed for local use. Customer work stays on the device rather t
 - Brightdesk does not include advertising, customer analytics, behavioural tracking or telemetry.
 - Customer documents and other work are not uploaded to an external AI service by Brightdesk.
 
-Individual product references describe important data behaviours, including local form responses, lists, plans, tasks and workspaces.
+## When Brightdesk uses the internet
+
+Your everyday work needs no internet. Brightdesk goes online only for these:
+
+| Reason | What happens |
+| --- | --- |
+| Looking for updates | The Suite asks GitHub for the newest version numbers when it opens. |
+| Languages | Only when you choose to install one. |
+| Fonts | Only when you choose an online font, or open your own work that uses one. |
+
+None of these sends your documents, your name or how you use Brightdesk. Dictation, spelling, grammar and reading words in pictures all happen on your computer.
+
+Each product reference lists what is deleted when you remove something.
 
 ## Help website boundary
 

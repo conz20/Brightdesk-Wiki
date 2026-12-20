@@ -9,30 +9,48 @@ permalink: /technical/products/notes.html
 
 # Notes technical reference
 
-Notes is a lightweight workspace for capturing text, ideas and reminders.
+Notes keeps notebooks, sections and pages. Everything you make stays on your computer.
 
-## Content elements
+## How notes are kept
 
-The current editor supports inserting:
-
-- Dates.
-- Dividers.
-- Checklist items.
-
-The Clear note action includes a confirmation prompt before the note is cleared.
-
-## File handling
-
-| Operation | Formats |
+| Part | What it holds |
 | --- | --- |
-| Open | Plain text |
-| Export | Markdown, plain text |
+| Notebook | Sections and groups of sections |
+| Section | Pages |
+| Page | Text, tables, pictures, files, sound, video and drawings |
+| Subpage | A page inside a page |
 
-## Data boundary
+## Finding and keeping
 
-Notes content is saved locally. Export creates a separate file in the selected format.
+- Search covers every notebook, and the words in PNG, JPEG, GIF and WebP pictures.
+- Page versions, backups and a recycle bin are on the **History** tab.
+- Tags: To Do, Important, Question and Follow up.
+
+## Passwords
+
+**Review**, then **Password**, locks a section with AES-256 encryption. It locks again after ten minutes without use and when Notes closes. Brightdesk cannot open a section for you if you forget the password.
+
+## Files
+
+|  | Kinds of file |
+| --- | --- |
+| Opens | OneNote (`.one`, `.onetoc2`, `.onepkg`), notebook folders, Joplin notebooks, text, Markdown and Brightdesk projects (`.bdesk`) |
+| Saves a copy as | PDF, one page as a file, Markdown, a notebook folder and a copy for OneNote |
+
+To save a copy, choose **File**, then **Export**.
+
+<figure><a class="step-picture" href="../../assets/images/guides/export-notes.png"><img src="../../assets/images/guides/export-notes.png" alt="The Export page in Notes, with the kinds of file it can save" width="1200" height="780" loading="lazy"></a></figure>
+
+## Limits
+
+- One sound recording can be about 50 minutes long, and one video about four minutes.
+- Turning recordings into text works in English.
+- Some things may not come across from OneNote. The original is not changed.
+- In the version checked in December 2026, **To Do** boxes could not be ticked.
 
 ## Related information
 
+- [Notes full guide](../../products/notes.html)
+- [Notes examples with pictures](../../examples/notes.html)
 - [File formats](../file-formats.html)
-- [Everyday Help: Notes](../../products/notes.html)
+- [Data and privacy](../data-and-privacy.html)

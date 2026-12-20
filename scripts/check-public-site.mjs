@@ -43,11 +43,12 @@ const EXAMPLE_PICTURES = {
   'workspace': ['1-1', '1-2', '2-1', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1']
 };
 export const EXAMPLE_PICTURE_FILES = Object.entries(EXAMPLE_PICTURES).flatMap(([product, pictures]) => pictures.map(picture => 'assets/images/examples/' + product + '-' + picture + '.png'));
-// Pictures of each task in a full guide, the Suite pages and the slide-show page, then one for each simple guide.
+// Pictures of each task in a full guide, the Suite pages and the slide-show page, then one for each simple guide and technical reference.
 const GUIDE_PICTURES = { pages: 9, decks: 9, notes: 9, sheets: 8, database: 9, forms: 7, lists: 8, planner: 7, 'to-do': 8, workspace: 8, suite: 8, 'slide-show': 1 };
 export const GUIDE_PICTURE_FILES = [
   ...Object.entries(GUIDE_PICTURES).flatMap(([name, count]) => Array.from({ length: count }, (_, index) => name + '-' + (index + 1))),
-  ...PRODUCTS.map(product => 'simple-' + product)
+  ...PRODUCTS.map(product => 'simple-' + product),
+  ...PRODUCTS.map(product => 'export-' + product)
 ].map(name => 'assets/images/guides/' + name + '.png');
 const SUITE_PICTURE_PAGES = ['customer-start-here.html', 'everyday/install-update.html', 'everyday/languages-and-spelling.html'];
 const BRAND_IMAGE_FILES = ['favicon.svg', 'assets/images/brightdesk-help-social.svg'];
@@ -372,12 +373,13 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
     }
     // A page may show only its own guide pictures.
     const isGuidePicture = imageTag => {
-      const source = (imageAttribute(imageTag, 'src') || '').replace(/^\.\.\//, '');
+      const source = (imageAttribute(imageTag, 'src') || '').replace(/^(?:\.\.\/){1,2}/, '');
       if (!GUIDE_PICTURE_FILES.includes(source)) return false;
       const name = source.slice('assets/images/guides/'.length, -'.png'.length);
       if (SUITE_PICTURE_PAGES.includes(file)) return name.startsWith('suite-');
       if (file === 'products/decks-slide-shows.html') return name.startsWith('slide-show-') || name.startsWith('decks-');
       if (file.startsWith('simple/')) return name === 'simple-' + file.slice('simple/'.length, -'.html'.length);
+      if (file.startsWith('technical/products/')) return name === 'export-' + file.slice('technical/products/'.length, -'.html'.length);
       return Boolean(productPage) && name.replace(/-\d+$/, '') === productPage[1];
     };
     if (!productPage && imageTags.some(imageTag => {

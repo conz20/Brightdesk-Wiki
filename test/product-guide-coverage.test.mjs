@@ -144,6 +144,7 @@ test('every task in a full guide and every simple guide has a picture that match
     assert.ok(tasks.length >= 7, product + ' needs at least seven tasks');
     for (const task of tasks) assert.equal(collect(product, task), 1, product + ': ' + task.split('\n')[0] + ' needs one picture');
     assert.equal(collect(product, fs.readFileSync(path.join(root, 'docs', 'simple', product), 'utf8')), 1, 'simple ' + product + ' needs one picture');
+    assert.equal(collect(product, fs.readFileSync(path.join(root, 'docs', 'technical', 'products', product), 'utf8')), 1, 'technical ' + product + ' needs one picture');
   }
   for (const file of ['customer-start-here.md', 'everyday/install-update.md', 'everyday/languages-and-spelling.md', 'products/decks-slide-shows.md']) assert.ok(collect(file, fs.readFileSync(path.join(root, 'docs', file), 'utf8')) >= 2, file + ' needs pictures');
   assert.deepEqual([...used].sort(), fs.readdirSync(folder).sort(), 'every picture is used, and every used picture exists');

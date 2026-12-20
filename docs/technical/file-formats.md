@@ -7,42 +7,51 @@ permalink: /technical/file-formats.html
 
 # File formats
 
-This reference lists the file types currently described by the Suite's open-file and product export routes. A file extension identifies the format; renaming a file does not convert its contents.
+This page lists the kinds of file each product opens and saves. They were read from the products in December 2026.
 
-## Open-file routing
+## What each product opens
 
-| File extension | Opens in | Notes |
-| --- | --- | --- |
-| .bdesk | Brightdesk project | Reopens a saved Brightdesk project |
-| .docx | Pages | Word document input |
-| .md, .html | Pages | Text or HTML document input |
-| .xlsx, .xlsm | Sheets | Spreadsheet input |
-| .csv, .tsv | Sheets | Delimited tabular data |
-| .pptx | Decks | Presentation input |
-| .txt | Notes | Plain-text input |
-
-## Export routes
-
-| Product | Available export |
+| Product | Opens |
 | --- | --- |
-| Pages | DOCX or HTML; PDF is available through Suite Home → PDF |
-| Sheets | XLSX or CSV |
-| Decks | PPTX |
-| Notes | Markdown or plain text |
-| Database | CSV |
+| [Pages](products/pages.html) | `.docx`, `.md`, `.html` and Brightdesk projects (`.bdesk`) |
+| [Sheets](products/sheets.html) | `.xlsx`, `.xlsm`, `.xlsb`, `.ods`, `.csv`, `.tsv`, `.slk` and Brightdesk projects (`.bdesk`) |
+| [Decks](products/decks.html) | `.pptx`, `.ppt`, `.pps` and Brightdesk projects (`.bdesk`) |
+| [Notes](products/notes.html) | OneNote (`.one`, `.onetoc2`, `.onepkg`), notebook folders, Joplin notebooks, text, Markdown and Brightdesk projects (`.bdesk`) |
+| [Database](products/database.html) | `.csv`, `.tsv`, `.txt`, `.xlsx`, `.xlsm`, `.accdb` and `.mdb`, each as a new table |
+| [Forms](products/forms.html) | Nothing. Forms are made in Forms. |
+| [Lists](products/lists.html) | `.csv`, `.tsv`, `.txt`, `.xlsx` and `.xlsm`, each as a new list |
+| [Planner](products/planner.html) | Nothing. Plans are made in Planner. |
+| [To Do](products/to-do.html) | Nothing. Tasks are typed in To Do. |
+| [Workspace](products/workspace.html) | A Workspace backup (`.bdworkspace`) |
 
-Export creates a separate file. Keep a Brightdesk project copy when you need to reopen the work in Brightdesk.
+## What each product saves
 
-## Compatibility limits
+Choose **File**, then **Export**.
 
-- A supported extension confirms that Brightdesk has an open or export route for that format. It does not guarantee that every feature from another application has an equivalent representation.
-- Do not rename a file extension to try to convert a file.
-- Check the current product guide for the exact controls and available export options.
-- Formats not listed here should not be treated as supported.
+| Product | Saves a copy as |
+| --- | --- |
+| [Pages](products/pages.html) | PDF, Word (`.docx`), OpenDocument (`.odt`), Rich Text (`.rtf`), Markdown (`.md`) and plain text (`.txt`) |
+| [Sheets](products/sheets.html) | PDF, Excel (`.xlsx`) and Brightdesk projects |
+| [Decks](products/decks.html) | PDF, PowerPoint (`.pptx`), handouts (`.docx`), pictures of the slides, MP4 video and animated GIF |
+| [Notes](products/notes.html) | PDF, one page as a file, Markdown, a notebook folder and a copy for OneNote |
+| [Database](products/database.html) | PDF and CSV |
+| [Forms](products/forms.html) | PDF and the responses as CSV |
+| [Lists](products/lists.html) | PDF and CSV |
+| [Planner](products/planner.html) | PDF and the plan as CSV |
+| [To Do](products/to-do.html) | PDF and the tasks as CSV |
+| [Workspace](products/workspace.html) | PDF and a backup of every workspace (`.bdworkspace`) |
+
+## Brightdesk projects
+
+A Brightdesk project ends in `.bdesk`. It keeps everything, so you can carry on working later or on another computer. The other kinds of file are copies, and may leave some things out.
+
+## Good to know
+
+- Changing the end of a file's name does not change what is inside it.
+- Keep the original when you open a file from another program. Some layout may not come across.
+- A kind of file that is not listed here is not supported.
 
 ## Related references
 
-- [Pages technical reference](products/pages.html)
-- [Sheets technical reference](products/sheets.html)
-- [Decks technical reference](products/decks.html)
-- [Everyday Help: Suite files and exports](../customer-start-here.html)
+- [System overview](system-overview.html)
+- [Get started with Brightdesk Suite](../customer-start-here.html)

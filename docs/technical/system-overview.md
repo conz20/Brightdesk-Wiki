@@ -7,7 +7,7 @@ permalink: /technical/system-overview.html
 
 # System overview
 
-Brightdesk is a desktop productivity suite with one Suite entry point and ten customer products. The Suite helps people choose which products are included and open them. Each product works in its own window.
+Brightdesk is ten products and a Suite. Each product is its own program, with its own installer, window and files. The Suite helps you install, open, update and remove them. It does not run a product inside itself, and the products work without it.
 
 ## Supported operating systems
 
@@ -19,8 +19,8 @@ There is no mobile application, mobile app edition, Android release or iOS relea
 
 | Layer | Responsibility |
 | --- | --- |
-| Brightdesk Suite | Home, product availability, file entry points, notifications and shared Suite settings |
-| Product workspace | The product-specific editing or organisation experience |
+| Brightdesk Suite | Home, installing and opening products, updates, and language settings |
+| Product | Making and changing one kind of work |
 | Local project and product data | Work created by the customer and retained on their device |
 
 The ten customer products are Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace. Brightdesk-AI is engineering tooling and is not a customer product.
@@ -29,8 +29,6 @@ The ten customer products are Pages, Sheets, Decks, Notes, Database, Forms, List
 
 - The Suite Home window remains available while a product is open.
 - Choosing **Open** on a product card opens that product in its own window.
-- Choosing **Open** again brings the existing product window to the front.
-- A product window can use **Switch product** to open another product that is included and visible in the Suite.
 - Closing one product window does not close the Suite window or the other product windows.
 
 The Help website is not part of this runtime model. It is a separate, read-only website that provides written guidance.

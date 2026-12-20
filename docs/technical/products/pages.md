@@ -9,35 +9,50 @@ permalink: /technical/products/pages.html
 
 # Pages technical reference
 
-Pages is Brightdesk's document editor for letters, reports and other formatted documents.
+Pages is the document editor. Everything you make stays on your computer.
 
-## Page layout model
+## Page setup
 
-The current layout controls include:
-
-| Setting | Available values |
+| Setting | Choices |
 | --- | --- |
-| Paper size | A4, US Letter, US Legal |
-| Orientation | Portrait, Landscape |
 | Margins | Normal, Narrow, Moderate, Wide |
+| Direction | Upright or sideways, also for one section |
+| Columns | One, two or three |
+| Headers and footers | Left, middle and right, with page number, date and document name |
+| Notes | Footnotes and endnotes that number themselves |
 
-## File handling
+## Writing and review
 
-Pages is the route for DOCX, Markdown and HTML input.
+- Spelling, grammar and a thesaurus. Grammar works in English.
+- Comments with replies, and tracked changes with a name and a time.
+- Compare two versions. The differences show as tracked changes.
+- Sources in APA, MLA or Chicago style, with a list that updates itself.
 
-| Operation | Format |
+## Things you can insert
+
+Tables, pictures, more than 150 shapes, charts, equations, text boxes, drawings, links, a cover page and a table of contents.
+
+## Files
+
+|  | Kinds of file |
 | --- | --- |
-| Open | DOCX, Markdown, HTML |
-| Export | DOCX, HTML |
-| PDF output | Available through Suite Home → PDF |
+| Opens | `.docx`, `.md`, `.html` and Brightdesk projects (`.bdesk`) |
+| Saves a copy as | PDF, Word (`.docx`), OpenDocument (`.odt`), Rich Text (`.rtf`), Markdown (`.md`) and plain text (`.txt`) |
 
-The PDF route is presented in Suite Home rather than as a Pages export format in the current product reference.
+To save a copy, choose **File**, then **Export**.
 
-## Technical boundaries
+<figure><a class="step-picture" href="../../assets/images/guides/export-pages.png"><img src="../../assets/images/guides/export-pages.png" alt="The Export page in Pages, with the kinds of file it can save" width="1200" height="780" loading="lazy"></a></figure>
 
-File compatibility is format-specific. Opening a supported document does not guarantee that every advanced feature from the originating editor is represented identically. Retain the original file when exact source fidelity is important.
+## Limits
+
+- A Word file keeps most things, including comments, tracked changes, footnotes and styles. WebP pictures are replaced.
+- The other formats hold the finished text. Tracked changes are accepted and comments are left out.
+- Rich Text holds only PNG and JPEG pictures.
+- A long paragraph or table is not split across two pages.
 
 ## Related information
 
+- [Pages full guide](../../products/pages.html)
+- [Pages examples with pictures](../../examples/pages.html)
 - [File formats](../file-formats.html)
-- [Everyday Help: Pages](../../products/pages.html)
+- [Data and privacy](../data-and-privacy.html)

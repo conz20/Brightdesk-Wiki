@@ -9,38 +9,50 @@ permalink: /technical/products/to-do.html
 
 # To Do technical reference
 
-To Do is Brightdesk's personal task workspace.
+To Do keeps your own tasks. Everything you make stays on your computer.
 
-## Task properties
+## What a task holds
 
-A task can include:
+A name, steps, a note, a due date, a reminder, a repeat, a priority, a list, files, a star and My Day.
 
-- Task title and notes.
-- Due date.
-- Priority: Low, Normal or High.
-- Completion state.
-- Important state.
-- My Day membership.
+## Views
 
-## Views, search and ordering
-
-| View | Records shown |
+| View | What it shows |
 | --- | --- |
-| My Day | Unfinished tasks added to My Day |
-| Important | Unfinished tasks marked as important |
-| Planned | Unfinished tasks with a due date |
-| Tasks | All unfinished tasks |
+| My Day | What you chose for today. It starts empty every day. |
+| Important | Starred tasks |
+| Planned | Tasks with a date |
+| Tasks | Every unfinished task |
 | Completed | Finished tasks |
 
-Search checks task titles and notes. Results are ordered by due date first, with tasks that have dates appearing before tasks without a due date. Tasks with the same due date, or without one, are ordered by creation time.
+## Reminders and repeats
 
-Completing a task moves it into Completed. Selecting its checkbox again there restores it to unfinished tasks.
+A task can repeat every day, weekday, week, month or year. Finishing it makes the next one. Reminders come while To Do is open. To get them when it is closed, tick **Also remind me when To Do is closed**. To Do then starts with your computer.
 
-## Data boundary
+## Dates as you type
 
-Task information is saved locally. Operating-system notifications, recurring reminders, shared task lists and cloud sync are not part of the current product scope.
+Type **Pay rent tomorrow at 5pm every month** and To Do fills in the date, the reminder and the repeat. This works in English.
+
+## Files
+
+|  | Kinds of file |
+| --- | --- |
+| Opens | Nothing. Tasks are typed in To Do. |
+| Saves a copy as | PDF and the tasks as CSV |
+
+To save a copy, choose **File**, then **Export**.
+
+<figure><a class="step-picture" href="../../assets/images/guides/export-to-do.png"><img src="../../assets/images/guides/export-to-do.png" alt="The Export page in To Do, with the kinds of file it can save" width="1200" height="780" loading="lazy"></a></figure>
+
+## Limits
+
+- Deleting a list keeps its tasks.
+- Lists are not shared or copied to a phone.
+- Attached files can be up to 25 MB each.
 
 ## Related information
 
+- [To Do full guide](../../products/to-do.html)
+- [To Do examples with pictures](../../examples/to-do.html)
+- [File formats](../file-formats.html)
 - [Data and privacy](../data-and-privacy.html)
-- [Everyday Help: To Do](../../products/to-do.html)
