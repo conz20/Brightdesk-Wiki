@@ -72,27 +72,19 @@ test('the homepage gives every product its simple guide, examples, full guide an
   }
 });
 
-test('the homepage groups the ten products like the side list, with a dock of every product', () => {
+test('the homepage groups the ten products like the side list, with an icon for every product', () => {
   const home = read('docs/index.md');
-  const dock = block(home, /<nav class="home-dock" aria-label="Pick a product">([\s\S]*?)<\/nav>/);
-  assert.deepEqual([...dock.matchAll(/href="products\/([a-z-]+)\.html"/g)].map(match => match[1]).sort(), [...products].sort());
+  const icons = block(home, /<nav class="home-icons" aria-label="Pick a product">([\s\S]*?)<\/nav>/);
+  assert.deepEqual([...icons.matchAll(/href="products\/([a-z-]+)\.html"/g)].map(match => match[1]).sort(), [...products].sort());
   const directory = block(home, /<section class="home-directory"[^>]*>([\s\S]*?)<\/section>/);
   const groups = [...directory.matchAll(/<h3>([^<]+)<\/h3>\s*<ul class="shelf shelf-(\d)">([\s\S]*?)\n {2}<\/ul>/g)];
   assert.deepEqual(groups.map(group => group[1]), ['Create and share', 'Work with information', 'Plan and organise']);
   for (const [, title, size, cards] of groups) assert.equal(cards.match(/class="product-card /g).length, Number(size), title);
 });
 
-test('nothing in the welcome area sits on top of the dock', () => {
-  const css = read('docs/assets/css/site.css');
-  const rule = selector => css.match(new RegExp('^\\' + selector + ' \\{([^}]*)\\}', 'm'))[1];
-  assert.doesNotMatch(rule('.home-hero-intro'), /z-index|position/);
-  assert.doesNotMatch(rule('.home-hero'), /overflow|z-index/);
-  assert.match(rule('.home-dock'), /z-index: 1;/);
-});
-
 test('every real job on the homepage opens an example that exists', () => {
   const jobs = [...read('docs/index.md').matchAll(/href="examples\/([a-z-]+)\.html#([a-z0-9-]+)"/g)];
-  assert.equal(jobs.length, 8);
+  assert.equal(jobs.length, 6);
   for (const [, product, anchor] of jobs) {
     const headings = [...read('docs/examples/' + product + '.md').matchAll(/^## (.+)$/gm)].map(match => match[1].toLowerCase().replace(/[^a-z0-9 -]/g, '').replaceAll(' ', '-'));
     assert.ok(headings.includes(anchor), product + '#' + anchor);
