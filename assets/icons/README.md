@@ -1,6 +1,6 @@
 # Brightdesk product icon set
 
-This folder contains the current Brightdesk product icons, copied exactly from `assets/product-icons/` in Brightdesk-Assets on 20 December 2026. Change them there first. Each icon is a separate, self-contained SVG with a 256 × 256 view box and an accessible title and description.
+This folder contains the current Brightdesk product icons, copied exactly from `assets/product-icons/` in Brightdesk-Assets on 20 December 2026, after they were redrawn as one family. Change them there first. Each icon is a separate, self-contained SVG with a 256 × 256 view box and an accessible title and description.
 
 ## Visual index
 
