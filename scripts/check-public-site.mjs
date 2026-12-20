@@ -353,7 +353,7 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
     const isBrandMark = imageTag =>
       imageAttribute(imageTag, 'class') === 'brand-mark' &&
       /^(?:\/)?favicon\.svg$/i.test(imageAttribute(imageTag, 'src') || '') &&
-      hasTextBearingAnchor(imageTag, 'brand', 'Brightdesk Help home');
+      hasTextBearingAnchor(imageTag, 'brand', 'Brightdesk Wiki home');
     const isDecorativeBrandMark = imageTag =>
       isBrandMark(imageTag) && imageAttribute(imageTag, 'alt') === '';
     const isDecorativeProductIcon = imageTag =>

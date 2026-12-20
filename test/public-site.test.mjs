@@ -441,7 +441,7 @@ test('decorative Brightdesk site mark may have empty alt only inside a labelled 
   const file = path.join(siteRoot, 'customer-start-here.html');
   const html = fs.readFileSync(file, 'utf8').replace(
     '<body><input id="help-search" type="search"></body>',
-    '<body><a class="brand" href="/" aria-label="Brightdesk Help home"><img class="brand-mark" src="/favicon.svg" alt=""></a><input id="help-search" type="search"></body>'
+    '<body><a class="brand" href="/" aria-label="Brightdesk Wiki home"><img class="brand-mark" src="/favicon.svg" alt=""></a><input id="help-search" type="search"></body>'
   );
   fs.writeFileSync(file, html);
   assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
@@ -488,7 +488,7 @@ test('the shared Brightdesk site logo is separate from the three required produc
   const page = path.join(siteRoot, 'products', 'pages.html');
   const html = fs.readFileSync(page, 'utf8').replace(
     '<body><input id="help-search" type="search">',
-    '<body><a class="brand" href="/" aria-label="Brightdesk Help home"><img class="brand-mark" src="/favicon.svg" alt=""></a><input id="help-search" type="search">'
+    '<body><a class="brand" href="/" aria-label="Brightdesk Wiki home"><img class="brand-mark" src="/favicon.svg" alt=""></a><input id="help-search" type="search">'
   );
   fs.writeFileSync(page, html);
   assert.doesNotThrow(() => checkPublicSite({ siteRoot }));
