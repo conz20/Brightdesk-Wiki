@@ -36,7 +36,7 @@ Choices and short answers are marked for you. Long answers wait for you in **Res
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | Nothing. Forms are made in Forms. |
 | Saves a copy as | PDF and the responses as CSV |

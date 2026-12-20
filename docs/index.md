@@ -9,7 +9,7 @@ permalink: /index.html
   <div class="home-hero-intro">
     <h1 id="home-title">How can we help?</h1>
     <p>Search all the Brightdesk documentation, or pick a product.</p>
-    {% include search.html id="home-search" hint="Try: letter, budget, PDF" %}
+    {% include search.html id="home-search" label="Search all Brightdesk documentation" hint="Try: letter, budget, PDF" %}
   </div>
   <nav class="home-launcher" aria-label="Pick a product">
     <ul>

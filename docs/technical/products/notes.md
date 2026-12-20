@@ -32,7 +32,7 @@ Notes keeps notebooks, sections and pages. Everything you make stays on your com
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | OneNote (`.one`, `.onetoc2`, `.onepkg`), notebook folders, Joplin notebooks, text, Markdown and Brightdesk projects (`.bdesk`) |
 | Saves a copy as | PDF, one page as a file, Markdown, a notebook folder and a copy for OneNote |

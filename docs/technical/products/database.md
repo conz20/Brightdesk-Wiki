@@ -33,7 +33,7 @@ When a linked record is deleted, you choose what happens: do not allow it, empty
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | `.csv`, `.tsv`, `.txt`, `.xlsx`, `.xlsm`, `.accdb` and `.mdb`, each as a new table |
 | Saves a copy as | PDF and CSV |

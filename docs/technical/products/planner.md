@@ -32,7 +32,7 @@ The timeline draws a line between two tasks that depend on each other. A task th
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | Nothing. Plans are made in Planner. |
 | Saves a copy as | PDF and the plan as CSV |

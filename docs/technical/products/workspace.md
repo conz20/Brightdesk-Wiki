@@ -28,7 +28,7 @@ The two are kept apart. A business workspace has areas for projects, clients and
 
 ## Files
 
-|  | Kinds of file |
+| What Brightdesk does | Kinds of file |
 | --- | --- |
 | Opens | A Workspace backup (`.bdworkspace`) |
 | Saves a copy as | PDF and a backup of every workspace (`.bdworkspace`) |
