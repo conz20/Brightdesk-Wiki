@@ -69,24 +69,14 @@ The product opens in its own window. The Suite stays open, and closing one produ
 
 The Suite asks before it removes anything. Your files and documents stay on your computer.
 
-## Open or save a file
+## Find your recent work
 
 1. Choose **Files**.
-2. Choose **Open file** and pick a file, or **Save project** to keep a copy where you choose.
+2. Your recent work is listed with the newest at the top. Choose one to open it in its product.
 
-<figure><a class="step-picture" href="assets/images/guides/suite-3.png"><img src="assets/images/guides/suite-3.png" alt="Files in Brightdesk Suite, with Open file and Save project" width="1200" height="780" loading="lazy"></a></figure>
+<figure><a class="step-picture" href="assets/images/guides/suite-3.png"><img src="assets/images/guides/suite-3.png" alt="Files in Brightdesk Suite, showing recent work" width="1200" height="780" loading="lazy"></a></figure>
 
-You can open these kinds of file:
-
-| File | Made for |
-| --- | --- |
-| `.bdesk` | Any Brightdesk project |
-| `.docx`, `.md`, `.html` | Pages |
-| `.xlsx`, `.xlsm`, `.csv`, `.tsv` | Sheets |
-| `.pptx` | Decks |
-| `.txt` | Notes |
-
-Each product also has its own **File** menu. Use that one when you are already working in the product.
+Until you change something in a Brightdesk product, the list says there is nothing here yet. To open or save any other file, use the **File** menu in the product itself.
 
 ## Change the language or check for updates
 
@@ -97,7 +87,7 @@ Each product also has its own **File** menu. Use that one when you are already w
 
 **Why does a card say Not installed?** That product is not on your computer. Choose **Install** on its card.
 
-**Why can't I open a file?** Check that it is one of the kinds listed above. Changing the end of a file's name does not change what is inside it.
+**Why can't I open a file?** Open it from the **File** menu of the product made for that kind of file. Changing the end of a file's name does not change what is inside it.
 
 **Why does a file look different?** Some layout may not come across from another program. Keep your original file until you are happy with the copy.
 
