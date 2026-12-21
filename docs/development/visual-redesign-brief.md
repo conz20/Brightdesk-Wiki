@@ -48,8 +48,8 @@ Brightdesk's customer products are desktop applications for **Windows, macOS and
 
 The owner approved a richer, more distinctive Brightdesk editorial style for the Help site. This is the starting direction for design exploration, not permission to skip visual candidates or release review.
 
-- **Memorable first view:** a confident deep-navy feature area using Brightdesk navy `#101B35`, with local Help search visible immediately.
-- **Original Brightdesk colour family:** cyan `#53C8E8`, violet `#7868E8` / `#8C7CF0`, teal `#43B9A7` and blue `#4B8DE8`. Use colour to support hierarchy and product recognition, not to make every section equally loud.
+- **Memorable first view:** a confident deep-ink feature area using the Brightdesk logo tile colour `#16224A`, with local Help search visible immediately.
+- **Brightdesk colour family (from the logo approved on 21 December 2026):** cyan `#5AD3F0`, violet `#7868E8` / `#A899FF`, teal `#56D0BC` and blue `#63A6F7`. Use colour to support hierarchy and product recognition, not to make every section equally loud.
 - **Editorial hierarchy:** expressive display treatment for major headings, calm readable body text, comfortable line lengths and generous section rhythm. Use approved local font assets or system fallbacks only; no remote font services.
 - **Use the desktop canvas:** explore a balanced content frame around the existing 1180–1240px section widths instead of constraining the entire home experience to a 900px article column.
 - **Give the products presence:** larger original icons, concise task descriptions and restrained product-colour accents for exactly Pages, Sheets, Decks, Notes, Database, Forms, Lists, Planner, To Do and Workspace.
