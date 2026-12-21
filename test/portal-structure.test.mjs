@@ -179,13 +179,13 @@ test('every page shows the Brightdesk brand mark', () => {
   }
   const favicon = read('docs/favicon.svg');
   assert.match(favicon, /four-panel Brightdesk symbol/);
-  for (const colour of ['#53C8E8', '#8C7CF0', '#43B9A7', '#4B8DE8']) {
+  for (const colour of ['#5AD3F0', '#A899FF', '#63A6F7', '#56D0BC', '#16224A']) {
     assert.ok(favicon.includes(colour), 'Brightdesk mark must retain ' + colour);
   }
   assert.doesNotMatch(favicon, /<text/i);
   const social = read('docs/assets/images/brightdesk-help-social.svg');
-  assert.ok(social.includes('#101B35'));
-  assert.ok(social.includes('brand-gradient'));
+  assert.ok(social.includes('#16224A'));
+  assert.ok(social.includes('brand-s1'));
 });
 
 test('all ten guides use the same clear structure and link to their technical reference', () => {
