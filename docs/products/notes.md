@@ -130,6 +130,18 @@ The notebook you bring in is copied. The original is not changed.
 
 Notes keeps everything on this computer. It does not share notebooks online or let several people write at once. In the version checked for this guide, **To Do** boxes could not be ticked.
 
+### Print a copy
+
+1. Choose **File**, then **Print**.
+2. Look at the picture of your pages on the right. Use the arrows under it to see each page.
+3. Under **Printer**, choose the printer you want.
+4. Set **Copies**, and change the settings if you need to, such as which pages, the paper size or the margins.
+5. Choose **Print**.
+
+<figure><a class="step-picture" href="../assets/images/guides/notes-10.png"><img src="../assets/images/guides/notes-10.png" alt="The Print page in Notes, showing meeting notes ready to print" width="1200" height="780" loading="lazy"></a></figure>
+
+To use your computer's own print window instead, choose **Use the print window of this computer**. This was checked with a test printer on Linux in December 2026, not yet with a real printer.
+
 ## Guide status
 
 **Needs review.** These steps were checked in Notes running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover the file windows in “Bring in or save a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.

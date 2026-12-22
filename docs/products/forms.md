@@ -113,6 +113,18 @@ Choose **Delete response** only when you want to remove one for good.
 
 Forms keeps everything on this computer. It does not publish forms online, make public links or collect answers over the internet. Attached files can be up to 25 MB each.
 
+### Print a copy
+
+1. Choose **File**, then **Print**.
+2. Look at the picture of your pages on the right. Use the arrows under it to see each page.
+3. Under **Printer**, choose the printer you want.
+4. Set **Copies**, and change the settings if you need to, such as which pages, the paper size or the margins.
+5. Choose **Print**.
+
+<figure><a class="step-picture" href="../assets/images/guides/forms-8.png"><img src="../assets/images/guides/forms-8.png" alt="The Print page in Forms, showing a feedback form ready to print" width="1200" height="780" loading="lazy"></a></figure>
+
+To use your computer's own print window instead, choose **Use the print window of this computer**. This was checked with a test printer on Linux in December 2026, not yet with a real printer.
+
 ## Guide status
 
 **Needs review.** These steps were checked in Forms running on Linux in December 2026, and the pictures were taken at the same time. They still need to be checked in an installed copy on Windows, Mac and Linux.

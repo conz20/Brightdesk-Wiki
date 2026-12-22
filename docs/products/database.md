@@ -135,6 +135,18 @@ Database asks you first. **Delete table** will remove that table and its records
 
 Database keeps everything on this computer. It does not go online or let several people work at once. You can also write SQL and simple macros from the **Create** tab. Attached files can be up to 25 MB each.
 
+### Print a copy
+
+1. Choose **File**, then **Print**.
+2. Look at the picture of your pages on the right. Use the arrows under it to see each page.
+3. Under **Printer**, choose the printer you want.
+4. Set **Copies**, and change the settings if you need to, such as which pages, the paper size or the margins.
+5. Choose **Print**.
+
+<figure><a class="step-picture" href="../assets/images/guides/database-10.png"><img src="../assets/images/guides/database-10.png" alt="The Print page in Database, showing a contact record ready to print" width="1200" height="780" loading="lazy"></a></figure>
+
+To use your computer's own print window instead, choose **Use the print window of this computer**. This was checked with a test printer on Linux in December 2026, not yet with a real printer.
+
 ## Guide status
 
 **Needs review.** These steps were checked in Database running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover the link choices in “Link two tables” or the file windows in “Bring in or save a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.

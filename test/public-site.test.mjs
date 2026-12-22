@@ -118,7 +118,7 @@ test('an example page can only show its own recorded pictures', t => {
 test('a complete static customer site passes the public-output gate', t => {
   const siteRoot = siteFixture(t);
   const result = checkPublicSite({ siteRoot });
-  assert.equal(result.files, 364);
+  assert.equal(result.files, 374);
   assert.equal(result.htmlPages, 54);
 });
 
