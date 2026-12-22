@@ -123,6 +123,18 @@ Lists asks first. The list and its items then wait in the **Recycle bin** for 30
 
 Lists keeps everything on this computer. It does not share lists online or connect to other services. Attached files can be up to 25 MB each.
 
+### Print a copy
+
+1. Choose **File**, then **Print**.
+2. Look at the picture of your pages on the right. Use the arrows under it to see each page.
+3. Under **Printer**, choose the printer you want.
+4. Set **Copies**, and change the settings if you need to, such as which pages, the paper size or the margins.
+5. Choose **Print**.
+
+<figure><a class="step-picture" href="../assets/images/guides/lists-print.png"><img src="../assets/images/guides/lists-print.png" alt="The Print page in Lists, showing a work list ready to print" width="1200" height="780" loading="lazy"></a></figure>
+
+To use your computer's own print window instead, choose **Use the print window of this computer**. This was checked with a test printer on Linux in December 2026, not yet with a real printer.
+
 ## Guide status
 
 **Needs review.** These steps were checked in Lists running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover the file window in “Bring in a list you already have”. They still need to be checked in an installed copy on Windows, Mac and Linux.

@@ -132,6 +132,18 @@ Keep a **Brightdesk project** copy if you plan to change your talk later.
 
 Decks keeps everything on this computer. It does not show slides online or let several people work at once. Videos on a slide can be up to 24 MB. Not every PowerPoint effect is kept when you open or save a PowerPoint file.
 
+### Print a copy
+
+1. Choose **File**, then **Print**.
+2. Look at the picture of your pages on the right. Use the arrows under it to see each page.
+3. Under **Printer**, choose the printer you want.
+4. Set **Copies**, and change the settings if you need to, such as which pages, the paper size or the margins.
+5. Choose **Print**.
+
+<figure><a class="step-picture" href="../assets/images/guides/decks-print.png"><img src="../assets/images/guides/decks-print.png" alt="The Print page in Decks, showing a presentation ready to print" width="1200" height="780" loading="lazy"></a></figure>
+
+To use your computer's own print window instead, choose **Use the print window of this computer**. This was checked with a test printer on Linux in December 2026, not yet with a real printer.
+
 ## Guide status
 
 **Needs review.** These steps were checked in Decks running on Linux in December 2026, and the pictures were taken at the same time. The check did not cover dragging a slide in “Look at all your slides” or the file windows in “Save or send a copy”. They still need to be checked in an installed copy on Windows, Mac and Linux.

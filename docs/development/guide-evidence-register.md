@@ -654,3 +654,33 @@ The Suite's Files page no longer has **Open file** and **Save project**. It list
 | suite | `73d93d3` |
 
 Installed copies, Windows and macOS are still not covered.
+
+## Printing added to every guide — 22 December 2026
+
+All ten products now share one Print page, so each full guide gained a **Print a copy** task with a new picture. Each picture was taken from the product's newest `main` with a template open. A real print job was also sent from each product to a test PDF printer on Linux, and every job finished. A real printer, installed copies, Windows and macOS are still not covered.
+
+| Product | Source commit (`main`) |
+| --- | --- |
+| Pages | `a2a9c24` |
+| Sheets | `b9a5e75` |
+| Decks | `087dfda` |
+| Notes | `f93f289` |
+| Database | `3105884` |
+| Forms | `cff1cf6` |
+| Lists | `fd7ea6e` |
+| Planner | `aefaa7a` |
+| To Do | `40869af` |
+| Workspace | `55dc072` |
+
+| Picture | SHA-256 |
+| --- | --- |
+| `pages-print.png` | `b6e3f207d9143fa60fe2b651c8621cfcb34b7b3a5bb275f89849d1acc47a7996` |
+| `sheets-print.png` | `22bf498e324b9126442b631ddbeb902dee9c38877e3851554264676438669dc7` |
+| `decks-print.png` | `a992feb702f0a227b334c6f13b93cbfdc744e9224a493899bfa50dabfc0a0da8` |
+| `notes-print.png` | `7ff457414dceda91847fefc3e599833ac2e382efa86367fd1c5d669980fa2e2e` |
+| `database-print.png` | `afec0cc8e7c951db025769e76eb5b15d18bbb1355909e8ce865a48b2af1f815b` |
+| `forms-print.png` | `9b5c875e6d3caf7e64fb5a24706f0e37670d58f81d9bf655e14fa3e576f71095` |
+| `lists-print.png` | `cb0505f831beda9b118fcb10629d9bc11bfed4bc76aeabb47a680a8fc35f3d9b` |
+| `planner-print.png` | `392ed0f62038a489d308108dd5c194e2f051db335881b4c0fa232bb68c04f723` |
+| `to-do-print.png` | `e23b67777afc4511e35f9f5870042e039ceb741b2c802b1bd25321baec429365` |
+| `workspace-print.png` | `b7a763a9d48725822d279f82b3200b0de96b6dbdb8452d42e4cd59b195863523` |
