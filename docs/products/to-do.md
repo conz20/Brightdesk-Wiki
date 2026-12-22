@@ -17,7 +17,7 @@ Use To Do to keep track of the jobs you need to get done, and when.
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [To Do examples](../examples/to-do.html). There are 12.
+For whole jobs from start to finish, open the [To Do examples](../examples/to-do.html). There are 13.
 
 ## Getting started
 
@@ -40,6 +40,21 @@ To Do shows the day, the reminder and the repeat it understood before you add th
 <figure><a class="step-picture" href="../assets/images/guides/to-do-2.png"><img src="../assets/images/guides/to-do-2.png" alt="The details of a task in To Do with a due date chosen" width="1200" height="780" loading="lazy"></a></figure>
 
 The task shows its date in the list.
+
+### Start from a template
+
+A template is a ready-made list you can change. To Do has 15.
+
+1. Open To Do. It opens on its **Home** page. Later, click **File**, then **New**.
+2. Under **Templates**, click a picture, or click **More templates** to see them all.
+3. Read **What is inside**. Use the arrows to look at the next one.
+4. Click **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/to-do-10.png"><img src="../assets/images/guides/to-do-10.png" alt="The Groceries template in To Do, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+
+Your new list opens. Change any word or colour to make it yours. Templates come with To Do, so they work without the internet.
+
+The **Templates** button at the top also opens the templates.
 
 ## Workflows
 

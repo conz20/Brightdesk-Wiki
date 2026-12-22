@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Notes examples
-description: 11 worked examples for Brightdesk Notes, with a picture of each important step.
+description: 12 worked examples for Brightdesk Notes, with a picture of each important step.
 permalink: /examples/notes.html
 ---
 
@@ -13,6 +13,23 @@ Follow along step by step. Each picture shows what you should see.
 {: .lede }
 
 The pictures show Notes on Linux, so yours may look a little different. Click a picture to see it bigger.
+
+## Start from a template
+
+A template gives you a ready-made page to change, so you do not start from nothing.
+
+<ol>
+  <li><p>Open Notes. It opens on its <strong>Home</strong> page, with <strong>New page</strong> and a few templates.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-templates-1.png"><img src="../assets/images/examples/notes-templates-1.png" alt="The Home page of Notes, with New page under Start new and a row of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>More templates</strong>. Type in <strong>Search for templates</strong>, or click a group such as <strong>Work</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-templates-2.png"><img src="../assets/images/examples/notes-templates-2.png" alt="The New page of Notes, with a search box and a button for each group of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Meeting notes</strong>. Read <strong>What is inside</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-templates-3.png"><img src="../assets/images/examples/notes-templates-3.png" alt="A preview of the Meeting notes template in Notes, with what is inside and a Create button" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Create</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/notes-templates-4.png"><img src="../assets/images/examples/notes-templates-4.png" alt="A new page in Notes, made from the Meeting notes template" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A new page called Meeting notes opens in your notebook, with today's date and a table to fill in.</p>
 
 ## Take notes at a meeting
 

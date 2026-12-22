@@ -22,4 +22,6 @@ To Do is for the things you need to get done today.
 **What you should see:** Finished jobs move to **Completed**.
 {: .result }
 
+**Want a head start?** To Do has ready-made templates. [See how templates work](../everyday/templates.html), or [follow the template example](../examples/to-do.html#start-from-a-template).
+
 Ready for more? [Follow the To Do examples with pictures](../examples/to-do.html), [open the full To Do guide](../products/to-do.html), or [choose another simple guide](index.html).

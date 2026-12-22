@@ -17,7 +17,7 @@ Use Lists to keep track of things: stock, contacts, bills, books, or anything el
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Lists examples](../examples/lists.html). There are 11.
+For whole jobs from start to finish, open the [Lists examples](../examples/lists.html). There are 12.
 
 ## Getting started
 
@@ -40,6 +40,21 @@ An empty list starts with five columns: **Title**, **Status**, **Priority**, **D
 <figure><a class="step-picture" href="../assets/images/guides/lists-2.png"><img src="../assets/images/guides/lists-2.png" alt="The New item boxes in Lists with a title typed in" width="1200" height="780" loading="lazy"></a></figure>
 
 Click an item at any time to change it.
+
+### Start from a template
+
+A template is a ready-made list you can change. Lists has 16.
+
+1. Open Lists. It opens on its **Home** page. Later, click **File**, then **New**.
+2. Under **Templates**, click a picture, or click **More templates** to see them all.
+3. Read **What is inside**. Use the arrows to look at the next one.
+4. Click **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/lists-10.png"><img src="../assets/images/guides/lists-10.png" alt="The Event plan template in Lists, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+
+Your new list opens. Change any word or colour to make it yours. Templates come with Lists, so they work without the internet.
+
+Leave **With a few example items** ticked to see how it works, or untick it to start empty.
 
 ## Workflows
 

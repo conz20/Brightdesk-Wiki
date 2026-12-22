@@ -47,6 +47,7 @@ permalink: /everyday/index.html
       <li><a class="home-product-link" href="../customer-start-here.html"><span><strong>Start with Brightdesk Suite</strong><small>See how the products fit together</small></span></a></li>
       <li><a class="home-product-link" href="install-update.html"><span><strong>Install and update</strong><small>Get Brightdesk and keep it current</small></span></a></li>
       <li><a class="home-product-link" href="languages-and-spelling.html"><span><strong>Languages and spelling</strong><small>Change the menus or check spelling</small></span></a></li>
+      <li><a class="home-product-link" href="templates.html"><span><strong>Start from a template</strong><small>Ready-made work in every product</small></span></a></li>
       <li><a class="home-product-link" href="troubleshooting.html"><span><strong>Fix a problem</strong><small>Safe first steps when something is wrong</small></span></a></li>
       <li><a class="home-product-link" href="../products/decks-slide-shows.html"><span><strong>Present a slide show</strong><small>A closer look at presenting in Decks</small></span></a></li>
       <li><a class="home-product-link" href="../technical/index.html"><span><strong>Technical reference</strong><small>File types, limits and data handling</small></span></a></li>

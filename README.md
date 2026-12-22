@@ -59,11 +59,13 @@ Every page has the same ways to get around.
 - Start with the Suite
 - Install and update
 - Languages and spelling
+- Start from a template
 - Fix a problem
 - Technical overview
 - How it fits together
 - File formats
 - Data and privacy
+- Templates
 
 No menu is repeated. Longer pages also have an **On this page** list on wide screens.
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Lists examples
-description: 11 worked examples for Brightdesk Lists, with a picture of each important step.
+description: 12 worked examples for Brightdesk Lists, with a picture of each important step.
 permalink: /examples/lists.html
 ---
 
@@ -13,6 +13,23 @@ Follow along step by step. Each picture shows what you should see.
 {: .lede }
 
 The pictures show Lists on Linux, so yours may look a little different. Click a picture to see it bigger.
+
+## Start from a template
+
+A template gives you a ready-made list to change, so you do not start from nothing.
+
+<ol>
+  <li><p>Open Lists. It opens on its <strong>Home</strong> page, with <strong>New list</strong> and a few templates.</p>
+    <a class="step-picture" href="../assets/images/examples/lists-templates-1.png"><img src="../assets/images/examples/lists-templates-1.png" alt="The Home page of Lists, with New list under Start new and a row of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>More templates</strong>. Type in <strong>Search for templates</strong>, or click a group such as <strong>Events</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/lists-templates-2.png"><img src="../assets/images/examples/lists-templates-2.png" alt="The New page of Lists, with a search box and a button for each group of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Event plan</strong>. Read <strong>What is inside</strong>. Leave <strong>With a few example items</strong> ticked to see how it works.</p>
+    <a class="step-picture" href="../assets/images/examples/lists-templates-3.png"><img src="../assets/images/examples/lists-templates-3.png" alt="A preview of the Event plan template in Lists, with what is inside and a Create button" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Create</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/lists-templates-4.png"><img src="../assets/images/examples/lists-templates-4.png" alt="A new list in Lists, made from the Event plan template" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A new list called Event plan opens, with its columns and a few example items.</p>
 
 ## Start from a ready-made list
 

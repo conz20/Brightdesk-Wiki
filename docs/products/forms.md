@@ -17,7 +17,7 @@ Use Forms to make sign-up forms, surveys and quizzes, then see the answers on yo
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Forms examples](../examples/forms.html). There are 11.
+For whole jobs from start to finish, open the [Forms examples](../examples/forms.html). There are 12.
 
 ## Getting started
 
@@ -40,6 +40,19 @@ Your form is in the **My forms** list on the left. Ready-made forms come with qu
 <figure><a class="step-picture" href="../assets/images/guides/forms-2.png"><img src="../assets/images/guides/forms-2.png" alt="A choice question in Forms with two answers" width="1200" height="780" loading="lazy"></a></figure>
 
 Your changes are kept as you go. There is no button to press.
+
+### Start from a template
+
+A template is a ready-made form you can change. Forms has 17.
+
+1. Open Forms. It opens on its **Home** page. Later, click **File**, then **New**.
+2. Under **Templates**, click a picture, or click **More templates** to see them all.
+3. Read **What is inside**. Use the arrows to look at the next one.
+4. Click **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/forms-9.png"><img src="../assets/images/guides/forms-9.png" alt="The Party invitation template in Forms, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+
+Your new form opens. Change any word or colour to make it yours. Templates come with Forms, so they work without the internet.
 
 ## Workflows
 

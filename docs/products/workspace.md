@@ -17,7 +17,7 @@ Use Workspace to keep the notes, lists and plans for a project together on pages
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Workspace examples](../examples/workspace.html). There are 11.
+For whole jobs from start to finish, open the [Workspace examples](../examples/workspace.html). There are 12.
 
 ## Getting started
 
@@ -39,6 +39,19 @@ Your page is in the **Pages** list on the left.
 <figure><a class="step-picture" href="../assets/images/guides/workspace-2.png"><img src="../assets/images/guides/workspace-2.png" alt="A page in Workspace with one sentence on it" width="1200" height="780" loading="lazy"></a></figure>
 
 You can also type **/** at the start of a line to see the same choices.
+
+### Start from a template
+
+A template is a ready-made page you can change. Workspace has 15.
+
+1. Open Workspace. It opens on its **Home** page. Later, click **File**, then **New**.
+2. Under **Templates**, click a picture, or click **More templates** to see them all.
+3. Read **What is inside**. Use the arrows to look at the next one.
+4. Click **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/workspace-10.png"><img src="../assets/images/guides/workspace-10.png" alt="The Trip plan template in Workspace, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+
+Your new page opens. Change any word or colour to make it yours. Templates come with Workspace, so they work without the internet.
 
 ## Workflows
 

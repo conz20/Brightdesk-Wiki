@@ -22,4 +22,6 @@ Notes is for ideas, reminders and anything you want to remember.
 **What you should see:** Your notes are listed on the left. Click one to open it. If it does not open, click it again.
 {: .result }
 
+**Want a head start?** Notes has ready-made templates. [See how templates work](../everyday/templates.html), or [follow the template example](../examples/notes.html#start-from-a-template).
+
 Ready for more? [Follow the Notes examples with pictures](../examples/notes.html), [open the full Notes guide](../products/notes.html), or [choose another simple guide](index.html).

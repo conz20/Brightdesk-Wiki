@@ -17,7 +17,7 @@ Use Sheets to keep lists and numbers, work out totals and make charts.
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Sheets examples](../examples/sheets.html). There are 13.
+For whole jobs from start to finish, open the [Sheets examples](../examples/sheets.html). There are 14.
 
 ## Getting started
 
@@ -39,6 +39,19 @@ Sheets saves on this computer as you go.
 <figure><a class="step-picture" href="../assets/images/guides/sheets-2.png"><img src="../assets/images/guides/sheets-2.png" alt="A total of 1430 in cell B5 in Sheets" width="1200" height="780" loading="lazy"></a></figure>
 
 The answer is **1430**. Every formula starts with an equals sign.
+
+### Start from a template
+
+A template is a ready-made workbook you can change. Sheets has 24.
+
+1. Open Sheets. It opens on its **Home** page. Later, click **File**, then **New**.
+2. Under **Templates**, click a picture, or click **More templates** to see them all.
+3. Read **What is inside**. Use the arrows to look at the next one.
+4. Click **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/sheets-10.png"><img src="../assets/images/guides/sheets-10.png" alt="The Monthly budget template in Sheets, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+
+Your new workbook opens. Change any word or colour to make it yours. Templates come with Sheets, so they work without the internet.
 
 ## Workflows
 
