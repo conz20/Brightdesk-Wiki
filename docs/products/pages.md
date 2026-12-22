@@ -49,7 +49,7 @@ A template is a ready-made document you can change. Pages has 34.
 3. Read **What is inside**. Use the arrows to look at the next one.
 4. Click **Create**.
 
-<figure><a class="step-picture" href="../assets/images/guides/pages-templates.png"><img src="../assets/images/guides/pages-templates.png" alt="The Cover letter template in Pages, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+<figure><a class="step-picture" href="../assets/images/guides/pages-11.png"><img src="../assets/images/guides/pages-11.png" alt="The Cover letter template in Pages, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
 
 Your new document opens. Change any word or colour to make it yours. Templates come with Pages, so they work without the internet.
 

@@ -50,7 +50,7 @@ A template is a ready-made list you can change. To Do has 15.
 3. Read **What is inside**. Use the arrows to look at the next one.
 4. Click **Create**.
 
-<figure><a class="step-picture" href="../assets/images/guides/to-do-templates.png"><img src="../assets/images/guides/to-do-templates.png" alt="The Groceries template in To Do, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+<figure><a class="step-picture" href="../assets/images/guides/to-do-10.png"><img src="../assets/images/guides/to-do-10.png" alt="The Groceries template in To Do, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
 
 Your new list opens. Change any word or colour to make it yours. Templates come with To Do, so they work without the internet.
 

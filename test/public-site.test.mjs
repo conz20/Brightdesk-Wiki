@@ -8,6 +8,7 @@ import { checkPublicSite, EXAMPLE_PICTURE_FILES, GUIDE_PICTURE_FILES } from '../
 const PRODUCTS = ['pages','sheets','decks','notes','database','forms','lists','planner','to-do','workspace'];
 const TECHNICAL_PAGES = [
   'technical/index.html','technical/system-overview.html','technical/file-formats.html','technical/data-and-privacy.html',
+  'technical/templates.html',
   ...PRODUCTS.map(product => 'technical/products/' + product + '.html')
 ];
 const EXAMPLE_PAGES = ['examples/index.html', ...PRODUCTS.map(product => 'examples/' + product + '.html')];
@@ -62,7 +63,7 @@ function siteFixture(t) {
   fs.writeFileSync(path.join(rootDir, 'everyday/index.html'), html);
   fs.writeFileSync(path.join(rootDir, 'customer-start-here.html'), html);
   fs.writeFileSync(path.join(rootDir, '404.html'), html);
-  for (const page of ['everyday/install-update.html','everyday/languages-and-spelling.html','everyday/troubleshooting.html','products/decks-slide-shows.html']) fs.writeFileSync(path.join(rootDir, page), html);
+  for (const page of ['everyday/install-update.html','everyday/languages-and-spelling.html','everyday/templates.html','everyday/troubleshooting.html','products/decks-slide-shows.html']) fs.writeFileSync(path.join(rootDir, page), html);
   for (const page of [...SIMPLE_PAGES, ...EXAMPLE_PAGES]) fs.writeFileSync(path.join(rootDir, page), html);
   fs.mkdirSync(path.join(rootDir, 'assets/images/guides'), { recursive: true });
   for (const picture of [...EXAMPLE_PICTURE_FILES, ...GUIDE_PICTURE_FILES]) fs.writeFileSync(path.join(rootDir, picture), pngOfSize(1200, 780));
@@ -115,11 +116,26 @@ test('an example page can only show its own recorded pictures', t => {
   }
 });
 
+test('the template page can only show the four Pages template pictures', t => {
+  const siteRoot = siteFixture(t);
+  const file = path.join(siteRoot, 'everyday/templates.html');
+  const html = fs.readFileSync(file, 'utf8');
+  const show = picture => fs.writeFileSync(file, html.replace('</body>', '<img src="../assets/images/examples/' + picture + '.png" alt="A step in Pages"></body>'));
+  for (const picture of ['pages-templates-1', 'pages-templates-4']) {
+    show(picture);
+    assert.doesNotThrow(() => checkPublicSite({ siteRoot }), picture);
+  }
+  for (const picture of ['pages-1-1', 'sheets-templates-1', 'pages-templates-5']) {
+    show(picture);
+    assert.throws(() => checkPublicSite({ siteRoot }), /outside the approved local Brightdesk/i, picture);
+  }
+});
+
 test('a complete static customer site passes the public-output gate', t => {
   const siteRoot = siteFixture(t);
   const result = checkPublicSite({ siteRoot });
-  assert.equal(result.files, 374);
-  assert.equal(result.htmlPages, 54);
+  assert.equal(result.files, 426);
+  assert.equal(result.htmlPages, 56);
 });
 
 test('all ten product guides use their matching local icon and workflow diagram with descriptive alternative text', t => {

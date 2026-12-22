@@ -50,7 +50,7 @@ A template is a ready-made form you can change. Forms has 17.
 3. Read **What is inside**. Use the arrows to look at the next one.
 4. Click **Create**.
 
-<figure><a class="step-picture" href="../assets/images/guides/forms-templates.png"><img src="../assets/images/guides/forms-templates.png" alt="The Party invitation template in Forms, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+<figure><a class="step-picture" href="../assets/images/guides/forms-9.png"><img src="../assets/images/guides/forms-9.png" alt="The Party invitation template in Forms, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
 
 Your new form opens. Change any word or colour to make it yours. Templates come with Forms, so they work without the internet.
 

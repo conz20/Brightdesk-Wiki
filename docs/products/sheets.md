@@ -49,7 +49,7 @@ A template is a ready-made workbook you can change. Sheets has 24.
 3. Read **What is inside**. Use the arrows to look at the next one.
 4. Click **Create**.
 
-<figure><a class="step-picture" href="../assets/images/guides/sheets-templates.png"><img src="../assets/images/guides/sheets-templates.png" alt="The Monthly budget template in Sheets, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+<figure><a class="step-picture" href="../assets/images/guides/sheets-10.png"><img src="../assets/images/guides/sheets-10.png" alt="The Monthly budget template in Sheets, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
 
 Your new workbook opens. Change any word or colour to make it yours. Templates come with Sheets, so they work without the internet.
 

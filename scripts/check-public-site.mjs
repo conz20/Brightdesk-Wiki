@@ -9,6 +9,7 @@ const PRODUCTS = ['pages','sheets','decks','notes','database','forms','lists','p
 const SHARED_HELP_PAGES = [
   'everyday/install-update.html',
   'everyday/languages-and-spelling.html',
+  'everyday/templates.html',
   'everyday/troubleshooting.html',
   'products/decks-slide-shows.html'
 ];
@@ -19,6 +20,7 @@ const TECHNICAL_PAGES = [
   'technical/system-overview.html',
   'technical/file-formats.html',
   'technical/data-and-privacy.html',
+  'technical/templates.html',
   ...PRODUCTS.map(product => 'technical/products/' + product + '.html')
 ];
 const PRODUCT_LABELS = new Map([
@@ -31,21 +33,21 @@ const PRODUCT_WORKFLOW_FILES = PRODUCTS.map(product => 'assets/images/workflows/
 const PRODUCT_WINDOW_FILES = PRODUCTS.flatMap(product => ['', '-dark'].map(mode => 'assets/images/windows/' + product + mode + '.png'));
 // Pictures of each worked example: example number, then picture number.
 const EXAMPLE_PICTURES = {
-  'pages': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '5-2', '6-1', '6-2', '7-1', '7-2', '8-1', '9-1', '10-1', '10-2', '11-1', '11-2', '12-1', '12-2'],
-  'decks': ['1-1', '1-2', '2-1', '3-1', '3-2', '4-1', '5-1', '5-2', '6-1', '7-1', '8-1', '8-2', '9-1', '10-1', '10-2', '11-1', '12-1'],
-  'notes': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '6-2', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1', '11-2'],
-  'sheets': ['1-1', '2-1', '3-1', '3-2', '4-1', '4-2', '5-1', '6-1', '7-1', '8-1', '9-1', '9-2', '10-1', '11-1', '11-2', '12-1', '13-1'],
-  'database': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '7-2', '7-3', '8-1', '9-1', '9-2', '10-1', '10-2', '11-1', '11-2'],
-  'forms': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '9-2', '10-1', '10-2', '11-1', '11-2'],
-  'lists': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1'],
-  'planner': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1', '12-1', '12-2'],
-  'to-do': ['1-1', '2-1', '3-1', '4-1', '4-2', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1', '12-1'],
-  'workspace': ['1-1', '1-2', '2-1', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '11-1']
+  'pages': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '5-2', '6-1', '6-2', '7-1', '7-2', '8-1', '9-1', '10-1', '10-2', '11-1', '11-2', '12-1', '12-2', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'decks': ['1-1', '1-2', '2-1', '3-1', '3-2', '4-1', '5-1', '5-2', '6-1', '7-1', '8-1', '8-2', '9-1', '10-1', '10-2', '11-1', '12-1', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'notes': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '6-2', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1', '11-2', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'sheets': ['1-1', '2-1', '3-1', '3-2', '4-1', '4-2', '5-1', '6-1', '7-1', '8-1', '9-1', '9-2', '10-1', '11-1', '11-2', '12-1', '13-1', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'database': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '7-2', '7-3', '8-1', '9-1', '9-2', '10-1', '10-2', '11-1', '11-2', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'forms': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '9-2', '10-1', '10-2', '11-1', '11-2', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'lists': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'planner': ['1-1', '2-1', '2-2', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1', '12-1', '12-2', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'to-do': ['1-1', '2-1', '3-1', '4-1', '4-2', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '10-2', '11-1', '12-1', 'templates-1', 'templates-2', 'templates-3', 'templates-4'],
+  'workspace': ['1-1', '1-2', '2-1', '3-1', '4-1', '5-1', '6-1', '7-1', '8-1', '9-1', '10-1', '11-1', 'templates-1', 'templates-2', 'templates-3', 'templates-4']
 };
 const HOME_EXAMPLES = ['pages-1-1', 'sheets-1-1', 'decks-1-1', 'forms-1-1', 'planner-4-1', 'to-do-1-1'].map(name => 'assets/images/examples/' + name + '.png');
 export const EXAMPLE_PICTURE_FILES = Object.entries(EXAMPLE_PICTURES).flatMap(([product, pictures]) => pictures.map(picture => 'assets/images/examples/' + product + '-' + picture + '.png'));
 // Pictures of each task in a full guide, the Suite pages and the slide-show page, then one for each simple guide and technical reference.
-const GUIDE_PICTURES = { pages: 10, decks: 10, notes: 10, sheets: 9, database: 10, forms: 8, lists: 9, planner: 8, 'to-do': 9, workspace: 9, suite: 8, 'slide-show': 1 };
+const GUIDE_PICTURES = { pages: 11, decks: 11, notes: 11, sheets: 10, database: 11, forms: 9, lists: 10, planner: 9, 'to-do': 10, workspace: 10, suite: 8, 'slide-show': 1 };
 export const GUIDE_PICTURE_FILES = [
   ...Object.entries(GUIDE_PICTURES).flatMap(([name, count]) => Array.from({ length: count }, (_, index) => name + '-' + (index + 1))),
   ...PRODUCTS.map(product => 'simple-' + product),
@@ -394,7 +396,10 @@ export function checkPublicSite({ siteRoot = DEFAULT_SITE_ROOT } = {}) {
       const isExamplePicture = /^examples\/[a-z-]+\.html$/.test(file) &&
         source.startsWith('../assets/images/examples/' + file.slice('examples/'.length, -'.html'.length) + '-') &&
         EXAMPLE_PICTURE_FILES.includes(source.slice(3));
-      return !isProductIcon && !isApprovedBrandMark && !isSideIcon(imageTag) && !isHomeWindow && !isHomeExample && !isExamplePicture && !isGuidePicture(imageTag);
+      // The shared template page shows the four Pages template pictures, and no others.
+      const isTemplatePagePicture = file === 'everyday/templates.html' &&
+        /^\.\.\/assets\/images\/examples\/pages-templates-[1-4]\.png$/.test(source);
+      return !isProductIcon && !isApprovedBrandMark && !isTemplatePagePicture && !isSideIcon(imageTag) && !isHomeWindow && !isHomeExample && !isExamplePicture && !isGuidePicture(imageTag);
     })) {
       fail(file + ' contains an image outside the approved local Brightdesk brand and product-icon library');
     }

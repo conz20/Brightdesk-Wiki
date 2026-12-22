@@ -689,7 +689,7 @@ All ten products now share one Print page, so each full guide gained a **Print a
 
 Every product now opens on a **Home** page with a gallery of templates. This adds help for it in four places: a **Start from a template** task in each full guide, a picture example at the top of each examples page, a pointer in each simple guide, and two new pages, `everyday/templates.md` and `technical/templates.md`. The Pages simple guide no longer says Pages opens on a blank page.
 
-The steps were carried out by a script that opens each product with a fresh, empty profile, clicks **More templates**, opens one template's preview and clicks **Create**. Each picture is an unedited capture of the product window at 1200 by 780. In the ten `guides/*-templates.png` pictures an orange ring was drawn around **Create** while the picture was taken, the same way as the other guide pictures. Template names, groups, counts and labels were read from each product's source at the commits below.
+The steps were carried out by a script that opens each product with a fresh, empty profile, clicks **More templates**, opens one template's preview and clicks **Create**. Each picture is an unedited capture of the product window at 1200 by 780. In the ten new full-guide pictures (`guides/pages-11.png` and the like) an orange ring was drawn around **Create** while the picture was taken, the same way as the other guide pictures. Template names, groups, counts and labels were read from each product's source at the commits below.
 
 The products ran from source, version 0.1.0, on Linux. Windows, macOS and installed copies were not tested. These are **not** verified screenshots of an installed product. All ten full guides stay at **Needs review**.
 
@@ -708,53 +708,53 @@ The products ran from source, version 0.1.0, on Linux. Windows, macOS and instal
 
 | Picture | SHA-256 |
 | --- | --- |
-| `examples/pages-templates-1.png` | `776659946dbca4d8310bf106750763d6728dbbbb668578a8be179cf5159e527c` |
-| `examples/pages-templates-2.png` | `63a9b909117a956194ab31f9027b44a9dd63b701628b6d0c423b538aeefca929` |
-| `examples/pages-templates-3.png` | `8684b70b652a33f71134d8b351377a2fdf30bd8016539e9f205633125da6f86f` |
-| `examples/pages-templates-4.png` | `d04dff1dc09b0f0d08bb9f8f74ecf3b1b1a0bf0805516c5ffa53115096e46bba` |
-| `guides/pages-templates.png` | `a92c4e980ec973c955898975b9e844e2ef8be121574c619a9c815e6c5a964c1b` |
-| `examples/sheets-templates-1.png` | `a8f654ee4cb9ea9d5fb3b6aabc9ddad79034c998ddcee87facdfc748df43f0ad` |
-| `examples/sheets-templates-2.png` | `e106a942da7b391a81ac1aee970daa7ca25b1df8f7ecaf46bd151a246802eaad` |
-| `examples/sheets-templates-3.png` | `a53fad860e9efaf6af3543916f4d5b0036a837b59c914207cf58122328803da6` |
-| `examples/sheets-templates-4.png` | `87633aa8c3afbbd359da2d216bb0aeea412ce5e5c09a2ab977810b8eae13c9e4` |
-| `guides/sheets-templates.png` | `f654df61ee3edd4a150c29ab68b38f58bb4f3d5bafe765142612d1b25c96efba` |
-| `examples/decks-templates-1.png` | `ad82c77c376024c5a246c7f7ea500551d004b8f540e4cd52e31ea997d6f350d9` |
-| `examples/decks-templates-2.png` | `24c8064b389a6965a47963871bd89e04322e245a2edc8e2fc849e03cfcc43e79` |
-| `examples/decks-templates-3.png` | `dcbd31cb1450d1b2b98a3dd0b134db297feb24d58c29062780d64c1fd2d8aa51` |
-| `examples/decks-templates-4.png` | `39059c4a4cb0a3c21a7ccbb09b59aabdc805196fa8f546e280f99a4d16f353e7` |
-| `guides/decks-templates.png` | `50ffe60e3e76978c12a6c6ada3aaa7b97acdaaed5de79d2d980724b058e0bdd2` |
-| `examples/notes-templates-1.png` | `88162e5b751abadbbd860d5842456eeb957b4b370eb4ac04a5e363fc3ba7d43b` |
-| `examples/notes-templates-2.png` | `737ebf52463bf8a839e23e9e17f00ddac96dd846eeae9b147a364cb4df46749b` |
-| `examples/notes-templates-3.png` | `46cd85d338c17d916fa49e9bbac09958537eb43392cd16cfcc075edbab835da8` |
-| `examples/notes-templates-4.png` | `5d7ab9c44a77c86a47d209e072ffb4fcee9017fd4450d771268ad3215791c0de` |
-| `guides/notes-templates.png` | `ee3d67cf964c73876a60b941eda3ca49430a479b8eb2ec82f90b1a54c1c96b88` |
-| `examples/database-templates-1.png` | `d3cd6b8e5d95b1aa17588aa4e6cec3653d3344834b579437093742662705abf2` |
-| `examples/database-templates-2.png` | `01b068b095ade022f0a1e67301e08107605f9aef93f8c8d8386d2ca1971b6895` |
-| `examples/database-templates-3.png` | `bfaf4fbac3715e25a71d237f50978b4f9e3da5ca208debb6ae98719ca1d6c566` |
-| `examples/database-templates-4.png` | `8a8f3d6d0679a30aece0ace6e568fcb8291b11d841c0047dbfc1669495414f80` |
-| `guides/database-templates.png` | `1c44c64c08ebac7261b0ca1c32ff55ecfb04a313f482f5549e485b7a79830e38` |
-| `examples/forms-templates-1.png` | `7ca15763cfc0cfed738b338026e59f98ca8bc80c3b82d669537d9fda63efb209` |
-| `examples/forms-templates-2.png` | `44c8cded9b4db979c2e566078cb8fe0444cb5471d1046a4a2652f3a0243fe9a5` |
-| `examples/forms-templates-3.png` | `31cc39b952bdd208d27f86fc8446cf2b251df31729fca701059cb317ce0eae24` |
-| `examples/forms-templates-4.png` | `f311d728e1fad1539b5fc72c6b135e597f4a054f9bbf91db6573b52b2abc4835` |
-| `guides/forms-templates.png` | `4e061353a2c8193fcaa1381047bbd7f7fb08113d424aa3981e1628b66ccc5678` |
-| `examples/lists-templates-1.png` | `35c2f88ce0cd8c09a17a6a221e96291d6379a65d17acb7b65093f91a7c1c4680` |
-| `examples/lists-templates-2.png` | `abe4719cdb5b356554ee73bcc0a1f65d4ff0cc49ace7e15107808404a0edfa32` |
-| `examples/lists-templates-3.png` | `9b6aa363d7c90d9471374b2f8c61ee98a0f15ec30ee2362e8a0b368a221e276e` |
-| `examples/lists-templates-4.png` | `5de58a1825f2d4c20a5337ebf11882cbcb03bac7eb8a38fdf94c27927a4ac8fc` |
-| `guides/lists-templates.png` | `fac089a8a5ba1ee2b58de0ef05f2a6c5fd5b5cc2f81ec13d14dcfb3fb6dbea93` |
-| `examples/planner-templates-1.png` | `d291db3848916f631d279a8b378281ffdf75820d5a053acc5eba187fc3d8f82c` |
-| `examples/planner-templates-2.png` | `c7878bdfa1647281d893a8c60463edf93585da42a1ecf1cd77bc40e957439cb6` |
-| `examples/planner-templates-3.png` | `30d917188433ce4d137f4cd9afecfd62234a9017494c97bc49d776e01f613467` |
-| `examples/planner-templates-4.png` | `ff0bcecf58888c008d62212a3668409035170aac3ed5c1a91db4bb5b2704417d` |
-| `guides/planner-templates.png` | `d1d5d22bc9591002dd45724ec5aa01fadf230e33602355ab8f4a5d3c7d9738f5` |
-| `examples/to-do-templates-1.png` | `d4cd0cb56c46f0f258b1fa2704a6639eb353e4d9674968d04472ee5887eb16f1` |
-| `examples/to-do-templates-2.png` | `ac103ac3ffe268c52f46b59dd4930f3f21021a9f000da55c9f6b6a53e0087a8b` |
-| `examples/to-do-templates-3.png` | `62017ee684644a29ac003d9690010cbce32ebf7a7643727eb074b0c16f9ddecf` |
-| `examples/to-do-templates-4.png` | `2a9136c263aa6d9df453e43710545d353692b50e0eecce27443f7d4fd6e3adf9` |
-| `guides/to-do-templates.png` | `88ca7a4a79b70a3fc7bdc555b973a9078ce8490bdff5560c6b87dc365fd9cf0c` |
-| `examples/workspace-templates-1.png` | `fe88c88320ff755692e58387aef15f182c8119eb110f1bc8cb60a50df8e8d04e` |
-| `examples/workspace-templates-2.png` | `10fcf358059a1d2708d9705d9568384b96aabdd52ca9b4a9c70e55845137a675` |
-| `examples/workspace-templates-3.png` | `473eb1f4ec60cdc642bca0fae931a159c5c12ded8e1e9f5c56271894efbbc8b3` |
-| `examples/workspace-templates-4.png` | `11179a1527c7d8fba82bf8c3d7582f180569e293f36998d9d0d6bcdec6cb6315` |
-| `guides/workspace-templates.png` | `5ce8b2ddf46a8255440482304513e7d186a8336a03cb26fe4628b752d5bda5e2` |
+| `examples/pages-templates-1.png` | `b2cbb6a510bd3b426336adee562a481a0259a0b96b16c467636839e359012422` |
+| `examples/pages-templates-2.png` | `ee5c5ec331cd1197d9b6553dcfa68df5f6273e128f729acc4321912239442489` |
+| `examples/pages-templates-3.png` | `52cc4e437f747f54438a4a722ca1781ae215a0575830ab7d1900e55fef08c7c4` |
+| `examples/pages-templates-4.png` | `c2f5092b0fab6c1450b04c14fa2d742b423582abd651b8f92aa4b7d7bba0c900` |
+| `guides/pages-11.png` | `0e7dd9e87b4b17bbee1bac44777e528119417db2608a0c91cc3e1411311a7bf7` |
+| `examples/sheets-templates-1.png` | `aed9a2d5cfb1fa935d42d8091719c28789d553ea813b7e53dcbd5210e1f78c4f` |
+| `examples/sheets-templates-2.png` | `f63e30bfb08c0ee69492b163d2f10782ddd20bf0b4f881dc8d290fdb468f02e5` |
+| `examples/sheets-templates-3.png` | `e717dee21bb448c81cc9dd0bbd86f8666e46250227dcfad2ffdcb9c85156e536` |
+| `examples/sheets-templates-4.png` | `7ff5f945b885072b188d0bceff7f100b042a12ae01da2425ae420f218eeede1a` |
+| `guides/sheets-10.png` | `eec9fc27b130af9ce6d7817bba4501e6e2986203818cdcaf71a398243eb6104b` |
+| `examples/decks-templates-1.png` | `233c23a359e01b0c0042f66def6f3f19f0fa7041e388e381558a5c4909a81312` |
+| `examples/decks-templates-2.png` | `3a06aea72f94e1fddb449014967e5c9ac7875ffbdd49113319e171e91e8f0dbf` |
+| `examples/decks-templates-3.png` | `fbfbfdc9b5440775b8af1b3db88d90ce1d1d118cff19217d5d96c5a183c0cc72` |
+| `examples/decks-templates-4.png` | `2f30d7850e4a42c068174e1fc4bd91efb2b90f37a5fefd015eece98a264979b1` |
+| `guides/decks-11.png` | `d68fa14e92f6244f1d9202a2e059911740d1371d502ea92381bf255f386fc0a8` |
+| `examples/notes-templates-1.png` | `1ed5f9ec29e8b4a363fe5ad6a58d271f906bb1554341beaf34bd95191423e7b3` |
+| `examples/notes-templates-2.png` | `087b17b7c857d51a1179f0f22a259e2317cb2286010f3c2004f4a2a8adc28bb4` |
+| `examples/notes-templates-3.png` | `7d5a2ede595fd2013e692870f02ab20b0af292ded8ac59a57eda145f3f7c0075` |
+| `examples/notes-templates-4.png` | `5e8384526c81733e954a50a52819e7d517b98cac41225793535fb6b099162dc8` |
+| `guides/notes-11.png` | `5e80deeaebbb8060f969b7013bbf38d8addb0d08382d8d5be6b53e029f19c54f` |
+| `examples/database-templates-1.png` | `ec7a7a76f6750d714e057d10e48ebfa4ce4c3b0519be2408d2a6475f3c4c822e` |
+| `examples/database-templates-2.png` | `6053926cb0ab078d55410dc193c0fca47ab500afc574320d50709ad8f4086f2b` |
+| `examples/database-templates-3.png` | `1b2bcea115da1f267bff2e4f4f1d204c3110283f942a31a1a0dcedbaecdedbf5` |
+| `examples/database-templates-4.png` | `a2f79d7478203530c1254306aa31ce8031edbeb0096e6a529bee5b4a903224da` |
+| `guides/database-11.png` | `dc27bec59d75449494641f04aae8c3a012e0776ce7faf90602f4450c808cabad` |
+| `examples/forms-templates-1.png` | `3f0317912220016f46cfe6e5f9833f24393d5b8249d458a682cfb1dd6c6d7bf6` |
+| `examples/forms-templates-2.png` | `ddafc87fc9e517f8aa7e0442207e938ea7e1af6d0763189be149d871f7456039` |
+| `examples/forms-templates-3.png` | `aaf0c0e9ecd2a4c546de3b0cf67d242806ecb28d7dc7fc68e45967a130d80026` |
+| `examples/forms-templates-4.png` | `27e7671340f785c2741abcbfdea6789c5528bf865711b8f45a7cf53d9c91ec44` |
+| `guides/forms-9.png` | `2605de73034374113b9ec9d96bb5beb90d58a75d98d868d8b682eb6d60f34310` |
+| `examples/lists-templates-1.png` | `7ea8d8e9f29c99e43d4727a3edf298955cf628f6b38e3047d389c9332d30a94b` |
+| `examples/lists-templates-2.png` | `39c33091d8d8dafd614a8547d1225aac1cb8f7ab334ced1a55b4945a4357d85b` |
+| `examples/lists-templates-3.png` | `5b95a635c5db518a54eb51e6754c2d073f6394075a6f1f0c04a21703d147679e` |
+| `examples/lists-templates-4.png` | `3ff37719074c4d641c73701f1cf7b580f0a505bb163d061dfdaea8ccf1acaab8` |
+| `guides/lists-10.png` | `832a744204eeb041b18fe5f57f25a1ee0a5c260b1971e9447b74cb22ca40ac91` |
+| `examples/planner-templates-1.png` | `06a345a33279dee9fb4e6ee931ac0e1988b43de616a8171a28a90a7d58bf9864` |
+| `examples/planner-templates-2.png` | `205988b8423e305d84eef06f96d9552a0106d394b50146009ec32350e6a3a398` |
+| `examples/planner-templates-3.png` | `080b15a7989352a2f6940371d27739e4ef8872df12d826f562e3d00ed878775b` |
+| `examples/planner-templates-4.png` | `62a7ef8cc105fee2f5fc6e7a7e871249f534c7d89c208c3e1a5d941cf3a6d34b` |
+| `guides/planner-9.png` | `0968c17640e15fa62183f6ebb91d31e02b7b285ba1ef2c1bdd0a4ed113bcda53` |
+| `examples/to-do-templates-1.png` | `fc2e12f63d8df118a8e471b60c64c45c38a7eadadd4bfa416fc4df6e6b6ff1ab` |
+| `examples/to-do-templates-2.png` | `c88a1b82d8eac3091ac59e8a7dae7f1723e93e2351f8c55fd5274c321320c1ef` |
+| `examples/to-do-templates-3.png` | `a5524fe02ff0319ca8407d22c4c7af928302213f9b553ae1b810ac96a685ec62` |
+| `examples/to-do-templates-4.png` | `f7fecd28307d3fc1bc74cf7ef1f944f80c9d52a37102e9071c19c32718d7bc58` |
+| `guides/to-do-10.png` | `42de1100258c8ec0bca6576a5edd1e537d6b90a38a61408458de399e7d11868d` |
+| `examples/workspace-templates-1.png` | `8824a0c5c499db089248bc437cd184322482ec41a725b616c5257314c324c148` |
+| `examples/workspace-templates-2.png` | `73941c5346f3d176a46d6f96be92ddc648299a6d7f91e515dde6c455055397ea` |
+| `examples/workspace-templates-3.png` | `687e6eea499893c4e2ae18eba49c4228fcdfb1421d3fcb24ffb83d91006ba19e` |
+| `examples/workspace-templates-4.png` | `7758bf871e3c39ebc14d1328ea7a54940f9787c459e34c6cffce9ca72e319ef8` |
+| `guides/workspace-10.png` | `83251d5acd1248994a5ddcc55454b6bb10b72300f8a1177774ab8a5850f61e14` |

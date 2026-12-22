@@ -49,7 +49,7 @@ A template is a ready-made page you can change. Workspace has 15.
 3. Read **What is inside**. Use the arrows to look at the next one.
 4. Click **Create**.
 
-<figure><a class="step-picture" href="../assets/images/guides/workspace-templates.png"><img src="../assets/images/guides/workspace-templates.png" alt="The Trip plan template in Workspace, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+<figure><a class="step-picture" href="../assets/images/guides/workspace-10.png"><img src="../assets/images/guides/workspace-10.png" alt="The Trip plan template in Workspace, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
 
 Your new page opens. Change any word or colour to make it yours. Templates come with Workspace, so they work without the internet.
 
