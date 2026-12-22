@@ -122,7 +122,7 @@ Planner keeps everything on this computer. It does not share plans online or sen
 4. Set **Copies**, and change the settings if you need to, such as which pages, the paper size or the margins.
 5. Choose **Print**.
 
-<figure><a class="step-picture" href="../assets/images/guides/planner-print.png"><img src="../assets/images/guides/planner-print.png" alt="The Print page in Planner, showing a project plan ready to print" width="1200" height="780" loading="lazy"></a></figure>
+<figure><a class="step-picture" href="../assets/images/guides/planner-8.png"><img src="../assets/images/guides/planner-8.png" alt="The Print page in Planner, showing a project plan ready to print" width="1200" height="780" loading="lazy"></a></figure>
 
 To use your computer's own print window instead, choose **Use the print window of this computer**. This was checked with a test printer on Linux in December 2026, not yet with a real printer.
 

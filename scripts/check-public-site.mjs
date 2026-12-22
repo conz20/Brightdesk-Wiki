@@ -45,7 +45,7 @@ const EXAMPLE_PICTURES = {
 const HOME_EXAMPLES = ['pages-1-1', 'sheets-1-1', 'decks-1-1', 'forms-1-1', 'planner-4-1', 'to-do-1-1'].map(name => 'assets/images/examples/' + name + '.png');
 export const EXAMPLE_PICTURE_FILES = Object.entries(EXAMPLE_PICTURES).flatMap(([product, pictures]) => pictures.map(picture => 'assets/images/examples/' + product + '-' + picture + '.png'));
 // Pictures of each task in a full guide, the Suite pages and the slide-show page, then one for each simple guide and technical reference.
-const GUIDE_PICTURES = { pages: 9, decks: 9, notes: 9, sheets: 8, database: 9, forms: 7, lists: 8, planner: 7, 'to-do': 8, workspace: 8, suite: 8, 'slide-show': 1 };
+const GUIDE_PICTURES = { pages: 10, decks: 10, notes: 10, sheets: 9, database: 10, forms: 8, lists: 9, planner: 8, 'to-do': 9, workspace: 9, suite: 8, 'slide-show': 1 };
 export const GUIDE_PICTURE_FILES = [
   ...Object.entries(GUIDE_PICTURES).flatMap(([name, count]) => Array.from({ length: count }, (_, index) => name + '-' + (index + 1))),
   ...PRODUCTS.map(product => 'simple-' + product),
