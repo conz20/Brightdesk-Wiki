@@ -1,7 +1,7 @@
 ---
 layout: default
 title: To Do examples
-description: 12 worked examples for Brightdesk To Do, with a picture of each important step.
+description: 13 worked examples for Brightdesk To Do, with a picture of each important step.
 permalink: /examples/to-do.html
 ---
 
@@ -13,6 +13,23 @@ Follow along step by step. Each picture shows what you should see.
 {: .lede }
 
 The pictures show To Do on Linux, so yours may look a little different. Click a picture to see it bigger.
+
+## Start from a template
+
+A template gives you a ready-made list to change, so you do not start from nothing.
+
+<ol>
+  <li><p>Open To Do. It opens on its <strong>Home</strong> page, with <strong>New list</strong> and a few templates.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-templates-1.png"><img src="../assets/images/examples/to-do-templates-1.png" alt="The Home page of To Do, with New list under Start new and a row of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>More templates</strong>. Type in <strong>Search for templates</strong>, or click a group such as <strong>Home</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-templates-2.png"><img src="../assets/images/examples/to-do-templates-2.png" alt="The New page of To Do, with a search box and a button for each group of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Groceries</strong>. Read <strong>What is inside</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-templates-3.png"><img src="../assets/images/examples/to-do-templates-3.png" alt="A preview of the Groceries template in To Do, with what is inside and a Create button" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Create</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/to-do-templates-4.png"><img src="../assets/images/examples/to-do-templates-4.png" alt="A new list in To Do, made from the Groceries template" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> A new list called Groceries opens, with its tasks ready to tick off.</p>
 
 ## Plan your day
 

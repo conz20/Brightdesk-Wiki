@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Decks examples
-description: 12 worked examples for Brightdesk Decks, with a picture of each important step.
+description: 13 worked examples for Brightdesk Decks, with a picture of each important step.
 permalink: /examples/decks.html
 ---
 
@@ -13,6 +13,23 @@ Follow along step by step. Each picture shows what you should see.
 {: .lede }
 
 The pictures show Decks on Linux, so yours may look a little different. Click a picture to see it bigger.
+
+## Start from a template
+
+A template gives you a ready-made presentation to change, so you do not start from nothing.
+
+<ol>
+  <li><p>Open Decks. It opens on its <strong>Home</strong> page, with <strong>Blank presentation</strong> and a few templates.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-templates-1.png"><img src="../assets/images/examples/decks-templates-1.png" alt="The Home page of Decks, with Blank presentation under Start new and a row of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>More templates</strong>. Type in <strong>Search for templates</strong>, or click a group such as <strong>Business</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-templates-2.png"><img src="../assets/images/examples/decks-templates-2.png" alt="The New page of Decks, with a search box and a button for each group of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Business pitch</strong>. Read <strong>What is inside</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-templates-3.png"><img src="../assets/images/examples/decks-templates-3.png" alt="A preview of the Business pitch template in Decks, with what is inside and a Create button" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Create</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/decks-templates-4.png"><img src="../assets/images/examples/decks-templates-4.png" alt="A new presentation in Decks, made from the Business pitch template" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The business pitch opens as a new presentation, with all its slides on the left.</p>
 
 ## Make a three-slide talk
 

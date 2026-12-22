@@ -29,7 +29,7 @@ test('the README lists the same shared topics as the side list', () => {
   const side = read('docs/_includes/side.html');
   const shared = side.slice(side.indexOf('<h2>For every product</h2>'));
   const topics = [...shared.matchAll(/>([^<>{}%]+)<\/a>/g)].map(match => match[1].trim());
-  assert.equal(topics.length, 10);
+  assert.equal(topics.length, 12);
   for (const topic of topics) assert.ok(readme.includes('\n- ' + topic + '\n'), 'README must list ' + topic);
 });
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Sheets examples
-description: 13 worked examples for Brightdesk Sheets, with a picture of each important step.
+description: 14 worked examples for Brightdesk Sheets, with a picture of each important step.
 permalink: /examples/sheets.html
 ---
 
@@ -13,6 +13,23 @@ Follow along step by step. Each picture shows what you should see.
 {: .lede }
 
 The pictures show Sheets on Linux, so yours may look a little different. Click a picture to see it bigger.
+
+## Start from a template
+
+A template gives you a ready-made workbook to change, so you do not start from nothing.
+
+<ol>
+  <li><p>Open Sheets. It opens on its <strong>Home</strong> page, with <strong>Blank workbook</strong> and a few templates.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-templates-1.png"><img src="../assets/images/examples/sheets-templates-1.png" alt="The Home page of Sheets, with Blank workbook under Start new and a row of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>More templates</strong>. Type in <strong>Search for templates</strong>, or click a group such as <strong>Money</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-templates-2.png"><img src="../assets/images/examples/sheets-templates-2.png" alt="The New page of Sheets, with a search box and a button for each group of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Monthly budget</strong>. Read <strong>What is inside</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-templates-3.png"><img src="../assets/images/examples/sheets-templates-3.png" alt="A preview of the Monthly budget template in Sheets, with what is inside and a Create button" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Create</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/sheets-templates-4.png"><img src="../assets/images/examples/sheets-templates-4.png" alt="A new workbook in Sheets, made from the Monthly budget template" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The monthly budget opens as a new workbook. Its totals and chart work straight away.</p>
 
 ## Keep a budget with totals
 

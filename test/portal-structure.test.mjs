@@ -65,8 +65,8 @@ test('the side list is the only menu, and lists each help topic once', () => {
   const listed = shared.filter((page, at) => shared.indexOf(page) === at);
   assert.deepEqual(listed, [
     '/simple/index.html', '/examples/index.html', '/customer-start-here.html', '/everyday/install-update.html',
-    '/everyday/languages-and-spelling.html', '/everyday/troubleshooting.html', '/technical/index.html',
-    '/technical/system-overview.html', '/technical/file-formats.html', '/technical/data-and-privacy.html'
+    '/everyday/languages-and-spelling.html', '/everyday/templates.html', '/everyday/troubleshooting.html', '/technical/index.html',
+    '/technical/system-overview.html', '/technical/file-formats.html', '/technical/data-and-privacy.html', '/technical/templates.html'
   ]);
   assert.equal(shared.length, listed.length);
 });

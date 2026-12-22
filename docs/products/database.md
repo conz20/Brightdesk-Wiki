@@ -17,7 +17,7 @@ Use Database to keep a lot of facts in order, find them quickly, and print them 
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Database examples](../examples/database.html). There are 11.
+For whole jobs from start to finish, open the [Database examples](../examples/database.html). There are 12.
 
 ## Getting started
 
@@ -54,6 +54,21 @@ A record is one row, such as one plant or one person.
 <figure><a class="step-picture" href="../assets/images/guides/database-3.png"><img src="../assets/images/guides/database-3.png" alt="Two records in a table in Database" width="1200" height="780" loading="lazy"></a></figure>
 
 Your changes are saved as you type.
+
+### Start from a template
+
+A template is a ready-made database you can change. Database has 18.
+
+1. Open Database. It opens on its **Home** page. Later, click **File**, then **New**.
+2. Under **Templates**, click a picture, or click **More templates** to see them all.
+3. Read **What is inside**. Use the arrows to look at the next one.
+4. Click **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/database-templates.png"><img src="../assets/images/guides/database-templates.png" alt="The Contacts template in Database, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+
+Your new database opens. Change any word or colour to make it yours. Templates come with Database, so they work without the internet.
+
+Leave **With a few example records** ticked to see how it works, or untick it to start empty.
 
 ## Workflows
 

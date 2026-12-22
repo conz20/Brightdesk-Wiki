@@ -22,4 +22,6 @@ Database is for keeping the same details about lots of things, such as names and
 **What you should see:** The name appears in your table. Click **New record** to add the next one.
 {: .result }
 
+**Want a head start?** Database has ready-made templates. [See how templates work](../everyday/templates.html), or [follow the template example](../examples/database.html#start-from-a-template).
+
 Ready for more? [Follow the Database examples with pictures](../examples/database.html), [open the full Database guide](../products/database.html), or [choose another simple guide](index.html).

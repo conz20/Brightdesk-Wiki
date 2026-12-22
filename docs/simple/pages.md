@@ -12,7 +12,7 @@ permalink: /simple/pages.html
 Pages is for letters, notes and anything you would write on paper.
 {: .lede }
 
-1. Open Brightdesk Pages. You will see a blank page.
+1. Open Brightdesk Pages and click **Blank document**.
 2. Click on the page.
 3. Start typing.
 4. To keep a copy, click **File**, then **Save as**.
@@ -22,5 +22,7 @@ Pages is for letters, notes and anything you would write on paper.
 
 **What you should see:** Your words are on the page.
 {: .result }
+
+**Want a head start?** Pages has ready-made templates. [See how templates work](../everyday/templates.html), or [follow the template example](../examples/pages.html#start-from-a-template).
 
 Ready for more? [Follow the Pages examples with pictures](../examples/pages.html), [open the full Pages guide](../products/pages.html), or [choose another simple guide](index.html).

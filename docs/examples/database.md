@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Database examples
-description: 11 worked examples for Brightdesk Database, with a picture of each important step.
+description: 12 worked examples for Brightdesk Database, with a picture of each important step.
 permalink: /examples/database.html
 ---
 
@@ -13,6 +13,23 @@ Follow along step by step. Each picture shows what you should see.
 {: .lede }
 
 The pictures show Database on Linux, so yours may look a little different. Click a picture to see it bigger.
+
+## Start from a template
+
+A template gives you a ready-made database to change, so you do not start from nothing.
+
+<ol>
+  <li><p>Open Database. It opens on its <strong>Home</strong> page, with <strong>Blank database</strong> and a few templates.</p>
+    <a class="step-picture" href="../assets/images/examples/database-templates-1.png"><img src="../assets/images/examples/database-templates-1.png" alt="The Home page of Database, with Blank database under Start new and a row of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>More templates</strong>. Type in <strong>Search for templates</strong>, or click a group such as <strong>People</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-templates-2.png"><img src="../assets/images/examples/database-templates-2.png" alt="The New page of Database, with a search box and a button for each group of templates" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Contacts</strong>. Read <strong>What is inside</strong>. Leave <strong>With a few example records</strong> ticked to see how it works.</p>
+    <a class="step-picture" href="../assets/images/examples/database-templates-3.png"><img src="../assets/images/examples/database-templates-3.png" alt="A preview of the Contacts template in Database, with what is inside and a Create button" width="1200" height="780" loading="lazy"></a></li>
+  <li><p>Click <strong>Create</strong>.</p>
+    <a class="step-picture" href="../assets/images/examples/database-templates-4.png"><img src="../assets/images/examples/database-templates-4.png" alt="A new database in Database, made from the Contacts template" width="1200" height="780" loading="lazy"></a></li>
+</ol>
+
+<p class="result"><strong>What you should see:</strong> The Contacts database opens, with its tables, queries, forms and reports on the left.</p>
 
 ## Make a table for your records
 

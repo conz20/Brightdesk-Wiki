@@ -17,7 +17,7 @@ Use Notes to write things down, sort them into sections and find them again.
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Notes examples](../examples/notes.html). There are 11.
+For whole jobs from start to finish, open the [Notes examples](../examples/notes.html). There are 12.
 
 ## Getting started
 
@@ -38,6 +38,21 @@ Notes saves on this computer as you go.
 <figure><a class="step-picture" href="../assets/images/guides/notes-2.png"><img src="../assets/images/guides/notes-2.png" alt="A note in Notes with a heading and a list" width="1200" height="780" loading="lazy"></a></figure>
 
 Press **Enter** twice to finish a list.
+
+### Start from a template
+
+A template is a ready-made page you can change. Notes has 24.
+
+1. Open Notes. It opens on its **Home** page. Later, click **File**, then **New**.
+2. Under **Templates**, click a picture, or click **More templates** to see them all.
+3. Read **What is inside**. Use the arrows to look at the next one.
+4. Click **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/notes-templates.png"><img src="../assets/images/guides/notes-templates.png" alt="The Meeting notes template in Notes, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+
+Your new page opens. Change any word or colour to make it yours. Templates come with Notes, so they work without the internet.
+
+The **Papers** group has dotted and coloured paper to write on.
 
 ## Workflows
 

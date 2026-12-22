@@ -171,7 +171,7 @@ permalink: /index.html
 
 <section class="home-guides" aria-labelledby="guides-title">
   <h2 id="guides-title">See how it’s done</h2>
-  <p>Real jobs, shown step by step. <a href="examples/index.html">See all 116 examples</a></p>
+  <p>Real jobs, shown step by step. <a href="examples/index.html">See all 126 examples</a></p>
   <ul class="job-pictures">
     <li><a href="examples/pages.html#write-a-newsletter-with-headings">
       <img class="example-picture" src="assets/images/examples/pages-1-1.png" alt="A newsletter in Pages with a large title and two headings, which also appear in the Navigation list on the left" width="1200" height="780" loading="lazy">

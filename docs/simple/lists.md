@@ -22,4 +22,6 @@ Lists is for keeping track of things, such as books, tools or repairs.
 **What you should see:** Your item is in the list. Click **Add new item** to add more.
 {: .result }
 
+**Want a head start?** Lists has ready-made templates. [See how templates work](../everyday/templates.html), or [follow the template example](../examples/lists.html#start-from-a-template).
+
 Ready for more? [Follow the Lists examples with pictures](../examples/lists.html), [open the full Lists guide](../products/lists.html), or [choose another simple guide](index.html).

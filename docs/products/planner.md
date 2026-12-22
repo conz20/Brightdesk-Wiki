@@ -17,7 +17,7 @@ Use Planner to turn a project into tasks, then see who is doing what and by when
 
 Each task below has a picture. An orange ring shows you where to look. Click a picture to see it bigger.
 
-For whole jobs from start to finish, open the [Planner examples](../examples/planner.html). There are 12.
+For whole jobs from start to finish, open the [Planner examples](../examples/planner.html). There are 13.
 
 ## Getting started
 
@@ -50,6 +50,21 @@ Use buckets for stages, people or places.
 <figure><a class="step-picture" href="../assets/images/guides/planner-3.png"><img src="../assets/images/guides/planner-3.png" alt="The New task boxes in Planner, filled in" width="1200" height="780" loading="lazy"></a></figure>
 
 The task is a card in its bucket.
+
+### Start from a template
+
+A template is a ready-made plan you can change. Planner has 17.
+
+1. Open Planner. It opens on its **Home** page. Later, click **File**, then **New**.
+2. Under **Templates**, click a picture, or click **More templates** to see them all.
+3. Read **What is inside**. Use the arrows to look at the next one.
+4. Click **Create**.
+
+<figure><a class="step-picture" href="../assets/images/guides/planner-templates.png"><img src="../assets/images/guides/planner-templates.png" alt="The Moving house template in Planner, with the Create button ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
+
+Your new plan opens. Change any word or colour to make it yours. Templates come with Planner, so they work without the internet.
+
+You can also choose a template when you click **New plan**, and save a plan of your own with **Save as template**.
 
 ## Workflows
 

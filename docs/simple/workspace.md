@@ -22,4 +22,6 @@ Workspace is for keeping everything about one project together.
 **What you should see:** Your page is listed on the left, ready to open again.
 {: .result }
 
+**Want a head start?** Workspace has ready-made templates. [See how templates work](../everyday/templates.html), or [follow the template example](../examples/workspace.html#start-from-a-template).
+
 Ready for more? [Follow the Workspace examples with pictures](../examples/workspace.html), [open the full Workspace guide](../products/workspace.html), or [choose another simple guide](index.html).
