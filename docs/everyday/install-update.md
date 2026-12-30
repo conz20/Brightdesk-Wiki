@@ -18,14 +18,46 @@ You need Windows 10, macOS 13 or a current 64-bit Linux, with at least 4 GB of m
 
 ## Install Brightdesk
 
-1. Download the installer for Windows, Mac or Linux from the official Brightdesk page. Do not use a copy from anywhere else.
-2. Open it and follow the steps on your screen.
-3. The first time you open a product, read the Terms and Conditions.
-4. Tick the box and choose **Yes, I agree**.
+Download the installer for your computer from the official Brightdesk page. Do not use a copy from anywhere else. Then follow the steps for Windows, Mac or Linux below.
+
+You read and agree to the Terms and Conditions once, while you install. After that, the product opens straight to its Home page.
+
+### On Windows
+
+1. Open the file that ends in `.exe`, for example `Brightdesk-Pages-0.1.0-x64.exe`.
+2. If Windows says **Windows protected your PC**, choose **More info**, then **Run anyway**.
+3. Read the Terms and Conditions and choose **I Agree**.
+4. Choose where to install the product, or keep the folder it suggests, and choose **Install**.
+5. Choose **Finish**. You can open the product from the Start menu.
+
+### On a Mac
+
+1. Open the file that ends in `.dmg`, for example `Brightdesk-Pages-0.1.0-universal.dmg`.
+2. Read the Terms and Conditions and choose **Agree**.
+3. Drag the product into your **Applications** folder.
+4. Open the product from **Applications**.
+5. If your Mac says it can't check the developer, choose **Done**. Open **System Settings**, choose **Privacy & Security**, scroll down and choose **Open Anyway**. You only need to do this once.
+
+### On Linux
+
+Choose the file that suits your computer:
+
+- **Ubuntu, Debian and Linux Mint:** open the file that ends in `.deb` with your software installer. You can also run `sudo apt install ./` followed by the file name in a terminal.
+- **Any other Linux:** use the file that ends in `.AppImage`. Right-click it, choose **Properties**, turn on **Allow executing file as program**, then open it.
+
+The first time you open the product on Linux, read the Terms and Conditions, tick the box and choose **Yes, I agree**.
 
 <figure><a class="step-picture" href="../assets/images/guides/suite-8.png"><img src="../assets/images/guides/suite-8.png" alt="The Terms and Conditions a Brightdesk product shows the first time you open it" width="1200" height="780" loading="lazy"></a></figure>
 
 If you choose **No, I do not agree**, the product closes. There is nothing to pay, and no key, code or account.
+
+### Why your computer shows a warning
+
+Windows and macOS warn you about apps that don't carry a paid digital signature. Brightdesk 0.1.0 doesn't have one yet, so you see a warning the first time. It doesn't mean anything is wrong with the file, as long as you downloaded it from the official Brightdesk page.
+
+### Check your download (optional)
+
+Each release lists a file called `SHA256SUMS.txt`. It holds a code for every installer. If the code for your download matches, the file is exactly what Brightdesk published.
 
 ## Add another product
 
