@@ -31,9 +31,9 @@ test('quality workflow pins and verifies the exact supported Node.js and Ruby ru
   const rubyVersion = fs.readFileSync(new URL('../.ruby-version', import.meta.url), 'utf8').trim();
   const packageJson = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
-  assert.equal(nodeVersion, '26.14.0');
-  assert.equal(packageJson.engines.node, '26.14.0');
-  assert.match(workflow, /node-version:\s*26\.14\.0/);
+  assert.equal(nodeVersion, '26.15.1');
+  assert.equal(packageJson.engines.node, '26.15.1');
+  assert.match(workflow, /node-version:\s*26\.15\.1/);
   assert.match(workflow, /ruby-version-file:\s*\.ruby-version/);
   assert.equal(rubyVersion, '4.0.10');
   assert.ok(workflow.includes('npm run check:node'));
