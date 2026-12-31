@@ -185,3 +185,40 @@ test('the side panel has a name, the home page has no search bar of its own, and
   const folder = new URL('../docs/technical/products/', import.meta.url);
   for (const file of fs.readdirSync(folder)) assert.doesNotMatch(fs.readFileSync(new URL(file, folder), 'utf8'), /^\|\s*\|[^\n]*\n\|\s*-/m, file + ' has a table column without a name');
 });
+
+
+test('dark-mode body, secondary and link text meet WCAG contrast against both surfaces', () => {
+  const dark = css.match(/@media\s*\(prefers-color-scheme:\s*dark\)\s*\{\s*:root\s*\{([^}]*)\}/i);
+  assert.ok(dark, 'The stylesheet must define a dark colour palette');
+  const tokens = Object.fromEntries(
+    [...dark[1].matchAll(/--([a-z-]+):\s*(#[0-9a-f]{6})/gi)].map(match => [match[1], match[2]])
+  );
+  const token = name => {
+    assert.ok(tokens[name], 'Missing explicit dark-mode colour token --' + name);
+    return tokens[name];
+  };
+  const surfaces = [token('surface'), token('page')];
+  const textColours = [token('ink'), token('muted'), token('brand-dark')];
+  for (const textColour of textColours) {
+    for (const surface of surfaces) {
+      assert.ok(
+        contrastRatio(textColour, surface) >= 4.5,
+        'Dark-mode text colour ' + textColour + ' must meet 4.5:1 contrast against ' + surface
+      );
+    }
+  }
+});
+
+test('dark-mode keyboard focus indicator remains clearly visible', () => {
+  const darkFocus = css.match(/@media\s*\(prefers-color-scheme:\s*dark\)\s*\{\s*a:focus-visible\s*\{([^}]*)\}\s*\}/i);
+  assert.ok(darkFocus, 'Dark mode must define a keyboard focus style');
+  const outline = darkFocus[1].match(/outline-color:\s*(#[0-9a-f]{6})/i);
+  assert.ok(outline, 'Dark-mode focus style must use an explicit colour');
+  const surfaces = ['#101112', '#1a1b1d'];
+  for (const surface of surfaces) {
+    assert.ok(
+      contrastRatio(outline[1], surface) >= 3,
+      'Dark-mode focus colour ' + outline[1] + ' must meet 3:1 contrast against ' + surface
+    );
+  }
+});
