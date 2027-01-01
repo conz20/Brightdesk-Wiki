@@ -25,10 +25,9 @@ You read and agree to the Terms and Conditions once, while you install. After th
 ### On Windows
 
 1. Open the file that ends in `.exe`, for example `Brightdesk-Pages-0.1.0-x64.exe`.
-2. If Windows says **Windows protected your PC**, choose **More info**, then **Run anyway**.
-3. Read the Terms and Conditions and choose **I Agree**.
-4. Choose where to install the product, or keep the folder it suggests, and choose **Install**.
-5. Choose **Finish**. You can open the product from the Start menu.
+2. Read the Terms and Conditions and choose **I Agree**.
+3. Choose where to install the product, or keep the folder it suggests, and choose **Install**.
+4. Choose **Finish**. You can open the product from the Start menu.
 
 ### On a Mac
 
@@ -36,7 +35,6 @@ You read and agree to the Terms and Conditions once, while you install. After th
 2. Read the Terms and Conditions and choose **Agree**.
 3. Drag the product into your **Applications** folder.
 4. Open the product from **Applications**.
-5. If your Mac says it can't check the developer, choose **Done**. Open **System Settings**, choose **Privacy & Security**, scroll down and choose **Open Anyway**. You only need to do this once.
 
 ### On Linux
 
@@ -51,9 +49,9 @@ The first time you open the product on Linux, read the Terms and Conditions, tic
 
 If you choose **No, I do not agree**, the product closes. There is nothing to pay, and no key, code or account.
 
-### Why your computer shows a warning
+### If your computer shows a warning
 
-Windows and macOS warn you about apps that don't carry a paid digital signature. Brightdesk 0.1.0 doesn't have one yet, so you see a warning the first time. It doesn't mean anything is wrong with the file, as long as you downloaded it from the official Brightdesk page.
+The plan is to offer the Windows and Mac installers only once they open without a security warning. You should not have to change a security setting. If you see a warning, stop and check that the file came from the official Brightdesk page.
 
 ### Check your download (optional)
 

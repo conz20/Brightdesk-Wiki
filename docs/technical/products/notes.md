@@ -46,7 +46,6 @@ To save a copy, choose **File**, then **Export**.
 - One sound recording can be about 50 minutes long, and one video about four minutes.
 - Turning recordings into text works in English.
 - Some things may not come across from OneNote. The original is not changed.
-- In the version checked in December 2026, **To Do** boxes could not be ticked.
 
 ## Related information
 

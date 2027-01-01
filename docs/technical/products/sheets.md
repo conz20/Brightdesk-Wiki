@@ -49,11 +49,10 @@ To save a copy, choose **File**, then **Export**.
 
 ## Limits
 
-- Macros do not run.
+- **Record macro** on the **View** tab records steps to run again. They stay on this computer, work in every file and are not saved in files. Macros inside Excel files (VBA) never run.
 - An Excel copy keeps the answers of a PivotTable, not a live one. It leaves out the small charts inside cells and the slicers.
 - Charts and pictures in `.ods` and `.xlsb` files are left out, and a notice says so.
 - Sheet protection stops changes by accident. It is not a password.
-- In the version checked in December 2026, the **Insert** and **Delete** menus on the **Home** tab did not open.
 
 ## Related information
 

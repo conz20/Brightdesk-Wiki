@@ -75,12 +75,14 @@ There are almost 500 to choose from. **Sum**, **Average** and **Count numbers** 
 ### Add rows and columns
 
 1. Click a cell in the row or column that should come after the new one.
-2. For a new row, press **Ctrl+Shift+=**. On a Mac, press **Command+Shift+=**.
-3. For a new column, press **Ctrl+Alt+=**. On a Mac, press **Command+Option+=**.
+2. On the **Home** tab, choose **Insert**.
+3. Choose **Insert rows above** or **Insert columns on the left**.
 
-<figure><a class="step-picture" href="../assets/images/guides/sheets-4.png"><img src="../assets/images/guides/sheets-4.png" alt="Cell A3 chosen in Sheets, ready for a new row above it" width="1200" height="780" loading="lazy"></a></figure>
+<figure><a class="step-picture" href="../assets/images/guides/sheets-4.png"><img src="../assets/images/guides/sheets-4.png" alt="The Insert menu on the Home tab of Sheets, with Insert rows above ringed in orange" width="1200" height="780" loading="lazy"></a></figure>
 
-The new row goes above, and the new column goes to the left. Your formulas follow along, so totals stay right.
+The new row goes above, and the new column goes to the left. Your formulas follow along, so totals stay right. To take a row or column out, choose **Delete** beside **Insert**.
+
+Prefer the keyboard? Press **Ctrl+Shift+=** for a row or **Ctrl+Alt+=** for a column. On a Mac, use **Command** and **Option** in place of **Ctrl** and **Alt**.
 
 ### Make it look right
 
@@ -129,9 +131,11 @@ Keep a **Brightdesk project** copy if you plan to carry on working on it.
 
 **Does Protect sheet lock my sheet with a password?** No. It stops changes by accident. It is not a password.
 
+**Can Sheets repeat steps for me?** Yes. On the **View** tab, choose **Record macro**, do the steps once, then choose **Stop recording**. Choose **Macros** to run, change or delete it.
+
 ## Current feature boundaries
 
-Sheets keeps everything on this computer. It does not run Excel macros. An Excel copy keeps the answers of a PivotTable but not a live one, and leaves out the small charts inside cells. In the version checked for this guide, the **Insert** and **Delete** menus on the **Home** tab did not open. Use the keyboard shortcuts instead.
+Sheets keeps everything on this computer. You can record and run macros of your own, but macros inside Excel files are never run. An Excel copy keeps the answers of a PivotTable but not a live one, and leaves out the small charts inside cells.
 
 ### Print a copy
 

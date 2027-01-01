@@ -77,7 +77,7 @@ With all ten products open at once, expect them to use about 5 GB of memory. If 
 ### Other things to know
 
 - **Internet:** only to download Brightdesk, its updates and extras such as more languages. Your everyday work does not need it.
-- **Microphone:** only if you want to dictate. Dictation understands English.
+- **Microphone:** only if you want to dictate. Dictation understands 19 languages, and you choose which one in the dictation bar.
 - **Printer:** only if you want to print on paper.
 - **Graphics card:** you do not need a special one.
 

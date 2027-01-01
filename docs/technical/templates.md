@@ -36,7 +36,18 @@ Templates and their pictures ship inside each product. The gallery and the templ
 
 **Save as template** in Planner keeps a copy of the current plan's buckets, tasks, labels, fields and sprints. Comments, attachments and progress are not kept. Saved templates are stored by Planner on this device, with its other settings, and show under **New plan** as *Your template*. The bin button beside one deletes it after asking first. Plans already made from it stay.
 
-The other nine products do not save templates of your own yet.
+The other nine products do not save your own work as a template yet, but all ten can import one.
+
+## Templates you import
+
+**Import a template…** on the **Home** and **New** pages takes a Word, Excel or PowerPoint template, depending on the product. The checks are in `src/template-import-safety.js`:
+
+- The file must be what its name says, and must not unpack to an unsafe size or place.
+- Macros, ActiveX controls and objects from other programs are removed. Links that would fetch something are dropped.
+- The computer's own virus scanner is used where a program can call one: Microsoft Defender on Windows and ClamAV on Linux.
+- A file that fails goes to a quarantine folder and is never opened.
+
+Imported templates are kept in the product's own data folder, under `Templates/Imported`, apart from the built-in ones.
 
 ## Templates in each product
 
