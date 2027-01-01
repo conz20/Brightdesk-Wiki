@@ -137,13 +137,13 @@ The notebook you bring in is copied. The original is not changed.
 
 **Can I lock my notes?** Yes. Open the **Review** tab and choose **Password**. Keep the password somewhere safe.
 
-**Why can I not tick a To Do box?** In the version checked for this guide, **To Do** put an empty box in front of the words, but clicking it did nothing. Use Brightdesk To Do for jobs you want to tick off.
+**How do I tick something off?** Click the line, then choose **To Do** on the **Home** tab. A box appears in front of the words. Click the box to tick it.
 
 **Can I open my OneNote notebook?** Yes, if it is a file on this computer. Choose **File**, **Open**, then **OneNote notebook**. Some things may not come across, so keep the original.
 
 ## Current feature boundaries
 
-Notes keeps everything on this computer. It does not share notebooks online or let several people write at once. In the version checked for this guide, **To Do** boxes could not be ticked.
+Notes keeps everything on this computer. It does not share notebooks online or let several people write at once.
 
 ### Print a copy
 

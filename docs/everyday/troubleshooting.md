@@ -39,13 +39,11 @@ Do not delete your project files. Do not choose **Remove** to try to mend a prod
 
 **There is nothing to download or update.** No Brightdesk installer has been released yet. See [Install and update Brightdesk](install-update.html).
 
-**A spelling dictionary is missing.** The dictionaries are not ready yet. See [Languages and spelling](languages-and-spelling.html).
+**Spelling is not checked in my language.** Spelling works in 37 of the 60 languages. See [Languages and spelling](languages-and-spelling.html) for the list.
 
 **You cannot find a product.** Open **Home** in Brightdesk Suite. All ten products are there, and each card says whether it is installed. See [Get started with Brightdesk Suite](../customer-start-here.html).
 
 **Nothing shows when you type in a new Pages document.** If you have a copy of Pages from before 20 December 2026, a new, empty document may not take typing. Update Pages, then try again.
-
-**The Insert or Delete menu does not open in Sheets.** This is a known fault too. The [Sheets guide](../products/sheets.html#add-rows-and-columns) shows the keyboard shortcuts to use instead.
 
 ## Need the technical detail?
 

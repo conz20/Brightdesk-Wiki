@@ -25,7 +25,7 @@ The three buttons on the left are always there:
 
 - **Home** shows all ten products.
 - **Apps** shows only the ones on your computer.
-- **Files** lets you open a file or save a project.
+- **Files** lists your recent work.
 
 ## Choose the products you want
 

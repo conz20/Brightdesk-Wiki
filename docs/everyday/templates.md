@@ -51,6 +51,22 @@ The picture shows what you will get.
 **What you should see:** A new piece of work, already filled in. The template stays as it was, so you can use it again.
 {: .result }
 
+## Use a template from somewhere else
+
+You can add templates you downloaded from Microsoft, Google, Canva or another site.
+
+1. On **Home** or **New**, find **Your templates**.
+2. Click **Import a template…** and choose the file. **Find templates online** opens template websites in your browser.
+3. Click its picture, then **Create**.
+
+| Products | Kinds of file |
+| --- | --- |
+| Pages, Notes, Forms, Workspace | Word: `.docx`, `.dotx`, `.docm`, `.dotm` |
+| Sheets, Database, Lists, Planner, To Do | Excel: `.xlsx`, `.xltx`, `.xlsm`, `.xltm` |
+| Decks | PowerPoint: `.pptx`, `.potx`, `.pptm`, `.potm` |
+
+Brightdesk checks each file first. Macros are taken out, and a file that fails the check is never opened. Your templates stay on this computer and work without the internet.
+
 ## Templates in each product
 
 Click a product to follow its template example, with a picture of every step.

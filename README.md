@@ -78,7 +78,7 @@ One search covers every page. It runs in the visitor's browser, and no account i
 - **Full guides:** carried out again on 21 December 2026 in the newest products, run from source on Linux, with a picture for every task. They stay marked **Needs review** until they are checked in installed copies.
 - **Worked examples:** 116, each with real pictures.
 - **Ease of use:** every page was checked by an automated accessibility tool (axe) in light, dark and narrow windows, and walked through with the Tab key. One warning is left, about the side panel, and it is a false alarm: the Tab key reaches every link there. A person using a screen reader has not tried it yet.
-- **Product pictures:** real, but taken from source on Linux. They are not verified screenshots of installed copies.
+- **Product pictures:** real, and taken again on 2 January 2027 from the newest products, from source on Linux. They are not verified screenshots of installed copies.
 
 ## Wiki guide structure
 

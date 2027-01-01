@@ -141,9 +141,11 @@ Keep a **Brightdesk project** copy if you plan to change your talk later.
 
 **Can I turn my talk into a video?** Yes. Open the **Slide Show** tab and choose **Save as video**. It is made on this computer.
 
+**Can Decks repeat steps for me?** Yes. On the **View** tab, choose **Record macro**, do the steps once, then choose **Stop recording**. Choose **Macros** to run, change or delete it.
+
 ## Current feature boundaries
 
-Decks keeps everything on this computer. It does not show slides online or let several people work at once. Videos on a slide can be up to 24 MB. Not every PowerPoint effect is kept when you open or save a PowerPoint file.
+Decks keeps everything on this computer. You can record and run macros of your own, but macros inside PowerPoint files are never run. It does not show slides online or let several people work at once. Videos on a slide can be up to 24 MB. Not every PowerPoint effect is kept when you open or save a PowerPoint file.
 
 ### Print a copy
 
